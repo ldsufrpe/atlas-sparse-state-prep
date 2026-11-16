@@ -1,0 +1,28 @@
+# Virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+# Per-job stdout/stderr (not distributed)
+experiments/*/results/logs/
+# LaTeX temporaries
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+# System
+.DS_Store
+Thumbs.db
+# Working figures written by the experiment scripts (the paper figures are in paper/figures/)
+experiments/*/figures/*
+!experiments/*/figures/.gitkeep

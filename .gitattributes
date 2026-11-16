@@ -1,0 +1,2 @@
+# Store every file byte for byte (no line-ending conversion): several files are pinned by sha256.
+* -text

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite the paper."
+title: "ATLAS: cost-guided affine transforms and loader selection for sparse quantum state preparation (code and data)"
+type: software
+license: MIT
+authors:
+  - family-names: "de Veras"
+    given-names: "Tiago M. L."
+    orcid: "https://orcid.org/0000-0003-1840-4276"
+  - family-names: "da Silva"
+    given-names: "Leon D."
+    orcid: "https://orcid.org/0000-0002-2823-3418"
+# To be filled when available:
+# doi: "10.5281/zenodo.xxxxxxx"
+# preferred-citation:
+#   type: article
+#   title: "ATLAS: cost-guided affine transforms and loader selection for sparse quantum state preparation"
+#   journal: "Quantum"
+#   year: 2026
