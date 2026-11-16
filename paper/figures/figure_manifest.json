@@ -1,0 +1,76 @@
+{
+ "ratio_map": {
+  "file": "paper/figures/ratio_map.pdf",
+  "panels": [
+   "(a) Hubbard settings, n x M grid",
+   "(b) random settings, n x M grid",
+   "(c) wins/ties/losses against the best published method for four nested candidate pools",
+   "(d) number of settings per selected candidate"
+  ],
+  "elements": [
+   {
+    "artist": "heatmap cells",
+    "encodes": "CNOT ratio best published method / ATLAS",
+    "visual": "RdBu diverging colour, centred at 1 (blue above 1)",
+    "panel": "(a),(b)"
+   },
+   {
+    "artist": "cell text",
+    "encodes": "ratio (2 decimals) and the selected candidate: tree = tree loader, X+T = published loader X behind the affine transform, X = untransformed, CVO-XOR+T = CVO-XOR loader behind the affine transform",
+    "visual": "6.4 pt text, white on cells with R > 1.7, black elsewhere",
+    "panel": "(a),(b)"
+   },
+   {
+    "artist": "stacked bars",
+    "encodes": "settings won (>1.01), tied (0.99-1.01), lost (<0.99) for: untransformed tree loaders alone; own loaders with and without transform; own loaders plus the eight transformed plug-ins; ATLAS (adds the rank and echelon starts, the guarded rule and the mask flip)",
+    "visual": "green win, yellow tie with black edge, vermillion loss",
+    "panel": "(c)"
+   },
+   {
+    "artist": "horizontal bars",
+    "encodes": "count of settings per selected candidate",
+    "visual": "blue",
+    "panel": "(d)"
+   }
+  ],
+  "colorbars": [
+   {
+    "label": "best published / ATLAS",
+    "range": "0.90..2.00",
+    "cmap": "RdBu, centre 1"
+   }
+  ],
+  "params": {
+   "tie_band": "+-0.01",
+   "published_methods": 15,
+   "settings": 40,
+   "and_cost": 8
+  },
+  "counts": {
+   "stages": [
+    "tree loader alone",
+    "own loaders",
+    "+ plug-ins",
+    "ATLAS"
+   ],
+   "W": [
+    11,
+    28,
+    34,
+    34
+   ],
+   "T": [
+    1,
+    1,
+    6,
+    6
+   ],
+   "L": [
+    28,
+    11,
+    0,
+    0
+   ]
+  }
+ }
+}
