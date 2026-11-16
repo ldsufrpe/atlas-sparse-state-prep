@@ -1,0 +1,137 @@
+{
+ "n_published_instances": 30,
+ "tof_le_chen": 30,
+ "rot_le_chen_half": 9,
+ "chemical_cnot_over_clif_range": [
+  0.2,
+  0.3888888888888889
+ ],
+ "chemical_atlas_anc_range": [
+  0,
+  0
+ ],
+ "chemical_tof_le": 8,
+ "chemical_n": 8,
+ "F2_cnot_over_clif_range": [
+  0.17647058823529413,
+  0.5632911392405063
+ ],
+ "F2_atlas_anc_range": [
+  0,
+  1
+ ],
+ "F2_tof_le": 13,
+ "F2_n": 13,
+ "random_cnot_over_clif_range": [
+  0.3157894736842105,
+  0.7006493506493506
+ ],
+ "random_atlas_anc_range": [
+  0,
+  10
+ ],
+ "random_tof_le": 9,
+ "random_n": 9,
+ "random_seed_spread": [
+  {
+   "n": 4,
+   "mean": 6.0,
+   "std": 0.0,
+   "min": 6,
+   "max": 6,
+   "count": 5,
+   "rel_spread": 0.0
+  },
+  {
+   "n": 8,
+   "mean": 28.2,
+   "std": 2.4899799195977463,
+   "min": 24,
+   "max": 30,
+   "count": 5,
+   "rel_spread": 0.10638297872340426
+  },
+  {
+   "n": 12,
+   "mean": 64.0,
+   "std": 3.9370039370059056,
+   "min": 60,
+   "max": 69,
+   "count": 5,
+   "rel_spread": 0.0703125
+  },
+  {
+   "n": 16,
+   "mean": 112.6,
+   "std": 6.618156843109718,
+   "min": 106,
+   "max": 123,
+   "count": 5,
+   "rel_spread": 0.07548845470692718
+  },
+  {
+   "n": 20,
+   "mean": 168.4,
+   "std": 13.831124321616086,
+   "min": 154,
+   "max": 188,
+   "count": 5,
+   "rel_spread": 0.10095011876484561
+  },
+  {
+   "n": 30,
+   "mean": 383.4,
+   "std": 14.741099009232657,
+   "min": 371,
+   "max": 407,
+   "count": 5,
+   "rel_spread": 0.04694835680751174
+  },
+  {
+   "n": 40,
+   "mean": 695.6,
+   "std": 8.35463942968217,
+   "min": 686,
+   "max": 707,
+   "count": 5,
+   "rel_spread": 0.015094882116158712
+  },
+  {
+   "n": 50,
+   "mean": 1034.8,
+   "std": 33.75203697556638,
+   "min": 1000,
+   "max": 1079,
+   "count": 5,
+   "rel_spread": 0.03817162736760727
+  },
+  {
+   "n": 60,
+   "mean": 1445.8,
+   "std": 42.96161077054721,
+   "min": 1381,
+   "max": 1482,
+   "count": 5,
+   "rel_spread": 0.034928759164476415
+  }
+ ],
+ "random_backends_by_n": {
+  "4": "mgr0",
+  "8": "gh+w,qw+w",
+  "12": "gh+w,qw+w",
+  "16": "gh+w",
+  "20": "gh+w,vtm+w",
+  "30": "vtm+w",
+  "40": "vtm+w",
+  "50": "TQL+f,vtm+w",
+  "60": "CVOP+w,TQL+f,vtm+w"
+ },
+ "pgr_reconstruction_vs_qualtran_tof_ratio": [
+  0.0,
+  0.1111111111111111
+ ],
+ "rw_tof_diff_vs_qualtran": [
+  -1,
+  3
+ ]
+}

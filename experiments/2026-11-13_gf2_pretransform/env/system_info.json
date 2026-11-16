@@ -1,0 +1,22 @@
+{
+ "os": "Linux",
+ "kernel": "7.0.0-42-generic",
+ "distribution": "Ubuntu 24.04.5 LTS",
+ "cpu_model": "AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx",
+ "cpu_cores_physical": 4,
+ "cpu_cores_logical": 8,
+ "ram_total_gb": 13.6,
+ "gpu": "none (not used)",
+ "python_version": "3.12.3",
+ "numpy_version": "2.5.4",
+ "scipy_version": "1.18.1",
+ "blas_implementation": "numpy bundled OpenBLAS (see numpy.show_config); thread count forced to 1 per job",
+ "thread_env": {
+  "OMP_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1"
+ },
+ "storage": "NVMe SSD (local)",
+ "contention": "laptop shared with an interactive desktop session; run times are indicative, not benchmark-grade",
+ "captured_at": "2026-11-13T15:26:06-03:00"
+}

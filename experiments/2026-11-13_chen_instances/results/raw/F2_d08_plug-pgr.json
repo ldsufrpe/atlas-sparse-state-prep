@@ -1,0 +1,90 @@
+{
+ "job_id": "F2_d08_plug-pgr",
+ "inst_id": "F2_d08",
+ "source": "F2",
+ "molecule": "F2",
+ "n": 16,
+ "M": 8,
+ "d": 8,
+ "seed": null,
+ "method": "plug:pgr",
+ "support_sha256": "1891de0e0efcfc4090a83adad5dcef2cb82eb941bb4e6998283191f69da4cd9e",
+ "code_sha256": {
+  "code/atlaslib/gr_family.py": "0d347aae62ee3626fb822766a21ccf82dfc52c5cac6aba2a921c312a486cb112",
+  "code/atlaslib/own.py": "815e352a65f5d8dafde0f520cfcbaf8f207c7c93cf95fe53415c7d8d44ded133",
+  "code/atlaslib/settings.py": "e8bea6bba4f1eff82b97b5d9672db3a3c99863f2f4b92646e781231d51955dfe",
+  "code/atlaslib/sparse_sp_benchmark.py": "753804149aa956e203aa1eb48c06434e2f2e88566c952dc560567aca8d7cb9cb",
+  "code/atlaslib/tql_loader.py": "dd5f0224e87a021bee4a7f4bee9b2b82e2369449701f7ce0b0790d790599ae1c",
+  "code/atlaslib/transform.py": "56d8345aeed0c2a784a44a22e6fc8b3a10beb2fad3146b8cd287fe248ce9b219",
+  "code/run_job.py": "9a256720be06fd2ac33aa7027bf738133b847d5295cf9655a8c11ae39e5bd32f"
+ },
+ "timestamp_start": "2026-11-13T17:21:14-03:00",
+ "status": "success",
+ "records": [
+  {
+   "variant": "Permutation Grover-Rudolph (Ramacciotti 2024, Sec. 4)",
+   "cnot": 238,
+   "toffoli": 13,
+   "rot": 7,
+   "anc": 2,
+   "simulated": true,
+   "fid": 0.9999999999999999,
+   "clean": true,
+   "notes": "choice=balanced; gates=129",
+   "choice": "balanced",
+   "candidate": "pgr0",
+   "transform": [],
+   "T": 0,
+   "cnot_loader": 238,
+   "anc_total": 2,
+   "nc": 20,
+   "wall_s": 0.019
+  },
+  {
+   "variant": "Permutation Grover-Rudolph (Ramacciotti 2024, Sec. 4) + affine",
+   "cnot": 119,
+   "toffoli": 10,
+   "rot": 7,
+   "anc": 2,
+   "simulated": true,
+   "fid": 0.9999999999999999,
+   "clean": true,
+   "notes": "choice=balanced; gates=30",
+   "choice": "balanced",
+   "candidate": "pgr+w",
+   "transform": [
+    [
+     7,
+     10
+    ],
+    [
+     15,
+     13
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     7,
+     13
+    ]
+   ],
+   "xmask": 16191,
+   "T": 4,
+   "cnot_loader": 115,
+   "anc_total": 2,
+   "nc": 17,
+   "search_evals": 18,
+   "search_capped": false,
+   "search_s": 0.08,
+   "search_oracle": "exact cost",
+   "search_best": 119,
+   "search_max_evals": 400
+  }
+ ],
+ "notes": "",
+ "wallclock_seconds": 0.123,
+ "peak_memory_mb": 61.1,
+ "timestamp_end": "2026-11-13T17:21:14-03:00"
+}

@@ -1,0 +1,291 @@
+{
+ "job_id": "rand32_s2003_M256_plug-sgr",
+ "setting_id": "rand32_s2003",
+ "family": "Random",
+ "n": 32,
+ "M": 256,
+ "method": "plug:sgr",
+ "truncation": "topM",
+ "simulate": true,
+ "support_sha256": "25eeaa94828745a43d9b286b770e5385ce4039f673a92b94794e7244686a0ee4",
+ "code_sha256": {
+  "code/atlaslib/gr_family.py": "0d347aae62ee3626fb822766a21ccf82dfc52c5cac6aba2a921c312a486cb112",
+  "code/atlaslib/own.py": "815e352a65f5d8dafde0f520cfcbaf8f207c7c93cf95fe53415c7d8d44ded133",
+  "code/atlaslib/settings.py": "3f5661de3f2a3f86d111e716fd00d8955dccf23b821309cc38644c6db4059ce9",
+  "code/atlaslib/sparse_sp_benchmark.py": "753804149aa956e203aa1eb48c06434e2f2e88566c952dc560567aca8d7cb9cb",
+  "code/atlaslib/tql_loader.py": "dd5f0224e87a021bee4a7f4bee9b2b82e2369449701f7ce0b0790d790599ae1c",
+  "code/atlaslib/transform.py": "56d8345aeed0c2a784a44a22e6fc8b3a10beb2fad3146b8cd287fe248ce9b219",
+  "code/run_job.py": "2b7ed217474f46a24641347354d72df3bcede22ddf5fbddd12aeafc34973da0c"
+ },
+ "timestamp_start": "2026-11-14T01:52:59-03:00",
+ "seed": null,
+ "seed_note": "deterministic algorithms; fixed seeds inside the methods are listed in the port notes",
+ "status": "success",
+ "records": [
+  {
+   "variant": "Sparse Grover-Rudolph (Ramacciotti 2024, Sec. 3)",
+   "cnot": 440212,
+   "toffoli": 54605,
+   "rot": 509,
+   "anc": 30,
+   "simulated": true,
+   "fid": 0.9999999999999999,
+   "clean": true,
+   "notes": "choice=weight_desc; gates=3119",
+   "choice": "weight_desc",
+   "candidate": "sgr0",
+   "transform": [],
+   "T": 0,
+   "cnot_loader": 440212,
+   "anc_total": 30,
+   "nc": 55114,
+   "wall_s": 0.746
+  },
+  {
+   "variant": "Sparse Grover-Rudolph (Ramacciotti 2024, Sec. 3) + affine",
+   "cnot": 384814,
+   "toffoli": 47729,
+   "rot": 509,
+   "anc": 30,
+   "simulated": true,
+   "fid": 0.9999999999999998,
+   "clean": true,
+   "notes": "choice=weight_desc; gates=2675",
+   "choice": "weight_desc",
+   "candidate": "sgr+w",
+   "transform": [
+    [
+     21,
+     2
+    ],
+    [
+     8,
+     17
+    ],
+    [
+     17,
+     13
+    ],
+    [
+     0,
+     20
+    ],
+    [
+     3,
+     28
+    ],
+    [
+     16,
+     25
+    ],
+    [
+     24,
+     29
+    ],
+    [
+     29,
+     9
+    ],
+    [
+     9,
+     22
+    ],
+    [
+     27,
+     11
+    ],
+    [
+     6,
+     8
+    ],
+    [
+     8,
+     5
+    ],
+    [
+     1,
+     26
+    ],
+    [
+     26,
+     18
+    ],
+    [
+     18,
+     19
+    ],
+    [
+     2,
+     24
+    ],
+    [
+     11,
+     3
+    ],
+    [
+     13,
+     30
+    ],
+    [
+     18,
+     4
+    ],
+    [
+     3,
+     31
+    ],
+    [
+     18,
+     31
+    ],
+    [
+     12,
+     15
+    ],
+    [
+     25,
+     14
+    ],
+    [
+     11,
+     10
+    ],
+    [
+     14,
+     26
+    ],
+    [
+     26,
+     21
+    ],
+    [
+     2,
+     14
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     10,
+     7
+    ],
+    [
+     1,
+     23
+    ],
+    [
+     13,
+     27
+    ],
+    [
+     13,
+     28
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     2,
+     21
+    ],
+    [
+     26,
+     24
+    ],
+    [
+     3,
+     24
+    ],
+    [
+     1,
+     20
+    ],
+    [
+     22,
+     3
+    ],
+    [
+     22,
+     16
+    ],
+    [
+     25,
+     29
+    ],
+    [
+     29,
+     15
+    ],
+    [
+     20,
+     1
+    ],
+    [
+     6,
+     27
+    ],
+    [
+     21,
+     0
+    ],
+    [
+     27,
+     0
+    ],
+    [
+     15,
+     21
+    ],
+    [
+     2,
+     16
+    ],
+    [
+     16,
+     3
+    ],
+    [
+     15,
+     6
+    ],
+    [
+     13,
+     6
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     5,
+     31
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     29,
+     18
+    ]
+   ],
+   "xmask": 440581227,
+   "T": 54,
+   "cnot_loader": 384760,
+   "anc_total": 30,
+   "nc": 48238,
+   "search_evals": 188,
+   "search_capped": false,
+   "search_s": 8.115,
+   "search_oracle": "exact cost",
+   "search_best": 384814,
+   "search_max_evals": 400
+  }
+ ],
+ "notes": "",
+ "wallclock_seconds": 9.233,
+ "peak_memory_mb": 75.8,
+ "timestamp_end": "2026-11-14T01:53:08-03:00"
+}

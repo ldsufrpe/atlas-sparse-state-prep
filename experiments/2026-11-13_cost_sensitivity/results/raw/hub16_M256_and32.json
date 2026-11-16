@@ -1,0 +1,402 @@
+{
+ "job_id": "hub16_M256_and32",
+ "setting_id": "hub16",
+ "family": "Hubbard",
+ "n": 16,
+ "M": 256,
+ "and_compute": 3,
+ "and_uncompute": 2,
+ "and_pair": 5,
+ "support_sha256": "08a2097d840a2663998003ef7ec25c08b19b88e4ea5070188927f68a890feb42",
+ "code_sha256": {
+  "code/atlaslib/own.py": "815e352a65f5d8dafde0f520cfcbaf8f207c7c93cf95fe53415c7d8d44ded133",
+  "code/atlaslib/settings.py": "e8bea6bba4f1eff82b97b5d9672db3a3c99863f2f4b92646e781231d51955dfe",
+  "code/atlaslib/sparse_sp_benchmark.py": "740432756034ab4655187de726bb54fc8867ac71847fa1c3673bb4038f345a2e",
+  "code/atlaslib/tql_loader.py": "80f6c5a387f6005440af22f26e2395c7ed0b11c102bee1dc22a969fd1e0b248d",
+  "code/atlaslib/tql_mbu.py": "3c335b53a84b49ca978418d1ea997560a9b6332c64c7ff1719782b4d99e64a97",
+  "code/atlaslib/transform.py": "56d8345aeed0c2a784a44a22e6fc8b3a10beb2fad3146b8cd287fe248ce9b219",
+  "code/run_job.py": "ba04d8b0a5e18f412b5658e228924e4cc47d618dcbacc490084a0eb3e8ce1695"
+ },
+ "timestamp_start": "2026-11-13T15:48:58-03:00",
+ "seed": null,
+ "seed_note": "MBU outcome seeds (0, 1, 2) plus all-zeros and all-ones",
+ "status": "success",
+ "records": [
+  {
+   "candidate": "TQL+w",
+   "backend": "TQL",
+   "objective": "weight",
+   "mode": "balanced",
+   "cnot": 2256,
+   "cnot_loader": 2245,
+   "T": 11,
+   "toffoli": 242,
+   "rot": 509,
+   "nc": 751,
+   "anc": 9,
+   "anc_total": 9,
+   "simulated": true,
+   "fid": 0.9999999999999996,
+   "wall_s": 17.825,
+   "transform": [
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     1,
+     15
+    ],
+    [
+     14,
+     15
+    ],
+    [
+     15,
+     11
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     11,
+     4
+    ]
+   ],
+   "xmask": 255,
+   "mbu_fid": {
+    "zeros": 0.9999999999999996,
+    "ones": 0.9999999999999996,
+    "random0": 0.9999999999999996,
+    "random1": 0.9999999999999996,
+    "random2": 0.9999999999999996
+   },
+   "mbu_min_fid": 0.9999999999999996,
+   "mbu_measurements": 201
+  },
+  {
+   "candidate": "TQL+f",
+   "backend": "TQL",
+   "objective": "fanout",
+   "mode": "balanced",
+   "cnot": 2389,
+   "cnot_loader": 2385,
+   "T": 4,
+   "toffoli": 259,
+   "rot": 509,
+   "nc": 768,
+   "anc": 10,
+   "anc_total": 10,
+   "simulated": true,
+   "fid": 1.0000000000000002,
+   "wall_s": 6.394,
+   "transform": [
+    [
+     1,
+     15
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     14,
+     15
+    ],
+    [
+     4,
+     11
+    ]
+   ],
+   "xmask": 0,
+   "mbu_fid": {
+    "zeros": 1.0000000000000002,
+    "ones": 1.0000000000000002,
+    "random0": 1.0000000000000002,
+    "random1": 1.0000000000000002,
+    "random2": 1.0000000000000002
+   },
+   "mbu_min_fid": 1.0000000000000002,
+   "mbu_measurements": 201
+  },
+  {
+   "candidate": "TQ+w",
+   "backend": "TQ",
+   "objective": "weight",
+   "mode": "cohesive",
+   "cnot": 2366,
+   "cnot_loader": 2360,
+   "T": 6,
+   "toffoli": 254,
+   "rot": 509,
+   "nc": 763,
+   "anc": 12,
+   "anc_total": 12,
+   "simulated": true,
+   "fid": 0.9999999999999994,
+   "wall_s": 17.711,
+   "transform": [
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     0,
+     15
+    ],
+    [
+     10,
+     11
+    ]
+   ],
+   "xmask": 255
+  },
+  {
+   "candidate": "TQL0/bal",
+   "backend": "TQL",
+   "objective": "none",
+   "mode": "balanced",
+   "cnot": 2474,
+   "cnot_loader": 2474,
+   "T": 0,
+   "toffoli": 259,
+   "rot": 509,
+   "nc": 768,
+   "anc": 10,
+   "anc_total": 10,
+   "simulated": true,
+   "fid": 1.0000000000000002,
+   "wall_s": 0.444
+  },
+  {
+   "candidate": "TQ0/bal",
+   "backend": "TQ",
+   "objective": "none",
+   "mode": "balanced",
+   "cnot": 2463,
+   "cnot_loader": 2463,
+   "T": 0,
+   "toffoli": 254,
+   "rot": 509,
+   "nc": 763,
+   "anc": 10,
+   "anc_total": 10,
+   "simulated": true,
+   "fid": 1.0000000000000002,
+   "wall_s": 0.334
+  },
+  {
+   "candidate": "TQL0/coh",
+   "backend": "TQL",
+   "objective": "none",
+   "mode": "cohesive",
+   "cnot": 2522,
+   "cnot_loader": 2522,
+   "T": 0,
+   "toffoli": 268,
+   "rot": 509,
+   "nc": 777,
+   "anc": 11,
+   "anc_total": 11,
+   "simulated": true,
+   "fid": 0.9999999999999996,
+   "wall_s": 0.753
+  },
+  {
+   "candidate": "TQ0/coh",
+   "backend": "TQ",
+   "objective": "none",
+   "mode": "cohesive",
+   "cnot": 2472,
+   "cnot_loader": 2472,
+   "T": 0,
+   "toffoli": 254,
+   "rot": 509,
+   "nc": 763,
+   "anc": 12,
+   "anc_total": 12,
+   "simulated": true,
+   "fid": 0.9999999999999996,
+   "wall_s": 0.503
+  },
+  {
+   "candidate": "CVOP+w",
+   "backend": "CVOP",
+   "objective": "weight",
+   "mode": "peso+NN",
+   "cnot": 3882,
+   "cnot_loader": 3880,
+   "T": 2,
+   "toffoli": 502,
+   "rot": 511,
+   "nc": 1013,
+   "anc": 4,
+   "anc_total": 5,
+   "simulated": true,
+   "fid": 0.9999999999999996,
+   "wall_s": 8.302,
+   "transform": [
+    [
+     6,
+     9
+    ],
+    [
+     4,
+     10
+    ]
+   ],
+   "xmask": 255
+  },
+  {
+   "candidate": "CVOP0",
+   "backend": "CVOP",
+   "objective": "none",
+   "mode": "peso+NN",
+   "cnot": 4131,
+   "cnot_loader": 4131,
+   "T": 0,
+   "toffoli": 565,
+   "rot": 511,
+   "nc": 1076,
+   "anc": 5,
+   "anc_total": 6,
+   "simulated": true,
+   "fid": 0.9999999999999992,
+   "wall_s": 0.394,
+   "transform": [],
+   "xmask": 0
+  },
+  {
+   "candidate": "CVOXOR+w",
+   "backend": "CVOXOR",
+   "objective": "weight",
+   "mode": "xor",
+   "cnot": 6657,
+   "cnot_loader": 6643,
+   "T": 14,
+   "toffoli": 1061,
+   "rot": 511,
+   "nc": 1572,
+   "anc": 9,
+   "anc_total": 10,
+   "simulated": true,
+   "fid": 0.9999999999999993,
+   "wall_s": 0.43,
+   "transform": [
+    [
+     6,
+     9
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     4,
+     10
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     8,
+     9
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     1,
+     15
+    ],
+    [
+     14,
+     15
+    ],
+    [
+     15,
+     11
+    ],
+    [
+     11,
+     9
+    ],
+    [
+     11,
+     4
+    ],
+    [
+     11,
+     5
+    ]
+   ],
+   "xmask": 255
+  },
+  {
+   "candidate": "CVOXOR0",
+   "backend": "CVOXOR",
+   "objective": "none",
+   "mode": "xor",
+   "cnot": 10268,
+   "cnot_loader": 10268,
+   "T": 0,
+   "toffoli": 1792,
+   "rot": 512,
+   "nc": 2304,
+   "anc": 7,
+   "anc_total": 8,
+   "simulated": true,
+   "fid": 0.9999999999999992,
+   "wall_s": 0.083,
+   "transform": [],
+   "xmask": 0
+  }
+ ],
+ "notes": "",
+ "wallclock_seconds": 59.154,
+ "peak_memory_mb": 62.1,
+ "timestamp_end": "2026-11-13T15:49:57-03:00"
+}

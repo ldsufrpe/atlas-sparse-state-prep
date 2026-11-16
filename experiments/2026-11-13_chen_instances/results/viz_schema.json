@@ -1,0 +1,43 @@
+{
+ "figures": [
+  {
+   "title": "ATLAS CNOT vs Chen et al. Clifford count (random d=n, seed 42)",
+   "plot_type": "line",
+   "x_axis": "n",
+   "y_axis": "atlas_over_chen_clif",
+   "z_axis": null,
+   "series": "source",
+   "filters": {
+    "seed": 42
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "Toffoli count, ATLAS (F2)",
+   "plot_type": "bar",
+   "x_axis": "d",
+   "y_axis": "atlas_tof",
+   "z_axis": null,
+   "series": null,
+   "filters": {
+    "source": "F2"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "ATLAS CNOT count across seeds (random d=n)",
+   "plot_type": "scatter",
+   "x_axis": "n",
+   "y_axis": "atlas_cnot",
+   "z_axis": null,
+   "series": "seed",
+   "filters": {
+    "source": "random"
+   },
+   "log_scale_x": false,
+   "log_scale_y": true
+  }
+ ]
+}

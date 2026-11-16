@@ -1,0 +1,39 @@
+AND cost 4,4
+PASS item 6: X-mask example 7 vs 12 (theory note: 7 vs 12)
+PASS item 6: flip on this support: no flip 7, flip 7 (majority mask 10001), kept 7, both simulated
+PASS item 1: tql2(guard=False) == tql (counts and state) on 1040/1040 (support, rule) pairs
+PASS item 2: guarded count = C - 4 n_tau, ANDs = AND - n_tau, rotations equal, = independent re-derivation, on 1040/1040; sum n_tau = 430
+PASS item 2: guarded circuits fidelity >= 1-1e-8 on 1040/1040 (worst 1-1.0e-15)
+PASS item 2: ancilla index 1 unused by the guarded loader on 1040/1040
+PASS item 2: M=256 benchmark supports, identity + fidelity on 20/20; n_tau range 0-14
+  items 1-2: 116.4 s
+PASS item 4: hub16 M=16 TQL0/bal: new 180 vs closed 180
+PASS item 4: hub16 M=16 TQL0/coh: new 188 vs closed 188
+PASS item 4: hub16 M=16 TQL+w: new 125 vs closed 125
+PASS item 4: hub16 M=16 TQL+f: new 141 vs closed 141
+PASS item 4: hub16 M=64 TQL0/bal: new 786 vs closed 786
+PASS item 4: hub16 M=64 TQL0/coh: new 806 vs closed 806
+PASS item 4: hub16 M=64 TQL+w: new 649 vs closed 649
+PASS item 4: hub16 M=64 TQL+f: new 724 vs closed 724
+PASS item 4: rand20 M=16 TQL0/bal: new 236 vs closed 236
+PASS item 4: rand20 M=16 TQL0/coh: new 244 vs closed 244
+PASS item 4: rand20 M=16 TQL+w: new 219 vs closed 219
+PASS item 4: rand20 M=16 TQL+f: new 201 vs closed 201
+  item 4: 19.4 s
+PASS item 5: hub16 M=16 TQL+rg 141 vs gf2_pretransform 141
+PASS item 5: hub16 M=16 TQL+rx 156 vs gf2_pretransform 156 (synth greedy_sum/Ainv, 32 CNOTs)
+PASS item 5: hub16 M=16 TQL+rg/TQL+rx circuits (both flip variants) fidelity >= 1-1e-8
+PASS item 5: hub32 M=16 TQL+rg 105 vs gf2_pretransform 105
+PASS item 5: hub32 M=16 TQL+rx 157 vs gf2_pretransform 157 (synth pmh4/A, 42 CNOTs)
+PASS item 5: hub32 M=16 TQL+rg/TQL+rx circuits (both flip variants) fidelity >= 1-1e-8
+PASS item 5: hub32 M=64 TQL+rg 566 vs gf2_pretransform 566
+PASS item 5: hub32 M=64 TQL+rx 700 vs gf2_pretransform 700 (synth greedy_sum/A, 118 CNOTs)
+PASS item 5: hub32 M=64 TQL+rg/TQL+rx circuits (both flip variants) fidelity >= 1-1e-8
+  item 5: 31.4 s
+--- subprocess at AND cost (3,1)
+PASS item 3: at (3,1) guarded count = C - 4 n_tau - n_tofnone on 440/440; no direct Toffoli left; sum n_tofnone = 688
+PASS item 3: measurement-based uncompute of guarded circuits exact on 200 runs (worst 1-1.0e-15, 7430 measurements)
+PASS item 3: negative control (CZ correction dropped), hub16 M=64: fidelity 0.426
+  item 3: 39.8 s
+ALL PASS
+ALL PASS

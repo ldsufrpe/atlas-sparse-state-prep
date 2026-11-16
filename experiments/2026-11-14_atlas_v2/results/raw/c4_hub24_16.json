@@ -1,0 +1,1900 @@
+{
+ "job_id": "c4_hub24_16",
+ "set": "c4",
+ "instance_id": "hub24",
+ "family": "Hubbard",
+ "n": 24,
+ "M": 16,
+ "and_compute": 3,
+ "and_uncompute": 1,
+ "simulate": true,
+ "support_sha256": "32ccb89522532207b3c265002573875b4d9256a9616fbc019193ebea8e7b3bb2",
+ "code_sha256": {
+  "code/atlaslib/gf2maps.py": "9b973181a4126a0fd8a151b5678e2c1c420447f9f2333c74d0c36745f4297da5",
+  "code/atlaslib/linsynth.py": "ee3315995836c94fac29d759824e1ee89ee7205537da2ebe8512329f2e3069bb",
+  "code/atlaslib/own.py": "815e352a65f5d8dafde0f520cfcbaf8f207c7c93cf95fe53415c7d8d44ded133",
+  "code/atlaslib/own2.py": "313177ad73423613f738695b2819ed7caa70945ef34bdd45d89741f8046bcccd",
+  "code/atlaslib/settings.py": "e8bea6bba4f1eff82b97b5d9672db3a3c99863f2f4b92646e781231d51955dfe",
+  "code/atlaslib/settings_rep.py": "3f5661de3f2a3f86d111e716fd00d8955dccf23b821309cc38644c6db4059ce9",
+  "code/atlaslib/sparse_sp_benchmark.py": "740432756034ab4655187de726bb54fc8867ac71847fa1c3673bb4038f345a2e",
+  "code/atlaslib/tql2.py": "7434ff85ac98604ed305459b8cbd7b155c84e6f35ad74b660af4d19a20b4c788",
+  "code/atlaslib/tql_instrumented.py": "e8a489673f48699779b24283a9d406d941341aae4b8f0b6c21587fcd6f440b59",
+  "code/atlaslib/tql_loader.py": "80f6c5a387f6005440af22f26e2395c7ed0b11c102bee1dc22a969fd1e0b248d",
+  "code/atlaslib/tql_mbu.py": "3c335b53a84b49ca978418d1ea997560a9b6332c64c7ff1719782b4d99e64a97",
+  "code/atlaslib/transform.py": "56d8345aeed0c2a784a44a22e6fc8b3a10beb2fad3146b8cd287fe248ce9b219",
+  "code/run_job.py": "e7d1e44d01db5b1b976ffd51e1bba448eda48ea9396894bba9d9dea0d466bcaa"
+ },
+ "timestamp_start": "2026-11-15T11:44:20-03:00",
+ "seed": null,
+ "seed_note": "deterministic searches; greedy synthesis restarts use np.random.default_rng(0); MBU outcome seeds 0,1,2 plus all-zeros and all-ones (c4)",
+ "diag_guarded_on_unguarded_supports": {
+  "TQL+w": 101,
+  "TQL+f": 107,
+  "TQL+rg": 125,
+  "TQL+rx": 138
+ },
+ "echelon": {
+  "pivots": 11,
+  "synth": "pmh3/A",
+  "synth_cnots": 63,
+  "synth_all": {
+   "pmh1/A": 85,
+   "pmh2/A": 66,
+   "pmh3/A": 63,
+   "pmh4/A": 64,
+   "pmh5/A": 65,
+   "pmh6/A": 65,
+   "greedy_sum/A": 63,
+   "greedy_log/A": 66,
+   "greedy_sq/A": 63,
+   "pmh1/Ainv": 100,
+   "pmh2/Ainv": 84,
+   "pmh3/Ainv": 73,
+   "pmh4/Ainv": 72,
+   "pmh5/Ainv": 76,
+   "pmh6/Ainv": 75,
+   "greedy_sum/Ainv": 65,
+   "greedy_log/Ainv": 67,
+   "greedy_sq/Ainv": 65,
+   "pmh1/AT": 90,
+   "pmh2/AT": 80,
+   "pmh3/AT": 80,
+   "pmh4/AT": 81,
+   "pmh5/AT": 91,
+   "pmh6/AT": 92,
+   "greedy_sum/AT": 67,
+   "greedy_log/AT": 66,
+   "greedy_sq/AT": 72,
+   "pmh1/AinvT": 107,
+   "pmh2/AinvT": 70,
+   "pmh3/AinvT": 85,
+   "pmh4/AinvT": 83,
+   "pmh5/AinvT": 83,
+   "pmh6/AinvT": 83,
+   "greedy_sum/AinvT": 67,
+   "greedy_log/AinvT": 67,
+   "greedy_sq/AinvT": 70
+  },
+  "synth_s": 0.388
+ },
+ "rank": {
+  "rank": 11,
+  "dependent": 13,
+  "cnots": 47
+ },
+ "mbu": [
+  {
+   "guard": false,
+   "candidate": "TQL+w",
+   "flip": false,
+   "mbu_fid": {
+    "zeros": 1.0,
+    "ones": 1.0,
+    "random0": 1.0,
+    "random1": 1.0,
+    "random2": 1.0
+   },
+   "mbu_min_fid": 1.0,
+   "mbu_measurements": 10
+  },
+  {
+   "guard": true,
+   "candidate": "TQL+w",
+   "flip": false,
+   "mbu_fid": {
+    "zeros": 1.0,
+    "ones": 1.0,
+    "random0": 1.0,
+    "random1": 1.0,
+    "random2": 1.0
+   },
+   "mbu_min_fid": 1.0,
+   "mbu_measurements": 10
+  }
+ ],
+ "status": "success",
+ "records": [
+  {
+   "candidate": "TQL0/bal",
+   "backend": "TQL",
+   "objective": "none",
+   "guard": false,
+   "transform": [],
+   "cnot_noflip": 127,
+   "cnot_flip": 124,
+   "flip_used": true,
+   "fid_noflip": 0.9999999999999999,
+   "fid_flip": 0.9999999999999999,
+   "mode_noflip": "balanced",
+   "mode_flip": "balanced",
+   "noflip": {
+    "cnot": 127,
+    "toffoli": 13,
+    "rot": 29,
+    "nc": 42,
+    "anc": 6,
+    "anc_total": 5,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "flip": {
+    "cnot": 124,
+    "toffoli": 12,
+    "rot": 29,
+    "nc": 41,
+    "anc": 6,
+    "anc_total": 5,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "simulated": true,
+   "mode": "balanced",
+   "cnot": 124,
+   "cnot_loader": 124,
+   "T": 0,
+   "toffoli": 12,
+   "rot": 29,
+   "nc": 41,
+   "anc": 6,
+   "anc_total": 5,
+   "mask": 3071,
+   "fid": 0.9999999999999999,
+   "n_tau": 0,
+   "n_tofnone": 0,
+   "n_direct": 0,
+   "tof_and": 0,
+   "tof_none": 0,
+   "wall_s": 0.011
+  },
+  {
+   "candidate": "TQL0/coh",
+   "backend": "TQL",
+   "objective": "none",
+   "guard": false,
+   "transform": [],
+   "cnot_noflip": 126,
+   "cnot_flip": 123,
+   "flip_used": true,
+   "fid_noflip": 1.0,
+   "fid_flip": 1.0,
+   "mode_noflip": "cohesive",
+   "mode_flip": "cohesive",
+   "noflip": {
+    "cnot": 126,
+    "toffoli": 13,
+    "rot": 29,
+    "nc": 42,
+    "anc": 6,
+    "anc_total": 5,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "flip": {
+    "cnot": 123,
+    "toffoli": 12,
+    "rot": 29,
+    "nc": 41,
+    "anc": 6,
+    "anc_total": 5,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "simulated": true,
+   "mode": "cohesive",
+   "cnot": 123,
+   "cnot_loader": 123,
+   "T": 0,
+   "toffoli": 12,
+   "rot": 29,
+   "nc": 41,
+   "anc": 6,
+   "anc_total": 5,
+   "mask": 3071,
+   "fid": 1.0,
+   "n_tau": 0,
+   "n_tofnone": 0,
+   "n_direct": 0,
+   "tof_and": 0,
+   "tof_none": 0,
+   "wall_s": 0.018
+  },
+  {
+   "candidate": "TQL+w",
+   "backend": "TQL",
+   "objective": "weight",
+   "guard": false,
+   "transform": [
+    [
+     11,
+     12
+    ],
+    [
+     9,
+     14
+    ],
+    [
+     12,
+     14
+    ]
+   ],
+   "cnot_noflip": 101,
+   "cnot_flip": 105,
+   "flip_used": false,
+   "fid_noflip": 1.0,
+   "fid_flip": 1.0,
+   "mode_noflip": "cohesive",
+   "mode_flip": "balanced",
+   "noflip": {
+    "cnot": 101,
+    "toffoli": 10,
+    "rot": 29,
+    "nc": 39,
+    "anc": 6,
+    "anc_total": 5,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "flip": {
+    "cnot": 105,
+    "toffoli": 11,
+    "rot": 29,
+    "nc": 40,
+    "anc": 6,
+    "anc_total": 5,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "simulated": true,
+   "mode": "cohesive",
+   "cnot": 101,
+   "cnot_loader": 98,
+   "T": 3,
+   "toffoli": 10,
+   "rot": 29,
+   "nc": 39,
+   "anc": 6,
+   "anc_total": 5,
+   "mask": 3071,
+   "fid": 1.0,
+   "n_tau": 0,
+   "n_tofnone": 0,
+   "n_direct": 0,
+   "tof_and": 0,
+   "tof_none": 0,
+   "wall_s": 0.47,
+   "search_evals": 33,
+   "search_best": 101
+  },
+  {
+   "candidate": "TQL+f",
+   "backend": "TQL",
+   "objective": "fanout",
+   "guard": false,
+   "transform": [
+    [
+     12,
+     11
+    ],
+    [
+     16,
+     12
+    ],
+    [
+     1,
+     22
+    ],
+    [
+     3,
+     20
+    ],
+    [
+     5,
+     18
+    ],
+    [
+     8,
+     14
+    ]
+   ],
+   "cnot_noflip": 108,
+   "cnot_flip": 108,
+   "flip_used": false,
+   "fid_noflip": 1.0,
+   "fid_flip": 1.0,
+   "mode_noflip": "balanced",
+   "mode_flip": "balanced",
+   "noflip": {
+    "cnot": 108,
+    "toffoli": 11,
+    "rot": 29,
+    "nc": 40,
+    "anc": 5,
+    "anc_total": 4,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 1,
+    "tof_and": 0,
+    "tof_none": 1
+   },
+   "flip": {
+    "cnot": 108,
+    "toffoli": 11,
+    "rot": 29,
+    "nc": 40,
+    "anc": 5,
+    "anc_total": 4,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 1,
+    "tof_and": 0,
+    "tof_none": 1
+   },
+   "simulated": true,
+   "mode": "balanced",
+   "cnot": 108,
+   "cnot_loader": 102,
+   "T": 6,
+   "toffoli": 11,
+   "rot": 29,
+   "nc": 40,
+   "anc": 5,
+   "anc_total": 4,
+   "mask": 0,
+   "fid": 1.0,
+   "n_tau": 0,
+   "n_tofnone": 0,
+   "n_direct": 1,
+   "tof_and": 0,
+   "tof_none": 1,
+   "wall_s": 0.27,
+   "search_best": 108
+  },
+  {
+   "candidate": "TQL+rg",
+   "backend": "TQL",
+   "objective": "rank+weight",
+   "guard": false,
+   "transform": [
+    [
+     0,
+     11
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     0,
+     13
+    ],
+    [
+     1,
+     13
+    ],
+    [
+     3,
+     13
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     5,
+     13
+    ],
+    [
+     6,
+     13
+    ],
+    [
+     7,
+     13
+    ],
+    [
+     8,
+     13
+    ],
+    [
+     9,
+     13
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     1,
+     14
+    ],
+    [
+     3,
+     14
+    ],
+    [
+     4,
+     14
+    ],
+    [
+     5,
+     14
+    ],
+    [
+     6,
+     14
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     10,
+     14
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     0,
+     15
+    ],
+    [
+     1,
+     15
+    ],
+    [
+     3,
+     15
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     5,
+     15
+    ],
+    [
+     6,
+     15
+    ],
+    [
+     7,
+     15
+    ],
+    [
+     9,
+     15
+    ],
+    [
+     10,
+     15
+    ],
+    [
+     12,
+     15
+    ],
+    [
+     7,
+     16
+    ],
+    [
+     6,
+     17
+    ],
+    [
+     5,
+     18
+    ],
+    [
+     4,
+     19
+    ],
+    [
+     3,
+     20
+    ],
+    [
+     1,
+     22
+    ],
+    [
+     0,
+     23
+    ]
+   ],
+   "cnot_noflip": 126,
+   "cnot_flip": 132,
+   "flip_used": false,
+   "fid_noflip": 1.0,
+   "fid_flip": 0.9999999999999999,
+   "mode_noflip": "cohesive",
+   "mode_flip": "balanced",
+   "noflip": {
+    "cnot": 126,
+    "toffoli": 10,
+    "rot": 29,
+    "nc": 39,
+    "anc": 5,
+    "anc_total": 4,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 1,
+    "tof_and": 0,
+    "tof_none": 1
+   },
+   "flip": {
+    "cnot": 132,
+    "toffoli": 11,
+    "rot": 29,
+    "nc": 40,
+    "anc": 5,
+    "anc_total": 4,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 2,
+    "tof_and": 0,
+    "tof_none": 2
+   },
+   "simulated": true,
+   "mode": "cohesive",
+   "cnot": 126,
+   "cnot_loader": 79,
+   "T": 47,
+   "toffoli": 10,
+   "rot": 29,
+   "nc": 39,
+   "anc": 5,
+   "anc_total": 4,
+   "mask": 4095,
+   "fid": 1.0,
+   "n_tau": 0,
+   "n_tofnone": 0,
+   "n_direct": 1,
+   "tof_and": 0,
+   "tof_none": 1,
+   "wall_s": 0.115,
+   "search_evals": 7,
+   "search_best": 126,
+   "search_capped": false,
+   "rank": 11,
+   "dependent": 13,
+   "rank_cnots": 47
+  },
+  {
+   "candidate": "TQL+rx",
+   "backend": "TQL",
+   "objective": "echelon+xref",
+   "guard": false,
+   "transform": [
+    [
+     11,
+     12
+    ],
+    [
+     10,
+     13
+    ],
+    [
+     9,
+     14
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     12,
+     15
+    ],
+    [
+     7,
+     16
+    ],
+    [
+     6,
+     17
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     5,
+     12
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     11,
+     18
+    ],
+    [
+     7,
+     19
+    ],
+    [
+     8,
+     22
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     9,
+     12
+    ],
+    [
+     9,
+     15
+    ],
+    [
+     9,
+     16
+    ],
+    [
+     9,
+     17
+    ],
+    [
+     9,
+     18
+    ],
+    [
+     9,
+     19
+    ],
+    [
+     10,
+     9
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     9,
+     23
+    ],
+    [
+     11,
+     10
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     10,
+     20
+    ],
+    [
+     12,
+     15
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     10,
+     7
+    ],
+    [
+     10,
+     6
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "cnot_noflip": 138,
+   "cnot_flip": 137,
+   "flip_used": true,
+   "fid_noflip": 0.9999999999999999,
+   "fid_flip": 1.0,
+   "mode_noflip": "balanced",
+   "mode_flip": "balanced",
+   "noflip": {
+    "cnot": 138,
+    "toffoli": 11,
+    "rot": 29,
+    "nc": 40,
+    "anc": 10,
+    "anc_total": 9,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "flip": {
+    "cnot": 137,
+    "toffoli": 11,
+    "rot": 29,
+    "nc": 40,
+    "anc": 10,
+    "anc_total": 9,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "simulated": true,
+   "mode": "balanced",
+   "cnot": 137,
+   "cnot_loader": 74,
+   "T": 63,
+   "toffoli": 11,
+   "rot": 29,
+   "nc": 40,
+   "anc": 10,
+   "anc_total": 9,
+   "mask": 0,
+   "fid": 1.0,
+   "n_tau": 0,
+   "n_tofnone": 0,
+   "n_direct": 0,
+   "tof_and": 0,
+   "tof_none": 0,
+   "wall_s": 0.037,
+   "pivots": 11,
+   "synth": "pmh3/A",
+   "synth_cnots": 63,
+   "synth_all": {
+    "pmh1/A": 85,
+    "pmh2/A": 66,
+    "pmh3/A": 63,
+    "pmh4/A": 64,
+    "pmh5/A": 65,
+    "pmh6/A": 65,
+    "greedy_sum/A": 63,
+    "greedy_log/A": 66,
+    "greedy_sq/A": 63,
+    "pmh1/Ainv": 100,
+    "pmh2/Ainv": 84,
+    "pmh3/Ainv": 73,
+    "pmh4/Ainv": 72,
+    "pmh5/Ainv": 76,
+    "pmh6/Ainv": 75,
+    "greedy_sum/Ainv": 65,
+    "greedy_log/Ainv": 67,
+    "greedy_sq/Ainv": 65,
+    "pmh1/AT": 90,
+    "pmh2/AT": 80,
+    "pmh3/AT": 80,
+    "pmh4/AT": 81,
+    "pmh5/AT": 91,
+    "pmh6/AT": 92,
+    "greedy_sum/AT": 67,
+    "greedy_log/AT": 66,
+    "greedy_sq/AT": 72,
+    "pmh1/AinvT": 107,
+    "pmh2/AinvT": 70,
+    "pmh3/AinvT": 85,
+    "pmh4/AinvT": 83,
+    "pmh5/AinvT": 83,
+    "pmh6/AinvT": 83,
+    "greedy_sum/AinvT": 67,
+    "greedy_log/AinvT": 67,
+    "greedy_sq/AinvT": 70
+   },
+   "synth_s": 0.388
+  },
+  {
+   "candidate": "TQL0/bal",
+   "backend": "TQL",
+   "objective": "none",
+   "guard": true,
+   "transform": [],
+   "cnot_noflip": 127,
+   "cnot_flip": 124,
+   "flip_used": true,
+   "fid_noflip": 0.9999999999999999,
+   "fid_flip": 0.9999999999999999,
+   "mode_noflip": "balanced",
+   "mode_flip": "balanced",
+   "noflip": {
+    "cnot": 127,
+    "toffoli": 13,
+    "rot": 29,
+    "nc": 42,
+    "anc": 6,
+    "anc_total": 5,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "flip": {
+    "cnot": 124,
+    "toffoli": 12,
+    "rot": 29,
+    "nc": 41,
+    "anc": 6,
+    "anc_total": 5,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "simulated": true,
+   "mode": "balanced",
+   "cnot": 124,
+   "cnot_loader": 124,
+   "T": 0,
+   "toffoli": 12,
+   "rot": 29,
+   "nc": 41,
+   "anc": 6,
+   "anc_total": 5,
+   "mask": 3071,
+   "fid": 0.9999999999999999,
+   "n_tau": 0,
+   "n_tofnone": 0,
+   "n_direct": 0,
+   "tof_and": 0,
+   "tof_none": 0,
+   "wall_s": 0.01
+  },
+  {
+   "candidate": "TQL0/coh",
+   "backend": "TQL",
+   "objective": "none",
+   "guard": true,
+   "transform": [],
+   "cnot_noflip": 126,
+   "cnot_flip": 123,
+   "flip_used": true,
+   "fid_noflip": 1.0,
+   "fid_flip": 1.0,
+   "mode_noflip": "cohesive",
+   "mode_flip": "cohesive",
+   "noflip": {
+    "cnot": 126,
+    "toffoli": 13,
+    "rot": 29,
+    "nc": 42,
+    "anc": 6,
+    "anc_total": 5,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "flip": {
+    "cnot": 123,
+    "toffoli": 12,
+    "rot": 29,
+    "nc": 41,
+    "anc": 6,
+    "anc_total": 5,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "simulated": true,
+   "mode": "cohesive",
+   "cnot": 123,
+   "cnot_loader": 123,
+   "T": 0,
+   "toffoli": 12,
+   "rot": 29,
+   "nc": 41,
+   "anc": 6,
+   "anc_total": 5,
+   "mask": 3071,
+   "fid": 1.0,
+   "n_tau": 0,
+   "n_tofnone": 0,
+   "n_direct": 0,
+   "tof_and": 0,
+   "tof_none": 0,
+   "wall_s": 0.021
+  },
+  {
+   "candidate": "TQL+w",
+   "backend": "TQL",
+   "objective": "weight",
+   "guard": true,
+   "transform": [
+    [
+     11,
+     12
+    ],
+    [
+     7,
+     16
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     12,
+     15
+    ],
+    [
+     9,
+     14
+    ],
+    [
+     12,
+     14
+    ]
+   ],
+   "cnot_noflip": 97,
+   "cnot_flip": 102,
+   "flip_used": false,
+   "fid_noflip": 1.0,
+   "fid_flip": 1.0,
+   "mode_noflip": "cohesive",
+   "mode_flip": "cohesive",
+   "noflip": {
+    "cnot": 97,
+    "toffoli": 10,
+    "rot": 29,
+    "nc": 39,
+    "anc": 6,
+    "anc_total": 5,
+    "n_tau": 1,
+    "n_tofnone": 1,
+    "n_direct": 0,
+    "tof_and": 1,
+    "tof_none": 1
+   },
+   "flip": {
+    "cnot": 102,
+    "toffoli": 11,
+    "rot": 29,
+    "nc": 40,
+    "anc": 6,
+    "anc_total": 5,
+    "n_tau": 2,
+    "n_tofnone": 2,
+    "n_direct": 0,
+    "tof_and": 2,
+    "tof_none": 2
+   },
+   "simulated": true,
+   "mode": "cohesive",
+   "cnot": 97,
+   "cnot_loader": 90,
+   "T": 7,
+   "toffoli": 10,
+   "rot": 29,
+   "nc": 39,
+   "anc": 6,
+   "anc_total": 5,
+   "mask": 3071,
+   "fid": 1.0,
+   "n_tau": 1,
+   "n_tofnone": 1,
+   "n_direct": 0,
+   "tof_and": 1,
+   "tof_none": 1,
+   "wall_s": 0.635,
+   "search_evals": 47,
+   "search_best": 97
+  },
+  {
+   "candidate": "TQL+f",
+   "backend": "TQL",
+   "objective": "fanout",
+   "guard": true,
+   "transform": [
+    [
+     12,
+     11
+    ],
+    [
+     16,
+     12
+    ],
+    [
+     1,
+     22
+    ],
+    [
+     3,
+     20
+    ],
+    [
+     5,
+     18
+    ],
+    [
+     8,
+     14
+    ]
+   ],
+   "cnot_noflip": 107,
+   "cnot_flip": 107,
+   "flip_used": false,
+   "fid_noflip": 1.0,
+   "fid_flip": 1.0,
+   "mode_noflip": "balanced",
+   "mode_flip": "balanced",
+   "noflip": {
+    "cnot": 107,
+    "toffoli": 11,
+    "rot": 29,
+    "nc": 40,
+    "anc": 5,
+    "anc_total": 4,
+    "n_tau": 0,
+    "n_tofnone": 1,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 1
+   },
+   "flip": {
+    "cnot": 107,
+    "toffoli": 11,
+    "rot": 29,
+    "nc": 40,
+    "anc": 5,
+    "anc_total": 4,
+    "n_tau": 0,
+    "n_tofnone": 1,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 1
+   },
+   "simulated": true,
+   "mode": "balanced",
+   "cnot": 107,
+   "cnot_loader": 101,
+   "T": 6,
+   "toffoli": 11,
+   "rot": 29,
+   "nc": 40,
+   "anc": 5,
+   "anc_total": 4,
+   "mask": 0,
+   "fid": 1.0,
+   "n_tau": 0,
+   "n_tofnone": 1,
+   "n_direct": 0,
+   "tof_and": 0,
+   "tof_none": 1,
+   "wall_s": 0.255,
+   "search_best": 107
+  },
+  {
+   "candidate": "TQL+rg",
+   "backend": "TQL",
+   "objective": "rank+weight",
+   "guard": true,
+   "transform": [
+    [
+     0,
+     11
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     5,
+     11
+    ],
+    [
+     6,
+     11
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     9,
+     11
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     0,
+     13
+    ],
+    [
+     1,
+     13
+    ],
+    [
+     3,
+     13
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     5,
+     13
+    ],
+    [
+     6,
+     13
+    ],
+    [
+     7,
+     13
+    ],
+    [
+     8,
+     13
+    ],
+    [
+     9,
+     13
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     1,
+     14
+    ],
+    [
+     3,
+     14
+    ],
+    [
+     4,
+     14
+    ],
+    [
+     5,
+     14
+    ],
+    [
+     6,
+     14
+    ],
+    [
+     7,
+     14
+    ],
+    [
+     8,
+     14
+    ],
+    [
+     10,
+     14
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     0,
+     15
+    ],
+    [
+     1,
+     15
+    ],
+    [
+     3,
+     15
+    ],
+    [
+     4,
+     15
+    ],
+    [
+     5,
+     15
+    ],
+    [
+     6,
+     15
+    ],
+    [
+     7,
+     15
+    ],
+    [
+     9,
+     15
+    ],
+    [
+     10,
+     15
+    ],
+    [
+     12,
+     15
+    ],
+    [
+     7,
+     16
+    ],
+    [
+     6,
+     17
+    ],
+    [
+     5,
+     18
+    ],
+    [
+     4,
+     19
+    ],
+    [
+     3,
+     20
+    ],
+    [
+     1,
+     22
+    ],
+    [
+     0,
+     23
+    ],
+    [
+     1,
+     10
+    ]
+   ],
+   "cnot_noflip": 123,
+   "cnot_flip": 126,
+   "flip_used": false,
+   "fid_noflip": 1.0,
+   "fid_flip": 1.0,
+   "mode_noflip": "cohesive",
+   "mode_flip": "balanced",
+   "noflip": {
+    "cnot": 123,
+    "toffoli": 9,
+    "rot": 29,
+    "nc": 38,
+    "anc": 4,
+    "anc_total": 3,
+    "n_tau": 1,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 1,
+    "tof_none": 0
+   },
+   "flip": {
+    "cnot": 126,
+    "toffoli": 10,
+    "rot": 29,
+    "nc": 39,
+    "anc": 5,
+    "anc_total": 4,
+    "n_tau": 0,
+    "n_tofnone": 1,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 1
+   },
+   "simulated": true,
+   "mode": "cohesive",
+   "cnot": 123,
+   "cnot_loader": 75,
+   "T": 48,
+   "toffoli": 9,
+   "rot": 29,
+   "nc": 38,
+   "anc": 4,
+   "anc_total": 3,
+   "mask": 4095,
+   "fid": 1.0,
+   "n_tau": 1,
+   "n_tofnone": 0,
+   "n_direct": 0,
+   "tof_and": 1,
+   "tof_none": 0,
+   "wall_s": 0.134,
+   "search_evals": 9,
+   "search_best": 123,
+   "search_capped": false,
+   "rank": 11,
+   "dependent": 13,
+   "rank_cnots": 47
+  },
+  {
+   "candidate": "TQL+rx",
+   "backend": "TQL",
+   "objective": "echelon+xref",
+   "guard": true,
+   "transform": [
+    [
+     11,
+     12
+    ],
+    [
+     10,
+     13
+    ],
+    [
+     9,
+     14
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     0,
+     10
+    ],
+    [
+     0,
+     11
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     1,
+     11
+    ],
+    [
+     9,
+     2
+    ],
+    [
+     2,
+     9
+    ],
+    [
+     2,
+     11
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     12,
+     15
+    ],
+    [
+     7,
+     16
+    ],
+    [
+     6,
+     17
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     3,
+     6
+    ],
+    [
+     3,
+     11
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     4,
+     7
+    ],
+    [
+     4,
+     11
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     5,
+     12
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     11,
+     18
+    ],
+    [
+     7,
+     19
+    ],
+    [
+     8,
+     22
+    ],
+    [
+     7,
+     6
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     11,
+     7
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     9,
+     12
+    ],
+    [
+     9,
+     15
+    ],
+    [
+     9,
+     16
+    ],
+    [
+     9,
+     17
+    ],
+    [
+     9,
+     18
+    ],
+    [
+     9,
+     19
+    ],
+    [
+     10,
+     9
+    ],
+    [
+     9,
+     10
+    ],
+    [
+     9,
+     23
+    ],
+    [
+     11,
+     10
+    ],
+    [
+     10,
+     11
+    ],
+    [
+     10,
+     20
+    ],
+    [
+     12,
+     15
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     12,
+     14
+    ],
+    [
+     10,
+     7
+    ],
+    [
+     10,
+     6
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     10,
+     3
+    ],
+    [
+     7,
+     5
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     8,
+     1
+    ],
+    [
+     8,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     10,
+     0
+    ],
+    [
+     9,
+     0
+    ],
+    [
+     7,
+     0
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     4,
+     0
+    ]
+   ],
+   "cnot_noflip": 138,
+   "cnot_flip": 137,
+   "flip_used": true,
+   "fid_noflip": 0.9999999999999999,
+   "fid_flip": 1.0,
+   "mode_noflip": "balanced",
+   "mode_flip": "balanced",
+   "noflip": {
+    "cnot": 138,
+    "toffoli": 11,
+    "rot": 29,
+    "nc": 40,
+    "anc": 10,
+    "anc_total": 9,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "flip": {
+    "cnot": 137,
+    "toffoli": 11,
+    "rot": 29,
+    "nc": 40,
+    "anc": 10,
+    "anc_total": 9,
+    "n_tau": 0,
+    "n_tofnone": 0,
+    "n_direct": 0,
+    "tof_and": 0,
+    "tof_none": 0
+   },
+   "simulated": true,
+   "mode": "balanced",
+   "cnot": 137,
+   "cnot_loader": 74,
+   "T": 63,
+   "toffoli": 11,
+   "rot": 29,
+   "nc": 40,
+   "anc": 10,
+   "anc_total": 9,
+   "mask": 0,
+   "fid": 1.0,
+   "n_tau": 0,
+   "n_tofnone": 0,
+   "n_direct": 0,
+   "tof_and": 0,
+   "tof_none": 0,
+   "wall_s": 0.037,
+   "pivots": 11,
+   "synth": "pmh3/A",
+   "synth_cnots": 63,
+   "synth_all": {
+    "pmh1/A": 85,
+    "pmh2/A": 66,
+    "pmh3/A": 63,
+    "pmh4/A": 64,
+    "pmh5/A": 65,
+    "pmh6/A": 65,
+    "greedy_sum/A": 63,
+    "greedy_log/A": 66,
+    "greedy_sq/A": 63,
+    "pmh1/Ainv": 100,
+    "pmh2/Ainv": 84,
+    "pmh3/Ainv": 73,
+    "pmh4/Ainv": 72,
+    "pmh5/Ainv": 76,
+    "pmh6/Ainv": 75,
+    "greedy_sum/Ainv": 65,
+    "greedy_log/Ainv": 67,
+    "greedy_sq/Ainv": 65,
+    "pmh1/AT": 90,
+    "pmh2/AT": 80,
+    "pmh3/AT": 80,
+    "pmh4/AT": 81,
+    "pmh5/AT": 91,
+    "pmh6/AT": 92,
+    "greedy_sum/AT": 67,
+    "greedy_log/AT": 66,
+    "greedy_sq/AT": 72,
+    "pmh1/AinvT": 107,
+    "pmh2/AinvT": 70,
+    "pmh3/AinvT": 85,
+    "pmh4/AinvT": 83,
+    "pmh5/AinvT": 83,
+    "pmh6/AinvT": 83,
+    "greedy_sum/AinvT": 67,
+    "greedy_log/AinvT": 67,
+    "greedy_sq/AinvT": 70
+   },
+   "synth_s": 0.388
+  }
+ ],
+ "notes": "",
+ "wallclock_seconds": 2.531,
+ "peak_memory_mb": 61.9,
+ "timestamp_end": "2026-11-15T11:44:23-03:00"
+}

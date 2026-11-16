@@ -1,0 +1,141 @@
+setting_id,M,truncation,variant,cnot_port,cnot_report,match,toffoli_port,toffoli_report,anc_port,anc_report,fid,clean,secs,k_reproducing,n_minus_1,check
+hub16,16,topM,DD natural order,1036,1036,True,137,137,7,7,1.0,True,0.12,,,"published; order port=natural, report=natural"
+hub16,16,topM,DD best order,995,995,True,136,136,6,6,1.0,True,0.12,,,"published; order port=balanced_first+swap, report=balanced_first+swap"
+hub16,16,topM,DD best order + control pruning,568,568,True,83,83,2,2,1.0,True,0.12,,,"published; order port=balanced_first+swap, report=balanced_first+swap"
+hub16,16,firstM,DD natural order,1036,1036,True,137,137,7,7,1.0,True,0.12,,,"published; order port=natural, report=natural; same support as topM, result reused"
+hub16,16,firstM,DD best order,995,995,True,136,136,6,6,1.0,True,0.12,,,"published; order port=balanced_first+swap, report=balanced_first+swap; same support as topM, result reused"
+hub16,16,firstM,DD best order + control pruning,568,568,True,83,83,2,2,1.0,True,0.12,,,"published; order port=balanced_first+swap, report=balanced_first+swap; same support as topM, result reused"
+hub16,64,topM,DD natural order,4679,4679,True,593,593,10,10,1.0,True,0.53,,,"published; order port=natural, report=natural"
+hub16,64,topM,DD best order,4679,4679,True,593,593,10,10,1.0,True,0.53,,,"published; order port=natural, report=natural"
+hub16,64,topM,DD best order + control pruning,1778,1778,True,250,250,3,3,1.0,True,0.53,,,"published; order port=natural, report=natural"
+hub16,64,firstM,DD natural order,4679,4679,True,593,593,10,10,1.0,True,0.53,,,"published; order port=natural, report=natural; same support as topM, result reused"
+hub16,64,firstM,DD best order,4679,4679,True,593,593,10,10,1.0,True,0.53,,,"published; order port=natural, report=natural; same support as topM, result reused"
+hub16,64,firstM,DD best order + control pruning,1778,1778,True,250,250,3,3,1.0,True,0.53,,,"published; order port=natural, report=natural; same support as topM, result reused"
+hub16,256,topM,DD natural order,22772,22772,True,2875,2875,13,13,1.0,True,3.57,,,"published; order port=natural, report=natural"
+hub16,256,topM,DD best order,22350,22350,True,2825,2825,12,12,1.0,True,3.57,,,"published; order port=alpha_beta+swap, report=alpha_beta+swap"
+hub16,256,topM,DD best order + control pruning,7580,7580,True,1068,1068,3,3,1.0,True,3.57,,,"published; order port=alpha_beta+swap, report=alpha_beta+swap"
+hub16,256,firstM,DD natural order,22772,22772,True,2875,2875,13,13,1.0,True,3.57,,,"published; order port=natural, report=natural; same support as topM, result reused"
+hub16,256,firstM,DD best order,22350,22350,True,2825,2825,12,12,1.0,True,3.57,,,"published; order port=alpha_beta+swap, report=alpha_beta+swap; same support as topM, result reused"
+hub16,256,firstM,DD best order + control pruning,7580,7580,True,1068,1068,3,3,1.0,True,3.57,,,"published; order port=alpha_beta+swap, report=alpha_beta+swap; same support as topM, result reused"
+hub16,1024,topM,DD natural order,104556,104556,True,13143,13143,13,13,0.9999999999999998,True,32.41,,,"published; order port=natural, report=natural"
+hub16,1024,topM,DD best order,99928,99928,True,12430,12430,13,13,1.0,True,32.41,,,"published; order port=alpha_beta+swap, report=alpha_beta+swap"
+hub16,1024,topM,DD best order + control pruning,25953,25953,True,3560,3560,3,3,1.0,True,32.41,,,"published; order port=alpha_beta+swap, report=alpha_beta+swap"
+hub16,1024,firstM,DD natural order,104556,104556,True,13143,13143,13,13,0.9999999999999998,True,32.41,,,"published; order port=natural, report=natural; same support as topM, result reused"
+hub16,1024,firstM,DD best order,99928,99928,True,12430,12430,13,13,1.0,True,32.41,,,"published; order port=alpha_beta+swap, report=alpha_beta+swap; same support as topM, result reused"
+hub16,1024,firstM,DD best order + control pruning,25953,25953,True,3560,3560,3,3,1.0,True,32.41,,,"published; order port=alpha_beta+swap, report=alpha_beta+swap; same support as topM, result reused"
+hub20,16,topM,DD natural order,1248,1248,True,168,168,9,9,1.0,True,0.16,,,"published; order port=natural, report=natural"
+hub20,16,topM,DD best order,1128,1128,True,159,159,5,5,0.9999999999999999,True,0.16,,,"published; order port=balanced_first+swap, report=balanced_first+swap"
+hub20,16,topM,DD best order + control pruning,693,698,False,102,103,3,3,0.9999999999999999,True,0.16,,,"published; order port=balanced_first+swap, report=balanced_first+swap"
+hub20,16,firstM,DD natural order,1248,1248,True,168,168,9,9,1.0,True,0.16,,,"published; order port=natural, report=natural; same support as topM, result reused"
+hub20,16,firstM,DD best order,1128,1128,True,159,159,5,5,0.9999999999999999,True,0.16,,,"published; order port=balanced_first+swap, report=balanced_first+swap; same support as topM, result reused"
+hub20,16,firstM,DD best order + control pruning,693,698,False,102,103,3,3,0.9999999999999999,True,0.16,,,"published; order port=balanced_first+swap, report=balanced_first+swap; same support as topM, result reused"
+hub20,64,topM,DD natural order,5260,5260,True,680,680,11,11,1.0,True,0.45,,,"published; order port=natural, report=natural"
+hub20,64,topM,DD best order,5158,5158,True,667,667,11,11,1.0,True,0.45,,,"published; order port=natural+swap, report=natural+swap"
+hub20,64,topM,DD best order + control pruning,2020,2020,True,293,293,3,3,1.0,True,0.45,,,"published; order port=natural+swap, report=natural+swap"
+hub20,64,firstM,DD natural order,5260,5260,True,680,680,11,11,1.0,True,0.45,,,"published; order port=natural, report=natural; same support as topM, result reused"
+hub20,64,firstM,DD best order,5158,5158,True,667,667,11,11,1.0,True,0.45,,,"published; order port=natural+swap, report=natural+swap; same support as topM, result reused"
+hub20,64,firstM,DD best order + control pruning,2020,2020,True,293,293,3,3,1.0,True,0.45,,,"published; order port=natural+swap, report=natural+swap; same support as topM, result reused"
+hub20,256,topM,DD natural order,25888,25888,True,3253,3253,16,16,1.0,True,3.6,,,"published; order port=natural, report=natural"
+hub20,256,topM,DD best order,25254,25254,True,3178,3178,16,16,1.0,True,3.6,,,"published; order port=natural+swap, report=natural+swap"
+hub20,256,topM,DD best order + control pruning,7392,7392,True,1034,1034,3,3,1.0,True,3.6,,,"published; order port=natural+swap, report=natural+swap"
+hub20,256,firstM,DD natural order,25888,25888,True,3253,3253,16,16,1.0,True,3.6,,,"published; order port=natural, report=natural; same support as topM, result reused"
+hub20,256,firstM,DD best order,25254,25254,True,3178,3178,16,16,1.0,True,3.6,,,"published; order port=natural+swap, report=natural+swap; same support as topM, result reused"
+hub20,256,firstM,DD best order + control pruning,7392,7392,True,1034,1034,3,3,1.0,True,3.6,,,"published; order port=natural+swap, report=natural+swap; same support as topM, result reused"
+hub20,1024,topM,DD natural order,114411,114411,True,14396,14396,17,17,1.0000000000000002,True,43.7,,,"published; order port=natural, report=natural"
+hub20,1024,topM,DD best order,112585,112585,True,14224,14224,15,15,1.0,True,43.7,,,"published; order port=alpha_beta+swap, report=alpha_beta+swap"
+hub20,1024,topM,DD best order + control pruning,31557,31557,True,4470,4470,3,3,1.0,True,43.7,,,"published; order port=alpha_beta+swap, report=alpha_beta+swap"
+hub20,1024,firstM,DD natural order,114411,114411,True,14396,14396,17,17,1.0000000000000002,True,43.7,,,"published; order port=natural, report=natural; same support as topM, result reused"
+hub20,1024,firstM,DD best order,112585,112585,True,14224,14224,15,15,1.0,True,43.7,,,"published; order port=alpha_beta+swap, report=alpha_beta+swap; same support as topM, result reused"
+hub20,1024,firstM,DD best order + control pruning,31557,31557,True,4470,4470,3,3,1.0,True,43.7,,,"published; order port=alpha_beta+swap, report=alpha_beta+swap; same support as topM, result reused"
+rand20,16,topM,DD natural order,1218,1221,False,174,174,5,6,0.9999999999999999,True,0.27,,,"published; order port=natural, report=natural"
+rand20,16,topM,DD best order,1196,1221,False,169,174,6,6,1.0,True,0.27,,,"published; order port=p1_desc+swap, report=natural"
+rand20,16,topM,DD best order + control pruning,773,808,False,117,122,2,3,1.0,True,0.27,,,"published; order port=p1_desc+swap, report=natural"
+rand20,16,firstM,DD natural order,1221,1221,True,174,174,6,6,1.0,True,0.14,,,"published; order port=natural, report=natural"
+rand20,16,firstM,DD best order,1221,1221,True,174,174,6,6,1.0,True,0.14,,,"published; order port=natural, report=natural"
+rand20,16,firstM,DD best order + control pruning,808,808,True,122,122,3,3,1.0,True,0.14,,,"published; order port=natural, report=natural"
+rand20,64,topM,DD natural order,5800,5873,False,799,808,8,8,1.0,True,0.7,,,"published; order port=natural, report=natural"
+rand20,64,topM,DD best order,5645,5835,False,774,803,8,8,1.0,True,0.7,,,"published; order port=p1_desc+swap, report=natural+swap"
+rand20,64,topM,DD best order + control pruning,3215,3359,False,489,512,2,2,1.0,True,0.7,,,"published; order port=p1_desc+swap, report=natural+swap"
+rand20,64,firstM,DD natural order,5873,5873,True,808,808,8,8,1.0,True,0.82,,,"published; order port=natural, report=natural"
+rand20,64,firstM,DD best order,5835,5835,True,803,803,8,8,1.0,True,0.82,,,"published; order port=natural+swap, report=natural+swap"
+rand20,64,firstM,DD best order + control pruning,3359,3359,True,512,512,2,2,1.0,True,0.82,,,"published; order port=natural+swap, report=natural+swap"
+rand20,256,topM,DD natural order,26214,26590,False,3514,3572,11,11,1.0,True,6.52,,,"published; order port=natural, report=natural"
+rand20,256,topM,DD best order,26058,26235,False,3488,3514,11,10,1.0000000000000004,True,6.52,,,"published; order port=p1_desc+swap, report=p1_desc+swap"
+rand20,256,topM,DD best order + control pruning,12248,12419,False,1852,1876,3,3,1.0000000000000004,True,6.52,,,"published; order port=p1_desc+swap, report=p1_desc+swap"
+rand20,256,firstM,DD natural order,26590,26590,True,3572,3572,11,11,0.9999999999999998,True,6.33,,,"published; order port=natural, report=natural"
+rand20,256,firstM,DD best order,26235,26235,True,3514,3514,10,10,0.9999999999999996,True,6.33,,,"published; order port=p1_desc+swap, report=p1_desc+swap"
+rand20,256,firstM,DD best order + control pruning,12419,12419,True,1876,1876,3,3,0.9999999999999996,True,6.33,,,"published; order port=p1_desc+swap, report=p1_desc+swap"
+rand20,1024,topM,DD natural order,116187,116187,True,15245,15245,13,13,0.9999999999999997,True,58.17,,,"published; order port=natural, report=natural"
+rand20,1024,topM,DD best order,115515,115515,True,15138,15138,13,13,1.0000000000000002,True,58.17,,,"published; order port=p1_desc+swap, report=p1_desc+swap"
+rand20,1024,topM,DD best order + control pruning,44329,44329,True,6619,6619,3,3,1.0000000000000002,True,58.17,,,"published; order port=p1_desc+swap, report=p1_desc+swap"
+rand20,1024,firstM,DD natural order,116187,116187,True,15245,15245,13,13,1.000000000000001,True,72.84,,,"published; order port=natural, report=natural"
+rand20,1024,firstM,DD best order,115515,115515,True,15138,15138,13,13,1.0000000000000009,True,72.84,,,"published; order port=p1_desc+swap, report=p1_desc+swap"
+rand20,1024,firstM,DD best order + control pruning,44329,44329,True,6619,6619,3,3,1.0000000000000009,True,72.84,,,"published; order port=p1_desc+swap, report=p1_desc+swap"
+hub32,16,topM,DD natural order,855,855,True,108,108,7,7,1.0,True,0.21,,,"published; order port=natural, report=natural"
+hub32,16,topM,DD best order,825,825,True,104,104,7,7,1.0,True,0.21,,,"published; order port=natural+swap, report=natural+swap"
+hub32,16,topM,DD best order + control pruning,364,364,True,49,49,2,2,1.0,True,0.21,,,"published; order port=natural+swap, report=natural+swap"
+hub32,16,firstM,DD natural order,855,855,True,108,108,7,7,1.0,True,0.21,,,"published; order port=natural, report=natural; same support as topM, result reused"
+hub32,16,firstM,DD best order,825,825,True,104,104,7,7,1.0,True,0.21,,,"published; order port=natural+swap, report=natural+swap; same support as topM, result reused"
+hub32,16,firstM,DD best order + control pruning,364,364,True,49,49,2,2,1.0,True,0.21,,,"published; order port=natural+swap, report=natural+swap; same support as topM, result reused"
+hub32,64,topM,DD natural order,6886,6886,True,884,884,19,19,1.0000000000000004,True,0.92,,,"published; order port=natural, report=natural"
+hub32,64,topM,DD best order,6626,6626,True,851,851,19,19,1.0,True,0.92,,,"published; order port=natural+swap, report=natural+swap"
+hub32,64,topM,DD best order + control pruning,2108,2108,True,300,300,3,3,1.0,True,0.92,,,"published; order port=natural+swap, report=natural+swap"
+hub32,64,firstM,DD natural order,6886,6886,True,884,884,19,19,1.0000000000000004,True,0.92,,,"published; order port=natural, report=natural; same support as topM, result reused"
+hub32,64,firstM,DD best order,6626,6626,True,851,851,19,19,1.0,True,0.92,,,"published; order port=natural+swap, report=natural+swap; same support as topM, result reused"
+hub32,64,firstM,DD best order + control pruning,2108,2108,True,300,300,3,3,1.0,True,0.92,,,"published; order port=natural+swap, report=natural+swap; same support as topM, result reused"
+rand32,16,topM,DD natural order,1780,1736,False,266,257,5,6,1.0,True,0.33,,,"published; order port=natural, report=natural"
+rand32,16,topM,DD best order,1699,1730,False,251,256,6,6,1.0,True,0.33,,,"published; order port=p1_desc+swap, report=natural+swap"
+rand32,16,topM,DD best order + control pruning,1214,1224,False,187,186,3,3,1.0,True,0.33,,,"published; order port=p1_desc+swap, report=natural+swap"
+rand32,16,firstM,DD natural order,1736,1736,True,257,257,6,6,1.0,True,0.34,,,"published; order port=natural, report=natural"
+rand32,16,firstM,DD best order,1730,1730,True,256,256,6,6,1.0,True,0.34,,,"published; order port=natural+swap, report=natural+swap"
+rand32,16,firstM,DD best order + control pruning,1224,1224,True,186,186,3,3,1.0,True,0.34,,,"published; order port=natural+swap, report=natural+swap"
+rand32,64,topM,DD natural order,8307,8130,False,1211,1185,9,9,1.0,True,3.04,,,"published; order port=natural, report=natural"
+rand32,64,topM,DD best order,7959,8013,False,1158,1166,9,8,1.0000000000000004,True,3.04,,,"published; order port=p1_desc+swap, report=p1_desc+swap"
+rand32,64,topM,DD best order + control pruning,5430,5527,False,857,871,3,2,1.0000000000000004,True,3.04,,,"published; order port=p1_desc+swap, report=p1_desc+swap"
+rand32,64,firstM,DD natural order,8130,8130,True,1185,1185,9,9,1.0000000000000004,True,1.6,,,"published; order port=natural, report=natural"
+rand32,64,firstM,DD best order,8013,8013,True,1166,1166,8,8,1.0000000000000004,True,1.6,,,"published; order port=p1_desc+swap, report=p1_desc+swap"
+rand32,64,firstM,DD best order + control pruning,5527,5527,True,871,871,2,2,1.0000000000000004,True,1.6,,,"published; order port=p1_desc+swap, report=p1_desc+swap"
+hub16,16,firstM,"DD best order (order-search scan, paper cost)",995,995,True,,,,,,,0.13,10..15,15,full pass (15 swaps) cost=995 order=balanced_first+swap; report order=balanced_first+swap; cost after k swaps: k=0:1011
+hub16,64,firstM,"DD best order (order-search scan, paper cost)",4679,4679,True,,,,,,,0.48,0..15,15,full pass (15 swaps) cost=4679 order=natural; report order=natural; cost after k swaps: k=0:4679
+hub16,256,firstM,"DD best order (order-search scan, paper cost)",22350,22350,True,,,,,,,1.33,13..15,15,full pass (15 swaps) cost=22350 order=alpha_beta+swap; report order=alpha_beta+swap; cost after k swaps: k=0:22500
+hub16,1024,firstM,"DD best order (order-search scan, paper cost)",99928,99928,True,,,,,,,3.21,14..15,15,full pass (15 swaps) cost=99928 order=alpha_beta+swap; report order=alpha_beta+swap; cost after k swaps: k=0:100896
+hub20,16,firstM,"DD best order (order-search scan, paper cost)",1128,1128,True,,,,,,,0.09,9..19,19,full pass (19 swaps) cost=1128 order=balanced_first+swap; report order=balanced_first+swap; cost after k swaps: k=0:1179
+hub20,64,firstM,"DD best order (order-search scan, paper cost)",5158,5158,True,,,,,,,0.27,7..19,19,full pass (19 swaps) cost=5158 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:5260
+hub20,256,firstM,"DD best order (order-search scan, paper cost)",25254,25254,True,,,,,,,1.12,16..19,19,full pass (19 swaps) cost=25254 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:25888
+hub20,1024,firstM,"DD best order (order-search scan, paper cost)",112585,112585,True,,,,,,,4.84,16..19,19,full pass (19 swaps) cost=112585 order=alpha_beta+swap; report order=alpha_beta+swap; cost after k swaps: k=0:113145
+hub24,16,firstM,"DD best order (order-search scan, paper cost)",1297,1297,True,,,,,,,0.19,5..23,23,full pass (23 swaps) cost=1297 order=balanced_first+swap; report order=balanced_first+swap; cost after k swaps: k=0:1356
+hub24,64,firstM,"DD best order (order-search scan, paper cost)",5888,5888,True,,,,,,,0.56,9..23,23,full pass (23 swaps) cost=5888 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:6002
+hub24,256,firstM,"DD best order (order-search scan, paper cost)",26822,26822,True,,,,,,,2.25,16..23,23,full pass (23 swaps) cost=26822 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:27192
+hub24,1024,firstM,"DD best order (order-search scan, paper cost)",123427,123427,True,,,,,,,10.48,19..23,23,full pass (23 swaps) cost=123427 order=alpha_beta+swap; report order=alpha_beta+swap; cost after k swaps: k=0:124944
+hub32,16,firstM,"DD best order (order-search scan, paper cost)",825,825,True,,,,,,,0.35,12..31,31,full pass (31 swaps) cost=825 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:855
+hub32,64,firstM,"DD best order (order-search scan, paper cost)",6626,6626,True,,,,,,,1.55,12..31,31,full pass (31 swaps) cost=6626 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:6886
+hub32,256,firstM,"DD best order (order-search scan, paper cost)",31329,31329,True,,,,,,,3.42,22..31,31,full pass (31 swaps) cost=31329 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:31795
+hub32,1024,firstM,"DD best order (order-search scan, paper cost)",134361,134361,True,,,,,,,7.59,28..31,31,full pass (31 swaps) cost=134361 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:136223
+hub48,16,firstM,"DD best order (order-search scan, paper cost)",833,833,True,,,,,,,0.59,20..47,47,full pass (47 swaps) cost=833 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:863
+hub48,64,firstM,"DD best order (order-search scan, paper cost)",5785,5785,True,,,,,,,1.03,20..47,47,full pass (47 swaps) cost=5785 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:6073
+hub48,256,firstM,"DD best order (order-search scan, paper cost)",41439,41439,True,,,,,,,5.7,34..47,47,full pass (47 swaps) cost=41439 order=alpha_beta+swap; report order=alpha_beta+swap; cost after k swaps: k=0:43220
+hub48,1024,firstM,"DD best order (order-search scan, paper cost)",182142,182142,True,,,,,,,31.42,38..47,47,full pass (47 swaps) cost=182142 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:186406
+hub60,16,firstM,"DD best order (order-search scan, paper cost)",839,839,True,,,,,,,0.76,26..59,59,full pass (59 swaps) cost=839 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:869
+hub60,64,firstM,"DD best order (order-search scan, paper cost)",5786,5786,True,,,,,,,2.05,26..59,59,full pass (59 swaps) cost=5786 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:6080
+hub60,256,firstM,"DD best order (order-search scan, paper cost)",42790,42790,True,,,,,,,9.61,43..59,59,full pass (59 swaps) cost=42790 order=alpha_beta+swap; report order=alpha_beta+swap; cost after k swaps: k=0:44592
+hub60,1024,firstM,"DD best order (order-search scan, paper cost)",209210,209210,True,,,,,,,34.43,46..59,59,full pass (59 swaps) cost=209210 order=alpha_beta+swap; report order=alpha_beta+swap; cost after k swaps: k=0:215704
+rand20,16,firstM,"DD best order (order-search scan, paper cost)",1221,1221,True,,,,,,,0.1,0..19,19,full pass (19 swaps) cost=1221 order=natural; report order=natural; cost after k swaps: k=0:1221
+rand20,64,firstM,"DD best order (order-search scan, paper cost)",5835,5835,True,,,,,,,0.46,9..19,19,full pass (19 swaps) cost=5835 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:5873
+rand20,256,firstM,"DD best order (order-search scan, paper cost)",26235,26235,True,,,,,,,2.28,16..19,19,full pass (19 swaps) cost=26235 order=p1_desc+swap; report order=p1_desc+swap; cost after k swaps: k=0:26336
+rand20,1024,firstM,"DD best order (order-search scan, paper cost)",115515,115515,True,,,,,,,10.96,14..19,19,full pass (19 swaps) cost=115515 order=p1_desc+swap; report order=p1_desc+swap; cost after k swaps: k=0:115781
+rand32,16,firstM,"DD best order (order-search scan, paper cost)",1730,1730,True,,,,,,,0.45,9..31,31,full pass (31 swaps) cost=1730 order=natural+swap; report order=natural+swap; cost after k swaps: k=0:1736
+rand32,64,firstM,"DD best order (order-search scan, paper cost)",8013,8013,True,,,,,,,2.13,8..31,31,full pass (31 swaps) cost=8013 order=p1_desc+swap; report order=p1_desc+swap; cost after k swaps: k=0:8047
+rand32,256,firstM,"DD best order (order-search scan, paper cost)",34939,34939,True,,,,,,,5.41,18..31,31,full pass (31 swaps) cost=34939 order=alpha_beta+swap; report order=alpha_beta+swap; cost after k swaps: k=0:34975
+rand32,1024,firstM,"DD best order (order-search scan, paper cost)",151435,151435,True,,,,,,,16.26,19..31,31,full pass (31 swaps) cost=151435 order=p1_desc+swap; report order=p1_desc+swap; cost after k swaps: k=0:151873
+rand48,16,firstM,"DD best order (order-search scan, paper cost)",2370,2370,True,,,,,,,0.81,11..47,47,full pass (47 swaps) cost=2370 order=p1_desc+swap; report order=p1_desc+swap; cost after k swaps: k=0:2408
+rand48,64,firstM,"DD best order (order-search scan, paper cost)",10832,10832,True,,,,,,,4.12,11..47,47,full pass (47 swaps) cost=10832 order=p1_desc+swap; report order=p1_desc+swap; cost after k swaps: k=0:10899
+rand48,256,firstM,"DD best order (order-search scan, paper cost)",47090,47090,True,,,,,,,14.2,12..47,47,full pass (47 swaps) cost=47090 order=balanced_first+swap; report order=balanced_first+swap; cost after k swaps: k=0:47159
+rand48,1024,firstM,"DD best order (order-search scan, paper cost)",200381,200381,True,,,,,,,47.49,16..47,47,full pass (47 swaps) cost=200381 order=p1_desc+swap; report order=p1_desc+swap; cost after k swaps: k=0:200723
+rand60,16,firstM,"DD best order (order-search scan, paper cost)",2935,2935,True,,,,,,,1.55,3..59,59,full pass (59 swaps) cost=2935 order=p1_desc+swap; report order=p1_desc+swap; cost after k swaps: k=0:2945
+rand60,64,firstM,"DD best order (order-search scan, paper cost)",13224,13224,True,,,,,,,5.55,11..59,59,full pass (59 swaps) cost=13224 order=alpha_beta+swap; report order=alpha_beta+swap; cost after k swaps: k=0:13300
+rand60,256,firstM,"DD best order (order-search scan, paper cost)",56423,56423,True,,,,,,,19.29,11..59,59,full pass (59 swaps) cost=56423 order=p1_desc+swap; report order=p1_desc+swap; cost after k swaps: k=0:56523
+rand60,1024,firstM,"DD best order (order-search scan, paper cost)",237115,237115,True,,,,,,,63.73,17..59,59,full pass (59 swaps) cost=237115 order=p1_desc+swap; report order=p1_desc+swap; cost after k swaps: k=0:237359
+rand20,64,firstM,check: run() twice identical,1,1,True,,,,,,,,,,determinism
+all40,,,check: table column == DD-Mozafari (ordem natural),0,40,False,,,,,,,,,,CSV-only cross-check
+all40,,,check: table column == DD-Mozafari (melhor ordem),0,40,False,,,,,,,,,,CSV-only cross-check
+all40,,,check: table column == DD-Mozafari + poda de controles,40,40,True,,,,,,,,,,CSV-only cross-check

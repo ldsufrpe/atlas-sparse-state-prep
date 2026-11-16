@@ -1,0 +1,173 @@
+{
+ "figures": [
+  {
+   "title": "ATLAS CNOT, closed / v2 (benchmark settings)",
+   "plot_type": "bar",
+   "x_axis": "instance_id",
+   "y_axis": "reduction_safe",
+   "z_axis": null,
+   "series": "M",
+   "filters": {
+    "set": "bench"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "Best published / ATLAS v2 (benchmark settings)",
+   "plot_type": "bar",
+   "x_axis": "instance_id",
+   "y_axis": "ratio_safe",
+   "z_axis": null,
+   "series": "M",
+   "filters": {
+    "set": "bench"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "Best published / closed ATLAS (benchmark settings)",
+   "plot_type": "bar",
+   "x_axis": "instance_id",
+   "y_axis": "ratio_none",
+   "z_axis": null,
+   "series": "M",
+   "filters": {
+    "set": "bench"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "Gain of the extended pool alone vs M",
+   "plot_type": "scatter",
+   "x_axis": "M",
+   "y_axis": "gain_P",
+   "z_axis": null,
+   "series": "family",
+   "filters": {
+    "set": "bench"
+   },
+   "log_scale_x": true,
+   "log_scale_y": false
+  },
+  {
+   "title": "Gain of the guarded rule alone vs M",
+   "plot_type": "scatter",
+   "x_axis": "M",
+   "y_axis": "gain_G",
+   "z_axis": null,
+   "series": "family",
+   "filters": {
+    "set": "bench"
+   },
+   "log_scale_x": true,
+   "log_scale_y": false
+  },
+  {
+   "title": "Gain of the mask flip alone vs M",
+   "plot_type": "scatter",
+   "x_axis": "M",
+   "y_axis": "gain_F",
+   "z_axis": null,
+   "series": "family",
+   "filters": {
+    "set": "bench"
+   },
+   "log_scale_x": true,
+   "log_scale_y": false
+  },
+  {
+   "title": "ATLAS CNOT, closed / v2 (Chen et al. instances)",
+   "plot_type": "scatter",
+   "x_axis": "n",
+   "y_axis": "reduction_safe",
+   "z_axis": null,
+   "series": "family",
+   "filters": {
+    "set": "chen"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "ATLAS CNOT, closed / v2 (random replicates)",
+   "plot_type": "scatter",
+   "x_axis": "M",
+   "y_axis": "reduction_safe",
+   "z_axis": null,
+   "series": "n",
+   "filters": {
+    "set": "rep"
+   },
+   "log_scale_x": true,
+   "log_scale_y": false
+  },
+  {
+   "title": "Best published / closed ATLAS at AND cost 4 (measurement-based class)",
+   "plot_type": "bar",
+   "x_axis": "instance_id",
+   "y_axis": "ratio_none",
+   "z_axis": null,
+   "series": "M",
+   "filters": {
+    "set": "c4"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "Best published / ATLAS v2 at AND cost 4 (measurement-based class)",
+   "plot_type": "bar",
+   "x_axis": "instance_id",
+   "y_axis": "ratio_safe",
+   "z_axis": null,
+   "series": "M",
+   "filters": {
+    "set": "c4"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "Best published / ATLAS v2 at AND cost 5 (measurement-based class)",
+   "plot_type": "bar",
+   "x_axis": "instance_id",
+   "y_axis": "ratio_safe",
+   "z_axis": null,
+   "series": "M",
+   "filters": {
+    "set": "c5"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "Best published / ATLAS v2 at AND cost 6 (unitary class)",
+   "plot_type": "bar",
+   "x_axis": "instance_id",
+   "y_axis": "ratio_safe",
+   "z_axis": null,
+   "series": "M",
+   "filters": {
+    "set": "c6"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "ATLAS CNOT, closed / v2-unsafe (three changes without the closed pool, AND cost 4)",
+   "plot_type": "bar",
+   "x_axis": "instance_id",
+   "y_axis": "reduction_GPF",
+   "z_axis": null,
+   "series": "M",
+   "filters": {
+    "set": "c4"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+ecd4a2ef397b1399120078f31f1ed567a42e4772a0a6391076d27cf5db9f4a43  data/estados_base_benchmark.npz
+4595ee7584cad7e8fc2a4debc71f4ece6f2c9e4cb3a6a3fc30f3049f5d29c794  data/estados_base_n_grande.npz

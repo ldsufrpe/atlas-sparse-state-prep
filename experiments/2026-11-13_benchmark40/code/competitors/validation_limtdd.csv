@@ -1,0 +1,117 @@
+setting_id,M,truncation,variant,cnot_port,cnot_report,match,toffoli_port,toffoli_report,rot_port,rot_report,anc_port,anc_report,fid,clean,order,report_file,seconds_all_variants,note,cost_fn,cost_build_agree,build_fid
+hub16,16,topM,LimTDD no ancilla,1177,1177,True,138.0,138.0,29.0,29.0,5.0,5.0,0.9999999999999999,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.02,,,,
+hub16,16,topM,LimTDD 1 ancilla,377,377,True,38.0,38.0,29.0,29.0,4.0,4.0,0.9999999999999999,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.02,,,,
+hub16,16,topM,LimTDD multi-ancilla,233,233,True,20.0,20.0,29.0,29.0,5.0,5.0,0.9999999999999999,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.02,,233.0,True,0.9999999999999999
+hub16,16,topM,LimTDD multi-ancilla + affine (incl. transform CNOTs),233,233,True,,,,,,,,,,limtdd_afim_benchmark.csv,0.13,T=[]; 8 exact evaluations; deterministic cap hit=False,,,
+hub16,16,firstM,LimTDD no ancilla,1177,1177,True,138.0,138.0,29.0,29.0,5.0,5.0,0.9999999999999999,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.02,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub16,16,firstM,LimTDD 1 ancilla,377,377,True,38.0,38.0,29.0,29.0,4.0,4.0,0.9999999999999999,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.02,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub16,16,firstM,LimTDD multi-ancilla,233,233,True,20.0,20.0,29.0,29.0,5.0,5.0,0.9999999999999999,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.02,support identical to the other truncation (same order and amplitudes): result reused,233.0,True,0.9999999999999999
+hub16,16,firstM,LimTDD multi-ancilla + affine (incl. transform CNOTs),233,233,True,,,,,,,,,,limtdd_afim_benchmark.csv,0.17,T=[]; 8 exact evaluations; deterministic cap hit=False,,,
+hub16,64,topM,LimTDD no ancilla,9147,9147,True,1105.0,1105.0,125.0,125.0,10.0,10.0,1.0000000000000002,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.13,,,,
+hub16,64,topM,LimTDD 1 ancilla,3379,3379,True,384.0,384.0,125.0,125.0,9.0,9.0,1.0000000000000002,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.13,,,,
+hub16,64,topM,LimTDD multi-ancilla,1059,1059,True,94.0,94.0,125.0,125.0,10.0,10.0,1.0000000000000002,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.13,,1059.0,True,1.0000000000000002
+hub16,64,topM,LimTDD multi-ancilla + affine (incl. transform CNOTs),1059,1059,True,,,,,,,,,,limtdd_afim_benchmark.csv,0.65,T=[]; 8 exact evaluations; deterministic cap hit=False,,,
+hub16,64,firstM,LimTDD no ancilla,9147,9147,True,1105.0,1105.0,125.0,125.0,10.0,10.0,1.0000000000000002,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.13,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub16,64,firstM,LimTDD 1 ancilla,3379,3379,True,384.0,384.0,125.0,125.0,9.0,9.0,1.0000000000000002,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.13,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub16,64,firstM,LimTDD multi-ancilla,1059,1059,True,94.0,94.0,125.0,125.0,10.0,10.0,1.0000000000000002,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.13,support identical to the other truncation (same order and amplitudes): result reused,1059.0,True,1.0000000000000002
+hub16,64,firstM,LimTDD multi-ancilla + affine (incl. transform CNOTs),1059,1059,True,,,,,,,,,,limtdd_afim_benchmark.csv,0.57,T=[]; 8 exact evaluations; deterministic cap hit=False,,,
+hub16,256,topM,LimTDD no ancilla,55198,55198,True,6736.0,6736.0,509.0,509.0,11.0,11.0,1.0000000000000004,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.86,,,,
+hub16,256,topM,LimTDD 1 ancilla,19934,19934,True,2328.0,2328.0,509.0,509.0,10.0,10.0,1.0000000000000004,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.86,,,,
+hub16,256,topM,LimTDD multi-ancilla,4489,4489,True,398.0,398.0,509.0,509.0,12.0,12.0,0.9999999999999996,True,natural,limtdd_benchmark.csv,0.86,,4489.0,True,0.9999999999999996
+hub16,256,firstM,LimTDD no ancilla,55198,55198,True,6736.0,6736.0,509.0,509.0,11.0,11.0,1.0000000000000004,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.86,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub16,256,firstM,LimTDD 1 ancilla,19934,19934,True,2328.0,2328.0,509.0,509.0,10.0,10.0,1.0000000000000004,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.86,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub16,256,firstM,LimTDD multi-ancilla,4489,4489,True,398.0,398.0,509.0,509.0,12.0,12.0,0.9999999999999996,True,natural,limtdd_benchmark.csv,0.86,support identical to the other truncation (same order and amplitudes): result reused,4489.0,True,0.9999999999999996
+hub16,1024,topM,LimTDD no ancilla,280990,280990,True,34450.0,34450.0,2045.0,2045.0,12.0,12.0,1.0000000000000009,True,entropia_alta_no_topo,limtdd_benchmark.csv,9.05,,,,
+hub16,1024,topM,LimTDD 1 ancilla,103291,103291,True,12240.0,12240.0,2045.0,2045.0,11.0,11.0,1.0,True,entropia_baixa_no_topo,limtdd_benchmark.csv,9.05,,,,
+hub16,1024,topM,LimTDD multi-ancilla,17985,17985,True,1566.0,1566.0,2045.0,2045.0,12.0,12.0,0.9999999999999988,True,natural,limtdd_benchmark.csv,9.05,,17985.0,True,0.9999999999999988
+hub16,1024,firstM,LimTDD no ancilla,280990,280990,True,34450.0,34450.0,2045.0,2045.0,12.0,12.0,1.0000000000000009,True,entropia_alta_no_topo,limtdd_benchmark.csv,9.05,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub16,1024,firstM,LimTDD 1 ancilla,103291,103291,True,12240.0,12240.0,2045.0,2045.0,11.0,11.0,1.0,True,entropia_baixa_no_topo,limtdd_benchmark.csv,9.05,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub16,1024,firstM,LimTDD multi-ancilla,17985,17985,True,1566.0,1566.0,2045.0,2045.0,12.0,12.0,0.9999999999999988,True,natural,limtdd_benchmark.csv,9.05,support identical to the other truncation (same order and amplitudes): result reused,17985.0,True,0.9999999999999988
+hub20,16,topM,LimTDD no ancilla,1289,1289,True,151.0,151.0,29.0,29.0,5.0,5.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.03,,,,
+hub20,16,topM,LimTDD 1 ancilla,441,441,True,45.0,45.0,29.0,29.0,4.0,4.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.03,,,,
+hub20,16,topM,LimTDD multi-ancilla,233,233,True,19.0,19.0,29.0,29.0,5.0,5.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.03,,233.0,True,1.0
+hub20,16,topM,LimTDD multi-ancilla + affine (incl. transform CNOTs),233,233,True,,,,,,,,,,limtdd_afim_benchmark.csv,0.18,T=[]; 8 exact evaluations; deterministic cap hit=False,,,
+hub20,16,firstM,LimTDD no ancilla,1289,1289,True,151.0,151.0,29.0,29.0,5.0,5.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.03,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub20,16,firstM,LimTDD 1 ancilla,441,441,True,45.0,45.0,29.0,29.0,4.0,4.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.03,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub20,16,firstM,LimTDD multi-ancilla,233,233,True,19.0,19.0,29.0,29.0,5.0,5.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.03,support identical to the other truncation (same order and amplitudes): result reused,233.0,True,1.0
+hub20,16,firstM,LimTDD multi-ancilla + affine (incl. transform CNOTs),233,233,True,,,,,,,,,,limtdd_afim_benchmark.csv,0.21,T=[]; 8 exact evaluations; deterministic cap hit=False,,,
+hub20,64,topM,LimTDD no ancilla,10561,10561,True,1280.0,1280.0,125.0,125.0,11.0,11.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.13,,,,
+hub20,64,topM,LimTDD 1 ancilla,3633,3633,True,414.0,414.0,125.0,125.0,10.0,10.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.13,,,,
+hub20,64,topM,LimTDD multi-ancilla,1041,1041,True,90.0,90.0,125.0,125.0,11.0,11.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.13,,1041.0,True,1.0
+hub20,64,topM,LimTDD multi-ancilla + affine (incl. transform CNOTs),1041,1041,True,,,,,,,,,,limtdd_afim_benchmark.csv,0.83,T=[]; 8 exact evaluations; deterministic cap hit=False,,,
+hub20,64,firstM,LimTDD no ancilla,10561,10561,True,1280.0,1280.0,125.0,125.0,11.0,11.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.13,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub20,64,firstM,LimTDD 1 ancilla,3633,3633,True,414.0,414.0,125.0,125.0,10.0,10.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.13,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub20,64,firstM,LimTDD multi-ancilla,1041,1041,True,90.0,90.0,125.0,125.0,11.0,11.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.13,support identical to the other truncation (same order and amplitudes): result reused,1041.0,True,1.0
+hub20,64,firstM,LimTDD multi-ancilla + affine (incl. transform CNOTs),1041,1041,True,,,,,,,,,,limtdd_afim_benchmark.csv,0.95,T=[]; 8 exact evaluations; deterministic cap hit=False,,,
+hub20,256,topM,LimTDD no ancilla,60010,60010,True,7339.0,7339.0,509.0,509.0,15.0,15.0,0.9999999999999998,True,entropia_alta_no_topo,limtdd_benchmark.csv,1.0,,,,
+hub20,256,topM,LimTDD 1 ancilla,22042,22042,True,2593.0,2593.0,509.0,509.0,14.0,14.0,0.9999999999999998,True,entropia_alta_no_topo,limtdd_benchmark.csv,1.0,,,,
+hub20,256,topM,LimTDD multi-ancilla,4370,4370,True,384.0,384.0,509.0,509.0,15.0,15.0,0.9999999999999998,True,entropia_alta_no_topo,limtdd_benchmark.csv,1.0,,4370.0,True,0.9999999999999998
+hub20,256,firstM,LimTDD no ancilla,60010,60010,True,7339.0,7339.0,509.0,509.0,15.0,15.0,0.9999999999999998,True,entropia_alta_no_topo,limtdd_benchmark.csv,1.0,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub20,256,firstM,LimTDD 1 ancilla,22042,22042,True,2593.0,2593.0,509.0,509.0,14.0,14.0,0.9999999999999998,True,entropia_alta_no_topo,limtdd_benchmark.csv,1.0,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub20,256,firstM,LimTDD multi-ancilla,4370,4370,True,384.0,384.0,509.0,509.0,15.0,15.0,0.9999999999999998,True,entropia_alta_no_topo,limtdd_benchmark.csv,1.0,support identical to the other truncation (same order and amplitudes): result reused,4370.0,True,0.9999999999999998
+hub20,1024,topM,LimTDD no ancilla,301188,301188,True,36983.0,36983.0,2045.0,2045.0,16.0,16.0,0.999999999999999,True,entropia_alta_no_topo,limtdd_benchmark.csv,9.76,,,,
+hub20,1024,topM,LimTDD 1 ancilla,112628,112628,True,13413.0,13413.0,2045.0,2045.0,15.0,15.0,0.999999999999999,True,entropia_alta_no_topo,limtdd_benchmark.csv,9.76,,,,
+hub20,1024,topM,LimTDD multi-ancilla,18181,18181,True,1604.0,1604.0,2045.0,2045.0,16.0,16.0,1.0000000000000002,True,entropia_baixa_no_topo,limtdd_benchmark.csv,9.76,,18181.0,True,1.0000000000000002
+hub20,1024,firstM,LimTDD no ancilla,301188,301188,True,36983.0,36983.0,2045.0,2045.0,16.0,16.0,0.999999999999999,True,entropia_alta_no_topo,limtdd_benchmark.csv,9.76,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub20,1024,firstM,LimTDD 1 ancilla,112628,112628,True,13413.0,13413.0,2045.0,2045.0,15.0,15.0,0.999999999999999,True,entropia_alta_no_topo,limtdd_benchmark.csv,9.76,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub20,1024,firstM,LimTDD multi-ancilla,18181,18181,True,1604.0,1604.0,2045.0,2045.0,16.0,16.0,1.0000000000000002,True,entropia_baixa_no_topo,limtdd_benchmark.csv,9.76,support identical to the other truncation (same order and amplitudes): result reused,18181.0,True,1.0000000000000002
+rand20,16,topM,LimTDD no ancilla,2357,2589,False,277.0,304.0,29.0,29.0,4.0,5.0,0.9999999999999998,True,reversa,limtdd_benchmark.csv,0.03,,,,
+rand20,16,topM,LimTDD 1 ancilla,461,485,False,40.0,41.0,29.0,29.0,3.0,4.0,0.9999999999999998,True,reversa,limtdd_benchmark.csv,0.03,,,,
+rand20,16,topM,LimTDD multi-ancilla,309,325,False,21.0,21.0,29.0,29.0,4.0,5.0,0.9999999999999998,True,reversa,limtdd_benchmark.csv,0.03,,309.0,True,0.9999999999999998
+rand20,16,topM,LimTDD multi-ancilla + affine (incl. transform CNOTs),287,293,False,,,,,,,,,,limtdd_afim_benchmark.csv,0.64,"T=[(10, 11), (1, 2), (11, 3), (13, 17), (2, 15)]; 28 exact evaluations; deterministic cap hit=False",,,
+rand20,16,firstM,LimTDD no ancilla,2589,2589,True,304.0,304.0,29.0,29.0,5.0,5.0,1.0000000000000004,True,reversa,limtdd_benchmark.csv,0.03,,,,
+rand20,16,firstM,LimTDD 1 ancilla,485,485,True,41.0,41.0,29.0,29.0,4.0,4.0,1.0000000000000004,True,reversa,limtdd_benchmark.csv,0.03,,,,
+rand20,16,firstM,LimTDD multi-ancilla,325,325,True,21.0,21.0,29.0,29.0,5.0,5.0,1.0000000000000004,True,reversa,limtdd_benchmark.csv,0.03,,325.0,True,1.0000000000000004
+rand20,16,firstM,LimTDD multi-ancilla + affine (incl. transform CNOTs),293,293,True,,,,,,,,,,limtdd_afim_benchmark.csv,0.92,"T=[(0, 12), (5, 4), (5, 15), (7, 11), (1, 3), (4, 6), (5, 13), (12, 1), (9, 10), (12, 16), (6, 14)]; 48 exact evaluations; deterministic cap hit=False",,,
+rand20,64,topM,LimTDD no ancilla,17223,16570,False,2078.0,1997.0,125.0,125.0,7.0,8.0,0.9999999999999998,True,reversa,limtdd_benchmark.csv,0.18,,,,
+rand20,64,topM,LimTDD 1 ancilla,3194,3402,False,321.0,351.0,125.0,125.0,6.0,7.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.18,,,,
+rand20,64,topM,LimTDD multi-ancilla,1357,1358,False,93.0,97.0,125.0,125.0,8.0,8.0,1.0,True,natural,limtdd_benchmark.csv,0.18,,1357.0,True,1.0
+rand20,64,topM,LimTDD multi-ancilla + affine (incl. transform CNOTs),1294,1285,False,,,,,,,,,,limtdd_afim_benchmark.csv,3.5,"T=[(18, 17), (0, 2), (5, 0), (11, 3), (3, 10), (5, 12), (5, 7), (3, 18), (11, 15), (16, 9), (2, 1)]; 47 exact evaluations; deterministic cap hit=False",,,
+rand20,64,firstM,LimTDD no ancilla,16570,16570,True,1997.0,1997.0,125.0,125.0,8.0,8.0,1.0000000000000002,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.19,,,,
+rand20,64,firstM,LimTDD 1 ancilla,3402,3402,True,351.0,351.0,125.0,125.0,7.0,7.0,1.0000000000000002,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.19,,,,
+rand20,64,firstM,LimTDD multi-ancilla,1358,1358,True,97.0,97.0,125.0,125.0,8.0,8.0,0.9999999999999999,True,entropia_baixa_no_topo,limtdd_benchmark.csv,0.19,,1358.0,True,0.9999999999999999
+rand20,64,firstM,LimTDD multi-ancilla + affine (incl. transform CNOTs),1285,1285,True,,,,,,,,,,limtdd_afim_benchmark.csv,4.56,"T=[(8, 3), (13, 12), (14, 13), (16, 18), (5, 11), (8, 4), (3, 1), (10, 9), (17, 2), (2, 15), (3, 19)]; 49 exact evaluations; deterministic cap hit=False",,,
+rand20,256,topM,LimTDD no ancilla,92709,89552,False,11309.0,10922.0,509.0,509.0,9.0,10.0,0.9999999999999999,True,entropia_baixa_no_topo,limtdd_benchmark.csv,1.69,,,,
+rand20,256,topM,LimTDD 1 ancilla,19672,19016,False,2178.0,2105.0,509.0,509.0,9.0,9.0,0.9999999999999993,True,entropia_alta_no_topo,limtdd_benchmark.csv,1.69,,,,
+rand20,256,topM,LimTDD multi-ancilla,5408,5296,False,395.0,390.0,509.0,509.0,10.0,10.0,0.9999999999999993,True,entropia_alta_no_topo,limtdd_benchmark.csv,1.69,,5408.0,True,0.9999999999999993
+rand20,256,firstM,LimTDD no ancilla,89552,89552,True,10922.0,10922.0,509.0,509.0,10.0,10.0,1.0,True,reversa,limtdd_benchmark.csv,2.05,,,,
+rand20,256,firstM,LimTDD 1 ancilla,19016,19016,True,2105.0,2105.0,509.0,509.0,9.0,9.0,1.0,True,reversa,limtdd_benchmark.csv,2.05,,,,
+rand20,256,firstM,LimTDD multi-ancilla,5296,5296,True,390.0,390.0,509.0,509.0,10.0,10.0,1.0,True,reversa,limtdd_benchmark.csv,2.05,,5296.0,True,1.0
+rand20,1024,topM,LimTDD no ancilla,421037,421037,True,51642.0,51642.0,2045.0,2045.0,13.0,13.0,0.9999999999999998,True,entropia_baixa_no_topo,limtdd_benchmark.csv,12.13,,,,
+rand20,1024,topM,LimTDD 1 ancilla,100997,100997,True,11637.0,11637.0,2045.0,2045.0,12.0,12.0,0.9999999999999998,True,entropia_baixa_no_topo,limtdd_benchmark.csv,12.13,,,,
+rand20,1024,topM,LimTDD multi-ancilla,20541,20541,True,1580.0,1580.0,2045.0,2045.0,13.0,13.0,0.9999999999999998,True,entropia_baixa_no_topo,limtdd_benchmark.csv,12.13,,20541.0,True,0.9999999999999998
+rand20,1024,firstM,LimTDD no ancilla,421037,421037,True,51642.0,51642.0,2045.0,2045.0,13.0,13.0,0.9999999999999998,True,entropia_baixa_no_topo,limtdd_benchmark.csv,10.69,,,,
+rand20,1024,firstM,LimTDD 1 ancilla,100997,100997,True,11637.0,11637.0,2045.0,2045.0,12.0,12.0,0.9999999999999998,True,entropia_baixa_no_topo,limtdd_benchmark.csv,10.69,,,,
+rand20,1024,firstM,LimTDD multi-ancilla,20541,20541,True,1580.0,1580.0,2045.0,2045.0,13.0,13.0,0.9999999999999998,True,entropia_baixa_no_topo,limtdd_benchmark.csv,10.69,,20541.0,True,0.9999999999999998
+hub32,16,topM,LimTDD no ancilla,1049,1049,True,122.0,122.0,29.0,29.0,3.0,3.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.03,,,,
+hub32,16,topM,LimTDD 1 ancilla,313,313,True,30.0,30.0,29.0,29.0,2.0,2.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.03,,,,
+hub32,16,topM,LimTDD multi-ancilla,233,233,True,20.0,20.0,29.0,29.0,6.0,6.0,1.0000000000000002,True,natural,limtdd_benchmark.csv,0.03,,233.0,True,1.0000000000000002
+hub32,16,topM,LimTDD multi-ancilla + affine (incl. transform CNOTs),233,233,True,,,,,,,,,,limtdd_afim_benchmark.csv,0.24,T=[]; 8 exact evaluations; deterministic cap hit=False,,,
+hub32,16,firstM,LimTDD no ancilla,1049,1049,True,122.0,122.0,29.0,29.0,3.0,3.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.03,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub32,16,firstM,LimTDD 1 ancilla,313,313,True,30.0,30.0,29.0,29.0,2.0,2.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.03,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub32,16,firstM,LimTDD multi-ancilla,233,233,True,20.0,20.0,29.0,29.0,6.0,6.0,1.0000000000000002,True,natural,limtdd_benchmark.csv,0.03,support identical to the other truncation (same order and amplitudes): result reused,233.0,True,1.0000000000000002
+hub32,16,firstM,LimTDD multi-ancilla + affine (incl. transform CNOTs),233,233,True,,,,,,,,,,limtdd_afim_benchmark.csv,0.23,T=[]; 8 exact evaluations; deterministic cap hit=False,,,
+hub32,64,topM,LimTDD no ancilla,9609,9609,True,1162.0,1162.0,125.0,125.0,8.0,8.0,0.9999999999999997,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.17,,,,
+hub32,64,topM,LimTDD 1 ancilla,3449,3449,True,392.0,392.0,125.0,125.0,7.0,7.0,0.9999999999999997,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.17,,,,
+hub32,64,topM,LimTDD multi-ancilla,977,977,True,83.0,83.0,125.0,125.0,8.0,8.0,0.9999999999999997,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.17,,977.0,True,0.9999999999999997
+hub32,64,topM,LimTDD multi-ancilla + affine (incl. transform CNOTs),977,977,True,,,,,,,,,,limtdd_afim_benchmark.csv,1.17,T=[]; 8 exact evaluations; deterministic cap hit=False,,,
+hub32,64,firstM,LimTDD no ancilla,9609,9609,True,1162.0,1162.0,125.0,125.0,8.0,8.0,0.9999999999999997,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.17,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub32,64,firstM,LimTDD 1 ancilla,3449,3449,True,392.0,392.0,125.0,125.0,7.0,7.0,0.9999999999999997,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.17,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub32,64,firstM,LimTDD multi-ancilla,977,977,True,83.0,83.0,125.0,125.0,8.0,8.0,0.9999999999999997,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.17,support identical to the other truncation (same order and amplitudes): result reused,977.0,True,0.9999999999999997
+hub32,64,firstM,LimTDD multi-ancilla + affine (incl. transform CNOTs),977,977,True,,,,,,,,,,limtdd_afim_benchmark.csv,1.18,T=[]; 8 exact evaluations; deterministic cap hit=False,,,
+rand32,16,topM,LimTDD no ancilla,4030,4199,False,475.0,497.0,29.0,29.0,4.0,5.0,0.9999999999999999,True,reversa,limtdd_benchmark.csv,0.05,,,,
+rand32,16,topM,LimTDD 1 ancilla,513,578,False,33.0,43.0,29.0,29.0,3.0,3.0,0.9999999999999999,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.05,,,,
+rand32,16,topM,LimTDD multi-ancilla,390,394,False,20.0,20.0,29.0,29.0,4.0,4.0,0.9999999999999999,True,reversa,limtdd_benchmark.csv,0.05,,390.0,True,0.9999999999999999
+rand32,16,topM,LimTDD multi-ancilla + affine (incl. transform CNOTs),388,376,False,,,,,,,,,,limtdd_afim_benchmark.csv,0.37,"T=[(27, 19)]; 11 exact evaluations; deterministic cap hit=False",,,
+rand32,16,firstM,LimTDD no ancilla,4199,4199,True,497.0,497.0,29.0,29.0,5.0,5.0,0.9999999999999999,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.05,,,,
+rand32,16,firstM,LimTDD 1 ancilla,578,578,True,43.0,43.0,29.0,29.0,3.0,3.0,1.0,True,natural,limtdd_benchmark.csv,0.05,,,,
+rand32,16,firstM,LimTDD multi-ancilla,394,394,True,20.0,20.0,29.0,29.0,4.0,4.0,1.0,True,natural,limtdd_benchmark.csv,0.05,,394.0,True,1.0
+rand32,16,firstM,LimTDD multi-ancilla + affine (incl. transform CNOTs),376,376,True,,,,,,,,,,limtdd_afim_benchmark.csv,1.01,"T=[(14, 16), (0, 25), (1, 24), (9, 27), (2, 11)]; 25 exact evaluations; deterministic cap hit=False",,,
+rand32,64,topM,LimTDD no ancilla,30316,30476,False,3669.0,3691.0,125.0,125.0,8.0,8.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.45,,,,
+rand32,64,topM,LimTDD 1 ancilla,3756,3582,False,349.0,324.0,125.0,125.0,7.0,7.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.45,,,,
+rand32,64,topM,LimTDD multi-ancilla,1708,1716,False,93.0,96.0,125.0,125.0,8.0,8.0,1.0,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.45,,1708.0,True,1.0
+rand32,64,topM,LimTDD multi-ancilla + affine (incl. transform CNOTs),1687,1705,False,,,,,,,,,,limtdd_afim_benchmark.csv,3.22,"T=[(27, 22), (26, 27), (1, 15)]; 19 exact evaluations; deterministic cap hit=False",,,
+rand32,64,firstM,LimTDD no ancilla,30476,30476,True,3691.0,3691.0,125.0,125.0,8.0,8.0,0.9999999999999998,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.56,,,,
+rand32,64,firstM,LimTDD 1 ancilla,3582,3582,True,324.0,324.0,125.0,125.0,7.0,7.0,1.0000000000000002,True,reversa,limtdd_benchmark.csv,0.56,,,,
+rand32,64,firstM,LimTDD multi-ancilla,1716,1716,True,96.0,96.0,125.0,125.0,8.0,8.0,0.9999999999999998,True,entropia_alta_no_topo,limtdd_benchmark.csv,0.56,,1716.0,True,0.9999999999999998
+rand32,64,firstM,LimTDD multi-ancilla + affine (incl. transform CNOTs),1705,1705,True,,,,,,,,,,limtdd_afim_benchmark.csv,3.25,"T=[(8, 25), (2, 11)]; 14 exact evaluations; deterministic cap hit=False",,,

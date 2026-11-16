@@ -1,0 +1,37 @@
+{
+ "figures": [
+  {
+   "title": "Best published / ATLAS over five random instances",
+   "plot_type": "scatter",
+   "x_axis": "n",
+   "y_axis": "ratio",
+   "z_axis": null,
+   "series": "instance",
+   "filters": {},
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "Mean ratio per (n, M) cell",
+   "plot_type": "heatmap",
+   "x_axis": "M",
+   "y_axis": "n",
+   "z_axis": "ratio_mean",
+   "series": null,
+   "filters": {},
+   "log_scale_x": true,
+   "log_scale_y": false
+  },
+  {
+   "title": "Ratio spread per cell",
+   "plot_type": "bar",
+   "x_axis": "n",
+   "y_axis": "ratio_sd",
+   "z_axis": null,
+   "series": "M",
+   "filters": {},
+   "log_scale_x": false,
+   "log_scale_y": false
+  }
+ ]
+}

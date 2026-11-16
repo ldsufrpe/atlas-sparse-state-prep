@@ -1,0 +1,15 @@
+{
+ "figures": [
+  {
+   "title": "Best published / ATLAS vs AND-pair cost",
+   "plot_type": "line",
+   "x_axis": "c",
+   "y_axis": "ratio",
+   "z_axis": null,
+   "series": "setting_id",
+   "filters": {},
+   "log_scale_x": false,
+   "log_scale_y": false
+  }
+ ]
+}

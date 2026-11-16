@@ -1,0 +1,379 @@
+{
+ "job_id": "rand48_s2001_M256_plug-sgr",
+ "setting_id": "rand48_s2001",
+ "family": "Random",
+ "n": 48,
+ "M": 256,
+ "method": "plug:sgr",
+ "truncation": "topM",
+ "simulate": true,
+ "support_sha256": "09af6c3c9086ccadbdcaae46d89f0c3420ee0685934f4c612f42c3be0c0e4f6b",
+ "code_sha256": {
+  "code/atlaslib/gr_family.py": "0d347aae62ee3626fb822766a21ccf82dfc52c5cac6aba2a921c312a486cb112",
+  "code/atlaslib/own.py": "815e352a65f5d8dafde0f520cfcbaf8f207c7c93cf95fe53415c7d8d44ded133",
+  "code/atlaslib/settings.py": "3f5661de3f2a3f86d111e716fd00d8955dccf23b821309cc38644c6db4059ce9",
+  "code/atlaslib/sparse_sp_benchmark.py": "753804149aa956e203aa1eb48c06434e2f2e88566c952dc560567aca8d7cb9cb",
+  "code/atlaslib/tql_loader.py": "dd5f0224e87a021bee4a7f4bee9b2b82e2369449701f7ce0b0790d790599ae1c",
+  "code/atlaslib/transform.py": "56d8345aeed0c2a784a44a22e6fc8b3a10beb2fad3146b8cd287fe248ce9b219",
+  "code/run_job.py": "2b7ed217474f46a24641347354d72df3bcede22ddf5fbddd12aeafc34973da0c"
+ },
+ "timestamp_start": "2026-11-14T02:18:00-03:00",
+ "seed": null,
+ "seed_note": "deterministic algorithms; fixed seeds inside the methods are listed in the port notes",
+ "status": "success",
+ "records": [
+  {
+   "variant": "Sparse Grover-Rudolph (Ramacciotti 2024, Sec. 3)",
+   "cnot": 1055280,
+   "toffoli": 131231,
+   "rot": 509,
+   "anc": 46,
+   "simulated": true,
+   "fid": 0.9999999999999997,
+   "clean": true,
+   "notes": "choice=weight_desc; gates=5179",
+   "choice": "weight_desc",
+   "candidate": "sgr0",
+   "transform": [],
+   "T": 0,
+   "cnot_loader": 1055280,
+   "anc_total": 46,
+   "nc": 131740,
+   "wall_s": 1.349
+  },
+  {
+   "variant": "Sparse Grover-Rudolph (Ramacciotti 2024, Sec. 3) + affine",
+   "cnot": 903360,
+   "toffoli": 112335,
+   "rot": 509,
+   "anc": 46,
+   "simulated": true,
+   "fid": 1.0000000000000002,
+   "clean": true,
+   "notes": "choice=weight_desc; gates=4351",
+   "choice": "weight_desc",
+   "candidate": "sgr+w",
+   "transform": [
+    [
+     41,
+     25
+    ],
+    [
+     38,
+     35
+    ],
+    [
+     10,
+     15
+    ],
+    [
+     12,
+     13
+    ],
+    [
+     17,
+     11
+    ],
+    [
+     11,
+     16
+    ],
+    [
+     11,
+     42
+    ],
+    [
+     24,
+     26
+    ],
+    [
+     47,
+     20
+    ],
+    [
+     45,
+     39
+    ],
+    [
+     2,
+     40
+    ],
+    [
+     11,
+     8
+    ],
+    [
+     8,
+     3
+    ],
+    [
+     30,
+     33
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     22,
+     12
+    ],
+    [
+     27,
+     41
+    ],
+    [
+     3,
+     18
+    ],
+    [
+     16,
+     31
+    ],
+    [
+     29,
+     4
+    ],
+    [
+     34,
+     0
+    ],
+    [
+     36,
+     24
+    ],
+    [
+     39,
+     38
+    ],
+    [
+     19,
+     29
+    ],
+    [
+     21,
+     34
+    ],
+    [
+     22,
+     28
+    ],
+    [
+     28,
+     7
+    ],
+    [
+     35,
+     37
+    ],
+    [
+     38,
+     10
+    ],
+    [
+     11,
+     2
+    ],
+    [
+     2,
+     30
+    ],
+    [
+     15,
+     17
+    ],
+    [
+     17,
+     47
+    ],
+    [
+     37,
+     6
+    ],
+    [
+     35,
+     5
+    ],
+    [
+     5,
+     36
+    ],
+    [
+     3,
+     17
+    ],
+    [
+     38,
+     40
+    ],
+    [
+     40,
+     14
+    ],
+    [
+     46,
+     44
+    ],
+    [
+     44,
+     8
+    ],
+    [
+     0,
+     23
+    ],
+    [
+     1,
+     41
+    ],
+    [
+     10,
+     36
+    ],
+    [
+     30,
+     4
+    ],
+    [
+     41,
+     26
+    ],
+    [
+     10,
+     24
+    ],
+    [
+     24,
+     9
+    ],
+    [
+     35,
+     24
+    ],
+    [
+     11,
+     29
+    ],
+    [
+     20,
+     32
+    ],
+    [
+     16,
+     46
+    ],
+    [
+     46,
+     1
+    ],
+    [
+     40,
+     34
+    ],
+    [
+     10,
+     33
+    ],
+    [
+     28,
+     2
+    ],
+    [
+     31,
+     23
+    ],
+    [
+     13,
+     21
+    ],
+    [
+     33,
+     21
+    ],
+    [
+     38,
+     21
+    ],
+    [
+     26,
+     2
+    ],
+    [
+     27,
+     47
+    ],
+    [
+     36,
+     34
+    ],
+    [
+     34,
+     9
+    ],
+    [
+     47,
+     11
+    ],
+    [
+     8,
+     11
+    ],
+    [
+     11,
+     19
+    ],
+    [
+     11,
+     31
+    ],
+    [
+     11,
+     14
+    ],
+    [
+     14,
+     45
+    ],
+    [
+     0,
+     19
+    ],
+    [
+     21,
+     44
+    ],
+    [
+     30,
+     44
+    ],
+    [
+     44,
+     18
+    ],
+    [
+     23,
+     32
+    ],
+    [
+     13,
+     43
+    ]
+   ],
+   "xmask": 83921468626398,
+   "T": 76,
+   "cnot_loader": 903284,
+   "anc_total": 46,
+   "nc": 112844,
+   "search_evals": 270,
+   "search_capped": false,
+   "search_s": 22.799,
+   "search_oracle": "exact cost",
+   "search_best": 903360,
+   "search_max_evals": 400
+  }
+ ],
+ "notes": "",
+ "wallclock_seconds": 24.818,
+ "peak_memory_mb": 91.3,
+ "timestamp_end": "2026-11-14T02:18:25-03:00"
+}

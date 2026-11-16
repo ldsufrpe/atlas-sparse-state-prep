@@ -1,0 +1,60 @@
+{
+ "figures": [
+  {
+   "title": "Rank-start greedy vs greedy transform (TQ-L), Hubbard",
+   "plot_type": "bar",
+   "x_axis": "inst_id",
+   "y_axis": "rank_greedy_over_greedy",
+   "z_axis": null,
+   "series": null,
+   "filters": {
+    "loader": "TQL",
+    "family": "Hubbard"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "Echelon form: synthesis CNOTs vs break-even against no transform (RW, d = n)",
+   "plot_type": "scatter",
+   "x_axis": "n",
+   "y_axis": "rref_synth",
+   "z_axis": null,
+   "series": "seed",
+   "filters": {
+    "loader": "RW",
+    "family": "Random d=n"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "Break-even of the echelon form against no transform (RW, d = n)",
+   "plot_type": "scatter",
+   "x_axis": "n",
+   "y_axis": "rref_breakeven_none",
+   "z_axis": null,
+   "series": "seed",
+   "filters": {
+    "loader": "RW",
+    "family": "Random d=n"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  },
+  {
+   "title": "Total CNOTs by pre-transform (TQ-L, random d = n)",
+   "plot_type": "line",
+   "x_axis": "n",
+   "y_axis": "best_over_greedy",
+   "z_axis": null,
+   "series": "seed",
+   "filters": {
+    "loader": "TQL",
+    "family": "Random d=n"
+   },
+   "log_scale_x": false,
+   "log_scale_y": false
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "os": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+ "kernel": "7.0.0-43-generic",
+ "python": "3.12.3",
+ "machine": "x86_64",
+ "cpu": "AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx",
+ "logical_cpus": 8,
+ "ram_gb": 13.6,
+ "gpu": null,
+ "captured_at": "2026-11-15T09:55:19-03:00",
+ "note": "recaptured at phase A launch (kernel updated since the 2026-11-14 capture)"
+}

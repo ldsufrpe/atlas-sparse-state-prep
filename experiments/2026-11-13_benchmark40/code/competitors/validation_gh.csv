@@ -1,0 +1,137 @@
+setting_id,M,truncation,variant,cnot_port,cnot_report,match,toffoli_port,toffoli_report,rot_port,rot_report,anc_port,anc_report,fid,report_file,seconds_all_variants,note,cost_fn,cost_build_agree,build_fid
+hub16,16,topM,GH (paper),133,133,True,7.0,7.0,29.0,29.0,1.0,1.0,1.0000000000000002,gleinig_hoefler_resultados.csv,0.02,,,,
+hub16,16,topM,GH (optimized dif),137,137,True,7.0,7.0,29.0,29.0,1.0,1.0,1.0,gleinig_hoefler_resultados.csv,0.02,,137.0,True,1.0
+hub16,16,topM,GH (optimized dif),137,137,True,7.0,,29.0,,1.0,,1.0,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.02,,137.0,True,1.0
+hub16,16,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",125,125,True,,,,,,,,gh_afim_resultados.csv,0.17,"T=[(6, 1)]; 15 exact evaluations (report: 15); deterministic cap hit=False",,,
+hub16,16,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",125,125,True,,,,,,,,gh_afim_resultados.csv,0.2,"T=[(6, 1)]; 15 exact evaluations (report: 15); deterministic cap hit=False",,,
+hub16,16,firstM,GH (paper),133,133,True,7.0,7.0,29.0,29.0,1.0,1.0,1.0000000000000002,gleinig_hoefler_resultados.csv,0.02,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub16,16,firstM,GH (optimized dif),137,137,True,7.0,7.0,29.0,29.0,1.0,1.0,1.0,gleinig_hoefler_resultados.csv,0.02,support identical to the other truncation (same order and amplitudes): result reused,137.0,True,1.0
+hub16,16,firstM,GH (optimized dif),137,137,True,7.0,,29.0,,1.0,,1.0,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.02,support identical to the other truncation (same order and amplitudes): result reused,137.0,True,1.0
+hub16,16,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",125,125,True,,,,,,,,gh_afim_resultados.csv,0.22,"T=[(6, 1)]; 15 exact evaluations (report: 15); deterministic cap hit=False",,,
+hub16,16,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",125,125,True,,,,,,,,gh_afim_resultados.csv,0.2,"T=[(6, 1)]; 15 exact evaluations (report: 15); deterministic cap hit=False",,,
+hub16,64,topM,GH (paper),767,767,True,59.0,59.0,125.0,125.0,2.0,2.0,1.0000000000000002,gleinig_hoefler_resultados.csv,0.13,,,,
+hub16,64,topM,GH (optimized dif),729,729,True,55.0,55.0,125.0,125.0,2.0,2.0,0.9999999999999999,gleinig_hoefler_resultados.csv,0.13,,729.0,True,0.9999999999999999
+hub16,64,topM,GH (optimized dif),729,729,True,55.0,,125.0,,2.0,,0.9999999999999999,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.13,,729.0,True,0.9999999999999999
+hub16,64,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",727,727,True,,,,,,,,gh_afim_resultados.csv,1.35,"T=[(3, 0)]; 15 exact evaluations (report: 16); deterministic cap hit=False",,,
+hub16,64,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",727,727,True,,,,,,,,gh_afim_resultados.csv,1.52,"T=[(3, 0)]; 16 exact evaluations (report: 16); deterministic cap hit=False",,,
+hub16,64,firstM,GH (paper),767,767,True,59.0,59.0,125.0,125.0,2.0,2.0,1.0000000000000002,gleinig_hoefler_resultados.csv,0.13,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub16,64,firstM,GH (optimized dif),729,729,True,55.0,55.0,125.0,125.0,2.0,2.0,0.9999999999999999,gleinig_hoefler_resultados.csv,0.13,support identical to the other truncation (same order and amplitudes): result reused,729.0,True,0.9999999999999999
+hub16,64,firstM,GH (optimized dif),729,729,True,55.0,,125.0,,2.0,,0.9999999999999999,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.13,support identical to the other truncation (same order and amplitudes): result reused,729.0,True,0.9999999999999999
+hub16,64,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",727,727,True,,,,,,,,gh_afim_resultados.csv,1.33,"T=[(3, 0)]; 15 exact evaluations (report: 16); deterministic cap hit=False",,,
+hub16,64,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",727,727,True,,,,,,,,gh_afim_resultados.csv,1.6,"T=[(3, 0)]; 16 exact evaluations (report: 16); deterministic cap hit=False",,,
+hub16,256,topM,GH (paper),4715,4715,True,466.0,466.0,509.0,509.0,4.0,4.0,0.9999999999999993,gleinig_hoefler_resultados.csv,1.04,,,,
+hub16,256,topM,GH (optimized dif),4712,4712,True,467.0,467.0,509.0,509.0,3.0,3.0,0.9999999999999994,gleinig_hoefler_resultados.csv,1.04,,4712.0,True,0.9999999999999994
+hub16,256,topM,GH (optimized dif),4712,4712,True,467.0,,509.0,,3.0,,0.9999999999999994,"atlas_results_40_settings.csv (untransformed, plug-in run)",1.04,,4712.0,True,0.9999999999999994
+hub16,256,firstM,GH (paper),4715,4715,True,466.0,466.0,509.0,509.0,4.0,4.0,0.9999999999999993,gleinig_hoefler_resultados.csv,1.04,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub16,256,firstM,GH (optimized dif),4712,4712,True,467.0,467.0,509.0,509.0,3.0,3.0,0.9999999999999994,gleinig_hoefler_resultados.csv,1.04,support identical to the other truncation (same order and amplitudes): result reused,4712.0,True,0.9999999999999994
+hub16,256,firstM,GH (optimized dif),4712,4712,True,467.0,,509.0,,3.0,,0.9999999999999994,"atlas_results_40_settings.csv (untransformed, plug-in run)",1.04,support identical to the other truncation (same order and amplitudes): result reused,4712.0,True,0.9999999999999994
+hub16,1024,topM,GH (paper),27397,27397,True,2994.0,2994.0,2045.0,2045.0,6.0,6.0,0.9999999999999999,gleinig_hoefler_resultados.csv,8.2,,,,
+hub16,1024,topM,GH (optimized dif),27035,27035,True,2947.0,2947.0,2045.0,2045.0,6.0,6.0,0.9999999999999999,gleinig_hoefler_resultados.csv,8.2,,27035.0,True,0.9999999999999999
+hub16,1024,topM,GH (optimized dif),27035,27035,True,2947.0,,2045.0,,6.0,,0.9999999999999999,"atlas_results_40_settings.csv (untransformed, plug-in run)",8.2,,27035.0,True,0.9999999999999999
+hub16,1024,firstM,GH (paper),27397,27397,True,2994.0,2994.0,2045.0,2045.0,6.0,6.0,0.9999999999999999,gleinig_hoefler_resultados.csv,8.2,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub16,1024,firstM,GH (optimized dif),27035,27035,True,2947.0,2947.0,2045.0,2045.0,6.0,6.0,0.9999999999999999,gleinig_hoefler_resultados.csv,8.2,support identical to the other truncation (same order and amplitudes): result reused,27035.0,True,0.9999999999999999
+hub16,1024,firstM,GH (optimized dif),27035,27035,True,2947.0,,2045.0,,6.0,,0.9999999999999999,"atlas_results_40_settings.csv (untransformed, plug-in run)",8.2,support identical to the other truncation (same order and amplitudes): result reused,27035.0,True,0.9999999999999999
+hub20,16,topM,GH (paper),126,126,True,5.0,5.0,29.0,29.0,1.0,1.0,1.0000000000000002,gleinig_hoefler_resultados.csv,0.03,,,,
+hub20,16,topM,GH (optimized dif),129,129,True,5.0,5.0,29.0,29.0,1.0,1.0,0.9999999999999999,gleinig_hoefler_resultados.csv,0.03,,129.0,True,0.9999999999999999
+hub20,16,topM,GH (optimized dif),129,129,True,5.0,,29.0,,1.0,,0.9999999999999999,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.03,,129.0,True,0.9999999999999999
+hub20,16,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",120,120,True,,,,,,,,gh_afim_resultados.csv,0.45,"T=[(1, 0), (3, 1), (3, 2)]; 19 exact evaluations (report: 15); deterministic cap hit=False",,,
+hub20,16,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",120,120,True,,,,,,,,gh_afim_resultados.csv,0.23,"T=[(1, 0), (3, 1), (3, 2)]; 15 exact evaluations (report: 15); deterministic cap hit=False",,,
+hub20,16,firstM,GH (paper),126,126,True,5.0,5.0,29.0,29.0,1.0,1.0,1.0000000000000002,gleinig_hoefler_resultados.csv,0.03,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub20,16,firstM,GH (optimized dif),129,129,True,5.0,5.0,29.0,29.0,1.0,1.0,0.9999999999999999,gleinig_hoefler_resultados.csv,0.03,support identical to the other truncation (same order and amplitudes): result reused,129.0,True,0.9999999999999999
+hub20,16,firstM,GH (optimized dif),129,129,True,5.0,,29.0,,1.0,,0.9999999999999999,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.03,support identical to the other truncation (same order and amplitudes): result reused,129.0,True,0.9999999999999999
+hub20,16,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",120,120,True,,,,,,,,gh_afim_resultados.csv,0.38,"T=[(1, 0), (3, 1), (3, 2)]; 19 exact evaluations (report: 15); deterministic cap hit=False",,,
+hub20,16,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",120,120,True,,,,,,,,gh_afim_resultados.csv,0.28,"T=[(1, 0), (3, 1), (3, 2)]; 15 exact evaluations (report: 15); deterministic cap hit=False",,,
+hub20,64,topM,GH (paper),744,744,True,53.0,53.0,125.0,125.0,2.0,2.0,1.0,gleinig_hoefler_resultados.csv,0.14,,,,
+hub20,64,topM,GH (optimized dif),696,696,True,49.0,49.0,125.0,125.0,2.0,2.0,0.9999999999999998,gleinig_hoefler_resultados.csv,0.14,,696.0,True,0.9999999999999998
+hub20,64,topM,GH (optimized dif),696,696,True,49.0,,125.0,,2.0,,0.9999999999999998,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.14,,696.0,True,0.9999999999999998
+hub20,64,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",683,683,True,,,,,,,,gh_afim_resultados.csv,2.44,"T=[(0, 3), (2, 0)]; 20 exact evaluations (report: 21); deterministic cap hit=False",,,
+hub20,64,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",683,683,True,,,,,,,,gh_afim_resultados.csv,2.41,"T=[(0, 3), (2, 0)]; 21 exact evaluations (report: 21); deterministic cap hit=False",,,
+hub20,64,firstM,GH (paper),744,744,True,53.0,53.0,125.0,125.0,2.0,2.0,1.0,gleinig_hoefler_resultados.csv,0.14,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub20,64,firstM,GH (optimized dif),696,696,True,49.0,49.0,125.0,125.0,2.0,2.0,0.9999999999999998,gleinig_hoefler_resultados.csv,0.14,support identical to the other truncation (same order and amplitudes): result reused,696.0,True,0.9999999999999998
+hub20,64,firstM,GH (optimized dif),696,696,True,49.0,,125.0,,2.0,,0.9999999999999998,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.14,support identical to the other truncation (same order and amplitudes): result reused,696.0,True,0.9999999999999998
+hub20,64,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",683,683,True,,,,,,,,gh_afim_resultados.csv,2.49,"T=[(0, 3), (2, 0)]; 20 exact evaluations (report: 21); deterministic cap hit=False",,,
+hub20,64,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",683,683,True,,,,,,,,gh_afim_resultados.csv,1.78,"T=[(0, 3), (2, 0)]; 21 exact evaluations (report: 21); deterministic cap hit=False",,,
+hub20,256,topM,GH (paper),4264,4264,True,387.0,387.0,509.0,509.0,3.0,3.0,1.0000000000000004,gleinig_hoefler_resultados.csv,1.33,,,,
+hub20,256,topM,GH (optimized dif),4258,4258,True,389.0,389.0,509.0,509.0,3.0,3.0,0.9999999999999999,gleinig_hoefler_resultados.csv,1.33,,4258.0,True,0.9999999999999999
+hub20,256,topM,GH (optimized dif),4258,4258,True,389.0,,509.0,,3.0,,0.9999999999999999,"atlas_results_40_settings.csv (untransformed, plug-in run)",1.33,,4258.0,True,0.9999999999999999
+hub20,256,firstM,GH (paper),4264,4264,True,387.0,387.0,509.0,509.0,3.0,3.0,1.0000000000000004,gleinig_hoefler_resultados.csv,1.33,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub20,256,firstM,GH (optimized dif),4258,4258,True,389.0,389.0,509.0,509.0,3.0,3.0,0.9999999999999999,gleinig_hoefler_resultados.csv,1.33,support identical to the other truncation (same order and amplitudes): result reused,4258.0,True,0.9999999999999999
+hub20,256,firstM,GH (optimized dif),4258,4258,True,389.0,,509.0,,3.0,,0.9999999999999999,"atlas_results_40_settings.csv (untransformed, plug-in run)",1.33,support identical to the other truncation (same order and amplitudes): result reused,4258.0,True,0.9999999999999999
+hub20,1024,topM,GH (paper),23794,23794,True,2437.0,2437.0,2045.0,2045.0,4.0,4.0,1.0000000000000007,gleinig_hoefler_resultados.csv,9.52,,,,
+hub20,1024,topM,GH (optimized dif),23574,23574,True,2415.0,2415.0,2045.0,2045.0,4.0,4.0,0.999999999999999,gleinig_hoefler_resultados.csv,9.52,,23574.0,True,0.999999999999999
+hub20,1024,topM,GH (optimized dif),23574,23574,True,2415.0,,2045.0,,4.0,,0.999999999999999,"atlas_results_40_settings.csv (untransformed, plug-in run)",9.52,,23574.0,True,0.999999999999999
+hub20,1024,firstM,GH (paper),23794,23794,True,2437.0,2437.0,2045.0,2045.0,4.0,4.0,1.0000000000000007,gleinig_hoefler_resultados.csv,9.52,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub20,1024,firstM,GH (optimized dif),23574,23574,True,2415.0,2415.0,2045.0,2045.0,4.0,4.0,0.999999999999999,gleinig_hoefler_resultados.csv,9.52,support identical to the other truncation (same order and amplitudes): result reused,23574.0,True,0.999999999999999
+hub20,1024,firstM,GH (optimized dif),23574,23574,True,2415.0,,2045.0,,4.0,,0.999999999999999,"atlas_results_40_settings.csv (untransformed, plug-in run)",9.52,support identical to the other truncation (same order and amplitudes): result reused,23574.0,True,0.999999999999999
+rand20,16,topM,GH (paper),185,170,False,6.0,4.0,29.0,29.0,1.0,1.0,1.0000000000000002,gleinig_hoefler_resultados.csv,0.02,,,,
+rand20,16,topM,GH (optimized dif),170,167,False,4.0,4.0,29.0,29.0,1.0,1.0,1.0,gleinig_hoefler_resultados.csv,0.02,,170.0,True,1.0
+rand20,16,topM,GH (optimized dif),170,167,False,4.0,,29.0,,1.0,,1.0,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.02,,170.0,True,1.0
+rand20,16,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",170,167,False,,,,,,,,gh_afim_resultados.csv,0.18,T=[]; 8 exact evaluations (report: 8); deterministic cap hit=False,,,
+rand20,16,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",170,167,False,,,,,,,,gh_afim_resultados.csv,0.18,T=[]; 8 exact evaluations (report: 8); deterministic cap hit=False,,,
+rand20,16,firstM,GH (paper),170,170,True,4.0,4.0,29.0,29.0,1.0,1.0,1.0,gleinig_hoefler_resultados.csv,0.03,,,,
+rand20,16,firstM,GH (optimized dif),167,167,True,4.0,4.0,29.0,29.0,1.0,1.0,1.0,gleinig_hoefler_resultados.csv,0.03,,167.0,True,1.0
+rand20,16,firstM,GH (optimized dif),167,167,True,4.0,,29.0,,1.0,,1.0,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.03,,167.0,True,1.0
+rand20,16,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",167,167,True,,,,,,,,gh_afim_resultados.csv,0.14,T=[]; 8 exact evaluations (report: 8); deterministic cap hit=False,,,
+rand20,16,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",167,167,True,,,,,,,,gh_afim_resultados.csv,0.14,T=[]; 8 exact evaluations (report: 8); deterministic cap hit=False,,,
+rand20,64,topM,GH (paper),1087,1103,False,66.0,68.0,125.0,125.0,2.0,3.0,0.9999999999999999,gleinig_hoefler_resultados.csv,0.17,,,,
+rand20,64,topM,GH (optimized dif),1079,1073,False,66.0,66.0,125.0,125.0,2.0,2.0,1.0000000000000002,gleinig_hoefler_resultados.csv,0.17,,1079.0,True,1.0000000000000002
+rand20,64,topM,GH (optimized dif),1079,1073,False,66.0,,125.0,,2.0,,1.0000000000000002,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.17,,1079.0,True,1.0000000000000002
+rand20,64,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",1006,1039,False,,,,,,,,gh_afim_resultados.csv,1.31,"T=[(5, 7), (3, 17)]; 14 exact evaluations (report: 11); deterministic cap hit=False",,,
+rand20,64,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",1034,1039,False,,,,,,,,gh_afim_resultados.csv,1.53,"T=[(18, 17), (5, 7), (0, 2), (14, 16)]; 17 exact evaluations (report: 11); deterministic cap hit=False",,,
+rand20,64,firstM,GH (paper),1103,1103,True,68.0,68.0,125.0,125.0,3.0,3.0,0.9999999999999998,gleinig_hoefler_resultados.csv,0.17,,,,
+rand20,64,firstM,GH (optimized dif),1073,1073,True,66.0,66.0,125.0,125.0,2.0,2.0,0.9999999999999999,gleinig_hoefler_resultados.csv,0.17,,1073.0,True,0.9999999999999999
+rand20,64,firstM,GH (optimized dif),1073,1073,True,66.0,,125.0,,2.0,,0.9999999999999999,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.17,,1073.0,True,0.9999999999999999
+rand20,64,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",1039,1039,True,,,,,,,,gh_afim_resultados.csv,1.19,"T=[(5, 3)]; 12 exact evaluations (report: 11); deterministic cap hit=False",,,
+rand20,64,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",1039,1039,True,,,,,,,,gh_afim_resultados.csv,1.76,"T=[(5, 3)]; 11 exact evaluations (report: 11); deterministic cap hit=False",,,
+rand20,256,topM,GH (paper),5880,5830,False,483.0,476.0,509.0,509.0,4.0,4.0,0.9999999999999997,gleinig_hoefler_resultados.csv,1.19,,,,
+rand20,256,topM,GH (optimized dif),5828,5846,False,487.0,487.0,509.0,509.0,4.0,4.0,1.0000000000000004,gleinig_hoefler_resultados.csv,1.19,,5828.0,True,1.0000000000000004
+rand20,256,topM,GH (optimized dif),5828,5846,False,487.0,,509.0,,4.0,,1.0000000000000004,"atlas_results_40_settings.csv (untransformed, plug-in run)",1.19,,5828.0,True,1.0000000000000004
+rand20,256,firstM,GH (paper),5830,5830,True,476.0,476.0,509.0,509.0,4.0,4.0,1.0000000000000004,gleinig_hoefler_resultados.csv,1.0,,,,
+rand20,256,firstM,GH (optimized dif),5846,5846,True,487.0,487.0,509.0,509.0,4.0,4.0,1.0000000000000007,gleinig_hoefler_resultados.csv,1.0,,5846.0,True,1.0000000000000007
+rand20,256,firstM,GH (optimized dif),5846,5846,True,487.0,,509.0,,4.0,,1.0000000000000007,"atlas_results_40_settings.csv (untransformed, plug-in run)",1.0,,5846.0,True,1.0000000000000007
+rand20,1024,topM,GH (paper),30330,30330,True,2904.0,2904.0,2045.0,2045.0,6.0,6.0,0.9999999999999993,gleinig_hoefler_resultados.csv,9.81,,,,
+rand20,1024,topM,GH (optimized dif),29894,29894,True,2894.0,2894.0,2045.0,2045.0,6.0,6.0,1.000000000000001,gleinig_hoefler_resultados.csv,9.81,,29894.0,True,1.000000000000001
+rand20,1024,topM,GH (optimized dif),29894,29894,True,2894.0,,2045.0,,6.0,,1.000000000000001,"atlas_results_40_settings.csv (untransformed, plug-in run)",9.81,,29894.0,True,1.000000000000001
+rand20,1024,firstM,GH (paper),30330,30330,True,2904.0,2904.0,2045.0,2045.0,6.0,6.0,0.9999999999999993,gleinig_hoefler_resultados.csv,10.15,,,,
+rand20,1024,firstM,GH (optimized dif),29894,29894,True,2894.0,2894.0,2045.0,2045.0,6.0,6.0,1.000000000000001,gleinig_hoefler_resultados.csv,10.15,,29894.0,True,1.000000000000001
+rand20,1024,firstM,GH (optimized dif),29894,29894,True,2894.0,,2045.0,,6.0,,1.000000000000001,"atlas_results_40_settings.csv (untransformed, plug-in run)",10.15,,29894.0,True,1.000000000000001
+hub32,16,topM,GH (paper),137,137,True,9.0,9.0,29.0,29.0,2.0,2.0,1.0000000000000004,gleinig_hoefler_resultados.csv,0.07,,,,
+hub32,16,topM,GH (optimized dif),134,134,True,8.0,8.0,29.0,29.0,2.0,2.0,0.9999999999999998,gleinig_hoefler_resultados.csv,0.07,,134.0,True,0.9999999999999998
+hub32,16,topM,GH (optimized dif),134,134,True,8.0,,29.0,,2.0,,0.9999999999999998,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.07,,134.0,True,0.9999999999999998
+hub32,16,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",134,134,True,,,,,,,,gh_afim_resultados.csv,0.25,T=[]; 8 exact evaluations (report: 8); deterministic cap hit=False,,,
+hub32,16,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",134,134,True,,,,,,,,gh_afim_resultados.csv,0.18,T=[]; 8 exact evaluations (report: 8); deterministic cap hit=False,,,
+hub32,16,firstM,GH (paper),137,137,True,9.0,9.0,29.0,29.0,2.0,2.0,1.0000000000000004,gleinig_hoefler_resultados.csv,0.07,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub32,16,firstM,GH (optimized dif),134,134,True,8.0,8.0,29.0,29.0,2.0,2.0,0.9999999999999998,gleinig_hoefler_resultados.csv,0.07,support identical to the other truncation (same order and amplitudes): result reused,134.0,True,0.9999999999999998
+hub32,16,firstM,GH (optimized dif),134,134,True,8.0,,29.0,,2.0,,0.9999999999999998,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.07,support identical to the other truncation (same order and amplitudes): result reused,134.0,True,0.9999999999999998
+hub32,16,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",134,134,True,,,,,,,,gh_afim_resultados.csv,0.21,T=[]; 8 exact evaluations (report: 8); deterministic cap hit=False,,,
+hub32,16,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",134,134,True,,,,,,,,gh_afim_resultados.csv,0.2,T=[]; 8 exact evaluations (report: 8); deterministic cap hit=False,,,
+hub32,64,topM,GH (paper),750,750,True,51.0,51.0,125.0,125.0,2.0,2.0,1.0,gleinig_hoefler_resultados.csv,0.23,,,,
+hub32,64,topM,GH (optimized dif),765,765,True,51.0,51.0,125.0,125.0,2.0,2.0,1.0,gleinig_hoefler_resultados.csv,0.23,,765.0,True,1.0
+hub32,64,topM,GH (optimized dif),765,765,True,51.0,,125.0,,2.0,,1.0,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.23,,765.0,True,1.0
+hub32,64,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",765,765,True,,,,,,,,gh_afim_resultados.csv,1.44,T=[]; 8 exact evaluations (report: 8); deterministic cap hit=False,,,
+hub32,64,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",765,765,True,,,,,,,,gh_afim_resultados.csv,1.48,T=[]; 8 exact evaluations (report: 8); deterministic cap hit=False,,,
+hub32,64,firstM,GH (paper),750,750,True,51.0,51.0,125.0,125.0,2.0,2.0,1.0,gleinig_hoefler_resultados.csv,0.23,support identical to the other truncation (same order and amplitudes): result reused,,,
+hub32,64,firstM,GH (optimized dif),765,765,True,51.0,51.0,125.0,125.0,2.0,2.0,1.0,gleinig_hoefler_resultados.csv,0.23,support identical to the other truncation (same order and amplitudes): result reused,765.0,True,1.0
+hub32,64,firstM,GH (optimized dif),765,765,True,51.0,,125.0,,2.0,,1.0,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.23,support identical to the other truncation (same order and amplitudes): result reused,765.0,True,1.0
+hub32,64,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",765,765,True,,,,,,,,gh_afim_resultados.csv,1.61,T=[]; 8 exact evaluations (report: 8); deterministic cap hit=False,,,
+hub32,64,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",765,765,True,,,,,,,,gh_afim_resultados.csv,1.67,T=[]; 8 exact evaluations (report: 8); deterministic cap hit=False,,,
+rand32,16,topM,GH (paper),265,276,False,4.0,5.0,29.0,29.0,1.0,1.0,1.0000000000000002,gleinig_hoefler_resultados.csv,0.04,,,,
+rand32,16,topM,GH (optimized dif),267,260,False,4.0,4.0,29.0,29.0,1.0,1.0,1.0,gleinig_hoefler_resultados.csv,0.04,,267.0,True,1.0
+rand32,16,topM,GH (optimized dif),267,260,False,4.0,,29.0,,1.0,,1.0,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.04,,267.0,True,1.0
+rand32,16,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",263,235,False,,,,,,,,gh_afim_resultados.csv,0.51,"T=[(27, 22), (27, 19), (2, 11), (25, 27)]; 22 exact evaluations (report: 19); deterministic cap hit=False",,,
+rand32,16,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",263,235,False,,,,,,,,gh_afim_resultados.csv,0.39,"T=[(27, 22), (27, 19), (2, 11), (25, 27)]; 16 exact evaluations (report: 19); deterministic cap hit=False",,,
+rand32,16,firstM,GH (paper),276,276,True,5.0,5.0,29.0,29.0,1.0,1.0,0.9999999999999998,gleinig_hoefler_resultados.csv,0.04,,,,
+rand32,16,firstM,GH (optimized dif),260,260,True,4.0,4.0,29.0,29.0,1.0,1.0,0.9999999999999998,gleinig_hoefler_resultados.csv,0.04,,260.0,True,0.9999999999999998
+rand32,16,firstM,GH (optimized dif),260,260,True,4.0,,29.0,,1.0,,0.9999999999999998,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.04,,260.0,True,0.9999999999999998
+rand32,16,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",234,235,False,,,,,,,,gh_afim_resultados.csv,0.4,"T=[(14, 16), (19, 0), (1, 24), (1, 26), (9, 25)]; 15 exact evaluations (report: 19); deterministic cap hit=False",,,
+rand32,16,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",235,235,True,,,,,,,,gh_afim_resultados.csv,0.8,"T=[(14, 16), (25, 0), (1, 24)]; 19 exact evaluations (report: 19); deterministic cap hit=False",,,
+rand32,64,topM,GH (paper),1397,1439,False,59.0,59.0,125.0,125.0,2.0,2.0,1.0000000000000002,gleinig_hoefler_resultados.csv,0.42,,,,
+rand32,64,topM,GH (optimized dif),1371,1387,False,59.0,63.0,125.0,125.0,2.0,2.0,1.0,gleinig_hoefler_resultados.csv,0.42,,1371.0,True,1.0
+rand32,64,topM,GH (optimized dif),1371,1387,False,59.0,,125.0,,2.0,,1.0,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.42,,1371.0,True,1.0
+rand32,64,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",1341,1385,False,,,,,,,,gh_afim_resultados.csv,3.06,"T=[(31, 15), (19, 22)]; 18 exact evaluations (report: 10); deterministic cap hit=False",,,
+rand32,64,topM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",1343,1385,False,,,,,,,,gh_afim_resultados.csv,2.28,"T=[(31, 15)]; 10 exact evaluations (report: 10); deterministic cap hit=False",,,
+rand32,64,firstM,GH (paper),1439,1439,True,59.0,59.0,125.0,125.0,2.0,2.0,0.9999999999999996,gleinig_hoefler_resultados.csv,0.29,,,,
+rand32,64,firstM,GH (optimized dif),1387,1387,True,63.0,63.0,125.0,125.0,2.0,2.0,1.0,gleinig_hoefler_resultados.csv,0.29,,1387.0,True,1.0
+rand32,64,firstM,GH (optimized dif),1387,1387,True,63.0,,125.0,,2.0,,1.0,"atlas_results_40_settings.csv (untransformed, plug-in run)",0.29,,1387.0,True,1.0
+rand32,64,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=stable",1378,1385,False,,,,,,,,gh_afim_resultados.csv,2.82,"T=[(12, 24), (2, 11)]; 15 exact evaluations (report: 10); deterministic cap hit=False",,,
+rand32,64,firstM,"GH (optimized dif) + affine (incl. transform CNOTs), sort_kind=heapsort",1385,1385,True,,,,,,,,gh_afim_resultados.csv,1.68,"T=[(12, 24)]; 10 exact evaluations (report: 10); deterministic cap hit=False",,,

@@ -1,0 +1,116 @@
+setting_id,M,truncation,variant,cnot_port,cnot_report,match,toffoli_port,toffoli_report,anc_port,anc_report,fid,secs,check
+hub16,16,topM,QW MHS Nonlinear,158,158,True,7,7,1,1,0.9999999999999999,2.5,published
+hub16,16,topM,QW MHS Linear,137,137,True,8,8,1,1,1.0000000000000002,2.5,published
+hub16,16,topM,QW Greedy(MHS) Combined,127,127,True,6,6,1,1,0.9999999999999999,2.5,published
+hub16,16,topM,competitor value (min over variants),127,127,True,,,,,,2.5,published
+hub16,16,firstM,QW MHS Nonlinear,158,158,True,7,7,1,1,0.9999999999999999,2.5,"published; same support as topM, result reused"
+hub16,16,firstM,QW MHS Linear,137,137,True,8,8,1,1,1.0000000000000002,2.5,"published; same support as topM, result reused"
+hub16,16,firstM,QW Greedy(MHS) Combined,127,127,True,6,6,1,1,0.9999999999999999,2.5,"published; same support as topM, result reused"
+hub16,16,firstM,competitor value (min over variants),127,127,True,,,,,,2.5,published
+hub16,64,topM,QW MHS Nonlinear,908,908,True,65,65,2,2,0.9999999999999997,434.5,published
+hub16,64,topM,QW MHS Linear,1171,1171,True,97,97,4,4,1.0,434.5,published
+hub16,64,topM,QW Greedy(MHS) Combined,1031,1031,True,81,81,4,4,0.9999999999999996,434.5,published
+hub16,64,topM,competitor value (min over variants),908,908,True,,,,,,434.5,published
+hub16,64,firstM,QW MHS Nonlinear,908,908,True,65,65,2,2,0.9999999999999997,434.5,"published; same support as topM, result reused"
+hub16,64,firstM,QW MHS Linear,1171,1171,True,97,97,4,4,1.0,434.5,"published; same support as topM, result reused"
+hub16,64,firstM,QW Greedy(MHS) Combined,1031,1031,True,81,81,4,4,0.9999999999999996,434.5,"published; same support as topM, result reused"
+hub16,64,firstM,competitor value (min over variants),908,908,True,,,,,,434.5,published
+hub16,256,topM,QW MHS Nonlinear,5777,5777,True,544,544,5,5,0.9999999999999998,116.9,published
+hub16,256,topM,QW MHS Linear,8279,8279,True,894,894,7,7,1.0000000000000009,116.9,published
+hub16,256,topM,competitor value (min over variants),5777,5777,True,,,,,,116.9,published
+hub16,256,firstM,QW MHS Nonlinear,5777,5777,True,544,544,5,5,0.9999999999999998,116.9,"published; same support as topM, result reused"
+hub16,256,firstM,QW MHS Linear,8279,8279,True,894,894,7,7,1.0000000000000009,116.9,"published; same support as topM, result reused"
+hub16,256,firstM,competitor value (min over variants),5777,5777,True,,,,,,116.9,published
+hub20,16,topM,QW MHS Nonlinear,141,141,True,6,6,1,1,1.0,1.8,published
+hub20,16,topM,QW MHS Linear,140,140,True,7,7,1,1,1.0,1.8,published
+hub20,16,topM,QW Greedy(MHS) Combined,109,109,True,4,4,1,1,0.9999999999999999,1.8,published
+hub20,16,topM,competitor value (min over variants),109,109,True,,,,,,1.8,published
+hub20,16,firstM,QW MHS Nonlinear,141,141,True,6,6,1,1,1.0,1.8,"published; same support as topM, result reused"
+hub20,16,firstM,QW MHS Linear,140,140,True,7,7,1,1,1.0,1.8,"published; same support as topM, result reused"
+hub20,16,firstM,QW Greedy(MHS) Combined,109,109,True,4,4,1,1,0.9999999999999999,1.8,"published; same support as topM, result reused"
+hub20,16,firstM,competitor value (min over variants),109,109,True,,,,,,1.8,published
+hub20,64,topM,QW MHS Nonlinear,854,854,True,53,53,2,2,0.9999999999999999,204.6,published
+hub20,64,topM,QW MHS Linear,1224,1224,True,96,96,3,3,1.0,204.6,published
+hub20,64,topM,QW Greedy(MHS) Combined,1092,1092,True,86,86,3,3,0.9999999999999997,204.6,published
+hub20,64,topM,competitor value (min over variants),854,854,True,,,,,,204.6,published
+hub20,64,firstM,QW MHS Nonlinear,854,854,True,53,53,2,2,0.9999999999999999,204.6,"published; same support as topM, result reused"
+hub20,64,firstM,QW MHS Linear,1224,1224,True,96,96,3,3,1.0,204.6,"published; same support as topM, result reused"
+hub20,64,firstM,QW Greedy(MHS) Combined,1092,1092,True,86,86,3,3,0.9999999999999997,204.6,"published; same support as topM, result reused"
+hub20,64,firstM,competitor value (min over variants),854,854,True,,,,,,204.6,published
+hub20,256,topM,QW MHS Nonlinear,5243,5243,True,430,430,4,4,1.0000000000000007,70.0,published
+hub20,256,topM,QW MHS Linear,7799,7799,True,768,768,7,7,0.9999999999999999,70.0,published
+hub20,256,topM,competitor value (min over variants),5243,5243,True,,,,,,70.0,published
+hub20,256,firstM,QW MHS Nonlinear,5243,5243,True,430,430,4,4,1.0000000000000007,70.0,"published; same support as topM, result reused"
+hub20,256,firstM,QW MHS Linear,7799,7799,True,768,768,7,7,0.9999999999999999,70.0,"published; same support as topM, result reused"
+hub20,256,firstM,competitor value (min over variants),5243,5243,True,,,,,,70.0,published
+hub32,16,topM,QW MHS Nonlinear,138,138,True,7,7,2,2,1.0000000000000002,1.5,published
+hub32,16,topM,QW MHS Linear,157,157,True,11,11,2,2,0.9999999999999999,1.5,published
+hub32,16,topM,QW Greedy(MHS) Combined,122,122,True,8,8,1,1,1.0,1.5,published
+hub32,16,topM,competitor value (min over variants),122,122,True,,,,,,1.5,published
+hub32,16,firstM,QW MHS Nonlinear,138,138,True,7,7,2,2,1.0000000000000002,1.5,"published; same support as topM, result reused"
+hub32,16,firstM,QW MHS Linear,157,157,True,11,11,2,2,0.9999999999999999,1.5,"published; same support as topM, result reused"
+hub32,16,firstM,QW Greedy(MHS) Combined,122,122,True,8,8,1,1,1.0,1.5,"published; same support as topM, result reused"
+hub32,16,firstM,competitor value (min over variants),122,122,True,,,,,,1.5,published
+hub32,64,topM,QW MHS Nonlinear,848,848,True,53,53,2,2,1.0,238.7,published
+hub32,64,topM,QW MHS Linear,1124,1124,True,92,92,5,5,0.9999999999999998,238.7,published
+hub32,64,topM,QW Greedy(MHS) Combined,967,967,True,70,70,2,2,0.9999999999999997,238.7,published
+hub32,64,topM,competitor value (min over variants),848,848,True,,,,,,238.7,published
+hub32,64,firstM,QW MHS Nonlinear,848,848,True,53,53,2,2,1.0,238.7,"published; same support as topM, result reused"
+hub32,64,firstM,QW MHS Linear,1124,1124,True,92,92,5,5,0.9999999999999998,238.7,"published; same support as topM, result reused"
+hub32,64,firstM,QW Greedy(MHS) Combined,967,967,True,70,70,2,2,0.9999999999999997,238.7,"published; same support as topM, result reused"
+hub32,64,firstM,competitor value (min over variants),848,848,True,,,,,,238.7,published
+rand20,16,topM,QW MHS Nonlinear,212,182,False,6,5,1,1,1.0,7.8,published
+rand20,16,topM,QW MHS Linear,250,200,False,7,5,1,1,1.0,7.8,published
+rand20,16,topM,QW Greedy(MHS) Combined,195,191,False,6,7,1,1,1.0,7.8,published
+rand20,16,topM,competitor value (min over variants),195,182,False,,,,,,7.8,published
+rand20,16,firstM,QW MHS Nonlinear,182,182,True,5,5,1,1,1.0000000000000002,4.1,published
+rand20,16,firstM,QW MHS Linear,200,200,True,5,5,1,1,1.0,4.1,published
+rand20,16,firstM,QW Greedy(MHS) Combined,191,191,True,7,7,1,1,1.0,4.1,published
+rand20,16,firstM,competitor value (min over variants),182,182,True,,,,,,4.1,published
+rand20,64,topM,QW MHS Nonlinear,1147,1224,False,70,80,2,3,1.0,664.7,published
+rand20,64,topM,QW MHS Linear,1443,1385,False,94,83,3,3,0.9999999999999997,664.7,published
+rand20,64,topM,QW Greedy(MHS) Combined,1282,1277,False,83,83,2,2,1.0000000000000004,664.7,published
+rand20,64,topM,competitor value (min over variants),1147,1224,False,,,,,,664.7,published
+rand20,64,firstM,QW MHS Nonlinear,1224,1224,True,80,80,3,3,1.0000000000000004,443.1,published
+rand20,64,firstM,QW MHS Linear,1385,1385,True,83,83,3,3,0.9999999999999996,443.1,published
+rand20,64,firstM,QW Greedy(MHS) Combined,1277,1277,True,83,83,2,2,0.9999999999999994,443.1,published
+rand20,64,firstM,competitor value (min over variants),1224,1224,True,,,,,,443.1,published
+rand20,256,topM,QW MHS Nonlinear,6639,6822,False,546,570,4,4,0.9999999999999993,70.2,published
+rand20,256,topM,QW MHS Linear,8388,8085,False,748,679,6,5,1.0,70.2,published
+rand20,256,topM,competitor value (min over variants),6639,6822,False,,,,,,70.2,published
+rand20,256,firstM,QW MHS Nonlinear,6822,6822,True,570,570,4,4,0.9999999999999999,78.6,published
+rand20,256,firstM,QW MHS Linear,8085,8085,True,679,679,5,5,0.9999999999999997,78.6,published
+rand20,256,firstM,competitor value (min over variants),6822,6822,True,,,,,,78.6,published
+rand32,16,topM,QW MHS Nonlinear,268,274,False,6,6,1,1,0.9999999999999999,6.1,published
+rand32,16,topM,QW MHS Linear,317,322,False,6,5,1,1,1.0,6.1,published
+rand32,16,topM,QW Greedy(MHS) Combined,258,255,False,3,6,1,1,0.9999999999999999,6.1,published
+rand32,16,topM,competitor value (min over variants),258,255,False,,,,,,6.1,published
+rand32,16,firstM,QW MHS Nonlinear,274,274,True,6,6,1,1,0.9999999999999999,7.5,published
+rand32,16,firstM,QW MHS Linear,322,322,True,5,5,1,1,1.0,7.5,published
+rand32,16,firstM,QW Greedy(MHS) Combined,255,255,True,6,6,1,1,0.9999999999999999,7.5,published
+rand32,16,firstM,competitor value (min over variants),255,255,True,,,,,,7.5,published
+rand32,64,topM,QW MHS Nonlinear,1499,1486,False,68,69,2,2,0.9999999999999997,589.1,published
+rand32,64,topM,QW MHS Linear,1766,1717,False,84,85,3,3,0.9999999999999997,589.1,published
+rand32,64,topM,QW Greedy(MHS) Combined,1583,1586,False,77,83,2,2,0.9999999999999997,589.1,published
+rand32,64,topM,competitor value (min over variants),1499,1486,False,,,,,,589.1,published
+rand32,64,firstM,QW MHS Nonlinear,1486,1486,True,69,69,2,2,1.0,848.5,published
+rand32,64,firstM,QW MHS Linear,1717,1717,True,85,85,3,3,1.0000000000000002,848.5,published
+rand32,64,firstM,QW Greedy(MHS) Combined,1586,1586,True,83,83,2,2,0.9999999999999997,848.5,published
+rand32,64,firstM,competitor value (min over variants),1486,1486,True,,,,,,848.5,published
+hub16,16,firstM,"plug-in cost, untransformed",127,127,True,,,,,,1.8,plug-in vs gonzales_qw_afim_v2 best_sem
+hub16,16,firstM,plug-in cost(T(P))+|T|,115,115,True,,,,,,1.6,"plug-in on report transform T=[(4, 8), (3, 12), (1, 14)] (report variant: QW Greedy(MHS) Combined + afim; port <= report expected since the plug-in takes the min over NL2 and GC)"
+hub20,16,firstM,"plug-in cost, untransformed",109,109,True,,,,,,4.6,plug-in vs gonzales_qw_afim_v2 best_sem
+hub20,16,firstM,plug-in cost(T(P))+|T|,94,94,True,,,,,,1.5,"plug-in on report transform T=[(9, 10), (8, 11), (8, 9), (13, 12)] (report variant: QW Greedy(MHS) Combined + afim; port <= report expected since the plug-in takes the min over NL2 and GC)"
+rand20,16,firstM,"plug-in cost, untransformed",182,182,True,,,,,,4.0,plug-in vs gonzales_qw_afim_v2 best_sem
+rand20,16,firstM,plug-in cost(T(P))+|T|,168,168,True,,,,,,5.0,"plug-in on report transform T=[(13, 5), (1, 14)] (report variant: QW Greedy(MHS) Combined + afim; port <= report expected since the plug-in takes the min over NL2 and GC)"
+hub32,16,firstM,"plug-in cost, untransformed",122,122,True,,,,,,1.7,plug-in vs gonzales_qw_afim_v2 best_sem
+hub32,16,firstM,plug-in cost(T(P))+|T|,117,117,True,,,,,,1.5,"plug-in on report transform T=[(16, 15), (15, 17)] (report variant: QW Greedy(MHS) Combined + afim; port <= report expected since the plug-in takes the min over NL2 and GC)"
+rand32,16,firstM,"plug-in cost, untransformed",255,255,True,,,,,,5.0,plug-in vs gonzales_qw_afim_v2 best_sem
+rand32,16,firstM,plug-in cost(T(P))+|T|,243,243,True,,,,,,6.6,"plug-in on report transform T=[(6, 1), (16, 5), (14, 27), (10, 6)] (report variant: QW Greedy(MHS) Combined + afim; port <= report expected since the plug-in takes the min over NL2 and GC)"
+hub16,16,topM,check: run() twice identical,1,1,True,,,,,,,determinism
+hub16,16,topM,check: cost == build['cnot'],127,127,True,,,,,0.9999999999999999,,plug-in consistency
+all40,,,check: table column == min over report variants,40,40,True,,,,,,,CSV-only cross-check
+all40,,,check: MHS Linear strictly best (settings),0,0,True,,,,,,,CSV-only: plug-in rule equals competitor value if 0
+rand32,256,firstM,QW MHS Nonlinear,7898,7898,True,,,,,,57.5,"from the plug-in cost() timing run (_plugin_select, scratch script; no simulation): NL Alg.2 target=8351, re-chosen target=7898"
+rand32,1024,firstM,QW MHS Nonlinear,39431,39431,True,,,,,,1483.0,"from the plug-in cost() timing run (no simulation): NL Alg.2 target=39431, re-chosen target=39933 (= cnot_sem_transf 39933 of gonzales_qw_afim_resultados.csv)"
+rand32,64,firstM,"plug-in cost, untransformed",1486,1486,True,,,,,,640.8,"plug-in cost() timing run: candidates NL Alg.2=1511, NL re-chosen=1486, GC=1586; report best_sem=1486"

@@ -1,0 +1,580 @@
+{
+ "job_id": "rand60_s2004_M1024_own",
+ "setting_id": "rand60_s2004",
+ "family": "Random",
+ "n": 60,
+ "M": 1024,
+ "method": "own",
+ "truncation": "topM",
+ "simulate": true,
+ "support_sha256": "951526794fa847544b48493c0e5a17bfcd79b2d0aac7d32c524691944f6bc8f0",
+ "code_sha256": {
+  "code/atlaslib/gr_family.py": "0d347aae62ee3626fb822766a21ccf82dfc52c5cac6aba2a921c312a486cb112",
+  "code/atlaslib/own.py": "815e352a65f5d8dafde0f520cfcbaf8f207c7c93cf95fe53415c7d8d44ded133",
+  "code/atlaslib/settings.py": "3f5661de3f2a3f86d111e716fd00d8955dccf23b821309cc38644c6db4059ce9",
+  "code/atlaslib/sparse_sp_benchmark.py": "753804149aa956e203aa1eb48c06434e2f2e88566c952dc560567aca8d7cb9cb",
+  "code/atlaslib/tql_loader.py": "dd5f0224e87a021bee4a7f4bee9b2b82e2369449701f7ce0b0790d790599ae1c",
+  "code/atlaslib/transform.py": "56d8345aeed0c2a784a44a22e6fc8b3a10beb2fad3146b8cd287fe248ce9b219",
+  "code/run_job.py": "2b7ed217474f46a24641347354d72df3bcede22ddf5fbddd12aeafc34973da0c"
+ },
+ "timestamp_start": "2026-11-14T04:59:24-03:00",
+ "seed": null,
+ "seed_note": "deterministic algorithms; fixed seeds inside the methods are listed in the port notes",
+ "status": "success",
+ "records": [
+  {
+   "candidate": "TQL+w",
+   "backend": "TQL",
+   "objective": "weight",
+   "mode": "cohesive",
+   "cnot": 32973,
+   "cnot_loader": 32970,
+   "T": 3,
+   "toffoli": 1022,
+   "rot": 2045,
+   "nc": 3067,
+   "anc": 14,
+   "anc_total": 14,
+   "simulated": true,
+   "fid": 0.9999999999999986,
+   "wall_s": 66.822,
+   "transform": [
+    [
+     48,
+     23
+    ],
+    [
+     59,
+     54
+    ],
+    [
+     31,
+     36
+    ]
+   ],
+   "xmask": 109824708356095005
+  },
+  {
+   "candidate": "TQL+f",
+   "backend": "TQL",
+   "objective": "fanout",
+   "mode": "cohesive",
+   "cnot": 33030,
+   "cnot_loader": 33029,
+   "T": 1,
+   "toffoli": 1022,
+   "rot": 2045,
+   "nc": 3067,
+   "anc": 16,
+   "anc_total": 16,
+   "simulated": true,
+   "fid": 0.9999999999999996,
+   "wall_s": 15.023,
+   "transform": [
+    [
+     9,
+     58
+    ]
+   ],
+   "xmask": 0
+  },
+  {
+   "candidate": "TQ+w",
+   "backend": "TQ",
+   "objective": "weight",
+   "mode": "cohesive",
+   "cnot": 32979,
+   "cnot_loader": 32976,
+   "T": 3,
+   "toffoli": 1022,
+   "rot": 2045,
+   "nc": 3067,
+   "anc": 14,
+   "anc_total": 14,
+   "simulated": true,
+   "fid": 0.9999999999999987,
+   "wall_s": 59.081,
+   "transform": [
+    [
+     48,
+     23
+    ],
+    [
+     59,
+     54
+    ],
+    [
+     31,
+     36
+    ]
+   ],
+   "xmask": 109824708356095005
+  },
+  {
+   "candidate": "TQL0/bal",
+   "backend": "TQL",
+   "objective": "none",
+   "mode": "balanced",
+   "cnot": 34076,
+   "cnot_loader": 34076,
+   "T": 0,
+   "toffoli": 1022,
+   "rot": 2045,
+   "nc": 3067,
+   "anc": 11,
+   "anc_total": 11,
+   "simulated": true,
+   "fid": 0.9999999999999981,
+   "wall_s": 1.734
+  },
+  {
+   "candidate": "TQ0/bal",
+   "backend": "TQ",
+   "objective": "none",
+   "mode": "balanced",
+   "cnot": 34081,
+   "cnot_loader": 34081,
+   "T": 0,
+   "toffoli": 1022,
+   "rot": 2045,
+   "nc": 3067,
+   "anc": 11,
+   "anc_total": 11,
+   "simulated": true,
+   "fid": 0.9999999999999981,
+   "wall_s": 1.488
+  },
+  {
+   "candidate": "TQL0/coh",
+   "backend": "TQL",
+   "objective": "none",
+   "mode": "cohesive",
+   "cnot": 33055,
+   "cnot_loader": 33055,
+   "T": 0,
+   "toffoli": 1022,
+   "rot": 2045,
+   "nc": 3067,
+   "anc": 16,
+   "anc_total": 16,
+   "simulated": true,
+   "fid": 0.9999999999999996,
+   "wall_s": 2.917
+  },
+  {
+   "candidate": "TQ0/coh",
+   "backend": "TQ",
+   "objective": "none",
+   "mode": "cohesive",
+   "cnot": 33059,
+   "cnot_loader": 33059,
+   "T": 0,
+   "toffoli": 1022,
+   "rot": 2045,
+   "nc": 3067,
+   "anc": 16,
+   "anc_total": 16,
+   "simulated": true,
+   "fid": 0.9999999999999994,
+   "wall_s": 2.705
+  },
+  {
+   "candidate": "CVOP+w",
+   "backend": "CVOP",
+   "objective": "weight",
+   "mode": "trie",
+   "cnot": 56299,
+   "cnot_loader": 56287,
+   "T": 12,
+   "toffoli": 3451,
+   "rot": 2047,
+   "nc": 5498,
+   "anc": 6,
+   "anc_total": 7,
+   "simulated": true,
+   "fid": 0.9999999999999982,
+   "wall_s": 81.22,
+   "transform": [
+    [
+     52,
+     46
+    ],
+    [
+     59,
+     54
+    ],
+    [
+     4,
+     58
+    ],
+    [
+     20,
+     59
+    ],
+    [
+     31,
+     36
+    ],
+    [
+     48,
+     23
+    ],
+    [
+     5,
+     16
+    ],
+    [
+     8,
+     22
+    ],
+    [
+     33,
+     25
+    ],
+    [
+     18,
+     13
+    ],
+    [
+     45,
+     37
+    ],
+    [
+     15,
+     3
+    ]
+   ],
+   "xmask": 109824708356095005
+  },
+  {
+   "candidate": "CVOP0",
+   "backend": "CVOP",
+   "objective": "none",
+   "mode": "trie",
+   "cnot": 56878,
+   "cnot_loader": 56878,
+   "T": 0,
+   "toffoli": 3485,
+   "rot": 2047,
+   "nc": 5532,
+   "anc": 6,
+   "anc_total": 7,
+   "simulated": true,
+   "fid": 0.9999999999999999,
+   "wall_s": 1.907,
+   "transform": [],
+   "xmask": 0
+  },
+  {
+   "candidate": "CVOXOR+w",
+   "backend": "CVOXOR",
+   "objective": "weight",
+   "mode": "xor",
+   "cnot": 242700,
+   "cnot_loader": 242633,
+   "T": 67,
+   "toffoli": 27275,
+   "rot": 2048,
+   "nc": 29323,
+   "anc": 40,
+   "anc_total": 41,
+   "simulated": true,
+   "fid": 0.9999999999999992,
+   "wall_s": 2.291,
+   "transform": [
+    [
+     48,
+     23
+    ],
+    [
+     52,
+     46
+    ],
+    [
+     59,
+     54
+    ],
+    [
+     33,
+     25
+    ],
+    [
+     4,
+     58
+    ],
+    [
+     59,
+     20
+    ],
+    [
+     0,
+     53
+    ],
+    [
+     31,
+     36
+    ],
+    [
+     5,
+     16
+    ],
+    [
+     8,
+     22
+    ],
+    [
+     22,
+     44
+    ],
+    [
+     18,
+     13
+    ],
+    [
+     45,
+     28
+    ],
+    [
+     45,
+     37
+    ],
+    [
+     32,
+     35
+    ],
+    [
+     2,
+     33
+    ],
+    [
+     15,
+     3
+    ],
+    [
+     3,
+     24
+    ],
+    [
+     24,
+     21
+    ],
+    [
+     18,
+     51
+    ],
+    [
+     51,
+     32
+    ],
+    [
+     20,
+     34
+    ],
+    [
+     25,
+     6
+    ],
+    [
+     36,
+     15
+    ],
+    [
+     15,
+     11
+    ],
+    [
+     57,
+     40
+    ],
+    [
+     11,
+     49
+    ],
+    [
+     49,
+     12
+    ],
+    [
+     12,
+     31
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     2,
+     30
+    ],
+    [
+     23,
+     45
+    ],
+    [
+     45,
+     0
+    ],
+    [
+     41,
+     47
+    ],
+    [
+     4,
+     48
+    ],
+    [
+     22,
+     49
+    ],
+    [
+     52,
+     59
+    ],
+    [
+     8,
+     29
+    ],
+    [
+     16,
+     4
+    ],
+    [
+     28,
+     56
+    ],
+    [
+     2,
+     43
+    ],
+    [
+     43,
+     57
+    ],
+    [
+     43,
+     14
+    ],
+    [
+     9,
+     41
+    ],
+    [
+     21,
+     10
+    ],
+    [
+     30,
+     42
+    ],
+    [
+     4,
+     8
+    ],
+    [
+     8,
+     19
+    ],
+    [
+     19,
+     27
+    ],
+    [
+     20,
+     18
+    ],
+    [
+     18,
+     40
+    ],
+    [
+     45,
+     17
+    ],
+    [
+     52,
+     22
+    ],
+    [
+     0,
+     48
+    ],
+    [
+     33,
+     17
+    ],
+    [
+     27,
+     55
+    ],
+    [
+     44,
+     5
+    ],
+    [
+     43,
+     1
+    ],
+    [
+     17,
+     30
+    ],
+    [
+     30,
+     34
+    ],
+    [
+     55,
+     38
+    ],
+    [
+     52,
+     38
+    ],
+    [
+     11,
+     56
+    ],
+    [
+     56,
+     43
+    ],
+    [
+     20,
+     56
+    ],
+    [
+     37,
+     19
+    ],
+    [
+     10,
+     42
+    ]
+   ],
+   "xmask": 109824708356095005
+  },
+  {
+   "candidate": "CVOXOR0",
+   "backend": "CVOXOR",
+   "objective": "none",
+   "mode": "xor",
+   "cnot": 261208,
+   "cnot_loader": 261208,
+   "T": 0,
+   "toffoli": 29547,
+   "rot": 2048,
+   "nc": 31595,
+   "anc": 41,
+   "anc_total": 42,
+   "simulated": true,
+   "fid": 0.999999999999998,
+   "wall_s": 0.46,
+   "transform": [],
+   "xmask": 0
+  }
+ ],
+ "notes": "",
+ "wallclock_seconds": 235.657,
+ "peak_memory_mb": 67.3,
+ "timestamp_end": "2026-11-14T05:03:20-03:00"
+}

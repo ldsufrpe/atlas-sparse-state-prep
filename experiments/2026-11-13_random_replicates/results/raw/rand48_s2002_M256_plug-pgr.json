@@ -1,0 +1,107 @@
+{
+ "job_id": "rand48_s2002_M256_plug-pgr",
+ "setting_id": "rand48_s2002",
+ "family": "Random",
+ "n": 48,
+ "M": 256,
+ "method": "plug:pgr",
+ "truncation": "topM",
+ "simulate": true,
+ "support_sha256": "3f4d1682a4698a4db9953991e646e87ec702ecc42d903a53f2ee6c4ee4adc929",
+ "code_sha256": {
+  "code/atlaslib/gr_family.py": "0d347aae62ee3626fb822766a21ccf82dfc52c5cac6aba2a921c312a486cb112",
+  "code/atlaslib/own.py": "815e352a65f5d8dafde0f520cfcbaf8f207c7c93cf95fe53415c7d8d44ded133",
+  "code/atlaslib/settings.py": "3f5661de3f2a3f86d111e716fd00d8955dccf23b821309cc38644c6db4059ce9",
+  "code/atlaslib/sparse_sp_benchmark.py": "753804149aa956e203aa1eb48c06434e2f2e88566c952dc560567aca8d7cb9cb",
+  "code/atlaslib/tql_loader.py": "dd5f0224e87a021bee4a7f4bee9b2b82e2369449701f7ce0b0790d790599ae1c",
+  "code/atlaslib/transform.py": "56d8345aeed0c2a784a44a22e6fc8b3a10beb2fad3146b8cd287fe248ce9b219",
+  "code/run_job.py": "2b7ed217474f46a24641347354d72df3bcede22ddf5fbddd12aeafc34973da0c"
+ },
+ "timestamp_start": "2026-11-14T02:30:49-03:00",
+ "seed": null,
+ "seed_note": "deterministic algorithms; fixed seeds inside the methods are listed in the port notes",
+ "status": "success",
+ "records": [
+  {
+   "variant": "Permutation Grover-Rudolph (Ramacciotti 2024, Sec. 4)",
+   "cnot": 23194,
+   "toffoli": 1598,
+   "rot": 255,
+   "anc": 8,
+   "simulated": true,
+   "fid": 0.9999999999999998,
+   "clean": true,
+   "notes": "choice=weight_desc; gates=10157",
+   "choice": "weight_desc",
+   "candidate": "pgr0",
+   "transform": [],
+   "T": 0,
+   "cnot_loader": 23194,
+   "anc_total": 8,
+   "nc": 1853,
+   "wall_s": 1.452
+  },
+  {
+   "variant": "Permutation Grover-Rudolph (Ramacciotti 2024, Sec. 4) + affine",
+   "cnot": 22398,
+   "toffoli": 1580,
+   "rot": 255,
+   "anc": 8,
+   "simulated": true,
+   "fid": 0.9999999999999998,
+   "clean": true,
+   "notes": "choice=weight_desc; gates=9497",
+   "choice": "weight_desc",
+   "candidate": "pgr+w",
+   "transform": [
+    [
+     31,
+     13
+    ],
+    [
+     23,
+     39
+    ],
+    [
+     7,
+     4
+    ],
+    [
+     35,
+     46
+    ],
+    [
+     28,
+     14
+    ],
+    [
+     4,
+     16
+    ],
+    [
+     15,
+     38
+    ],
+    [
+     14,
+     44
+    ]
+   ],
+   "xmask": 138174325688689,
+   "T": 8,
+   "cnot_loader": 22390,
+   "anc_total": 8,
+   "nc": 1835,
+   "search_evals": 39,
+   "search_capped": false,
+   "search_s": 8.944,
+   "search_oracle": "exact cost",
+   "search_best": 22398,
+   "search_max_evals": 400
+  }
+ ],
+ "notes": "",
+ "wallclock_seconds": 11.793,
+ "peak_memory_mb": 60.9,
+ "timestamp_end": "2026-11-14T02:31:01-03:00"
+}

@@ -1,0 +1,44 @@
+{
+ "job_id": "rand20_s2002_M256_pub-pgr",
+ "setting_id": "rand20_s2002",
+ "family": "Random",
+ "n": 20,
+ "M": 256,
+ "method": "pub:pgr",
+ "truncation": "topM",
+ "simulate": true,
+ "support_sha256": "a023d63ed170480260d868d6e5654288e781a7e9491c1ec9d119a31a966134a8",
+ "code_sha256": {
+  "code/atlaslib/gr_family.py": "0d347aae62ee3626fb822766a21ccf82dfc52c5cac6aba2a921c312a486cb112",
+  "code/atlaslib/own.py": "815e352a65f5d8dafde0f520cfcbaf8f207c7c93cf95fe53415c7d8d44ded133",
+  "code/atlaslib/settings.py": "3f5661de3f2a3f86d111e716fd00d8955dccf23b821309cc38644c6db4059ce9",
+  "code/atlaslib/sparse_sp_benchmark.py": "753804149aa956e203aa1eb48c06434e2f2e88566c952dc560567aca8d7cb9cb",
+  "code/atlaslib/tql_loader.py": "dd5f0224e87a021bee4a7f4bee9b2b82e2369449701f7ce0b0790d790599ae1c",
+  "code/atlaslib/transform.py": "56d8345aeed0c2a784a44a22e6fc8b3a10beb2fad3146b8cd287fe248ce9b219",
+  "code/run_job.py": "2b7ed217474f46a24641347354d72df3bcede22ddf5fbddd12aeafc34973da0c"
+ },
+ "timestamp_start": "2026-11-14T01:07:28-03:00",
+ "seed": null,
+ "seed_note": "deterministic algorithms; fixed seeds inside the methods are listed in the port notes",
+ "status": "success",
+ "records": [
+  {
+   "variant": "Permutation Grover-Rudolph (Ramacciotti 2024, Sec. 4)",
+   "cnot": 16256,
+   "toffoli": 1611,
+   "rot": 255,
+   "anc": 8,
+   "simulated": true,
+   "fid": 1.0,
+   "clean": true,
+   "notes": "choice=weight_desc; gates=3115",
+   "choice": "weight_desc",
+   "anc_total": 8,
+   "nc": 1866
+  }
+ ],
+ "notes": "",
+ "wallclock_seconds": 0.819,
+ "peak_memory_mb": 61.6,
+ "timestamp_end": "2026-11-14T01:07:29-03:00"
+}

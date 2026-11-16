@@ -1,0 +1,391 @@
+{
+ "bench": {
+  "Hubbard": {
+   "closed": {
+    "n": 24,
+    "budget0": {
+     "feasible": 6,
+     "mean_penalty": 0.18258391004166696,
+     "max_penalty": 0.26315789473684204,
+     "mean_cnot_feasible": 125.5
+    },
+    "budget2": {
+     "feasible": 12,
+     "mean_penalty": 0.05739020348896401,
+     "max_penalty": 0.3132212331025388,
+     "mean_cnot_feasible": 678.6666666666666
+    },
+    "budget4": {
+     "feasible": 23,
+     "mean_penalty": 0.26817513873285714,
+     "max_penalty": 1.28873786407767,
+     "mean_cnot_feasible": 5651.173913043478
+    },
+    "budget8": {
+     "feasible": 24,
+     "mean_penalty": 0.30397154064131876,
+     "max_penalty": 1.7759602443317113,
+     "mean_cnot_feasible": 6441.708333333333
+    },
+    "budget9": {
+     "feasible": 24,
+     "mean_penalty": 0.18271664887769745,
+     "max_penalty": 0.715912620354074,
+     "mean_cnot_feasible": 5336.75
+    },
+    "budget40": {
+     "feasible": 24,
+     "mean_penalty": 0.001684856046382438,
+     "max_penalty": 0.030708918654034578,
+     "mean_cnot_feasible": 3764.5833333333335
+    },
+    "ncopt": {
+     "differs": 19,
+     "mean_nc_saving": 0.2036977291258626,
+     "max_nc_saving": 0.3325784535748949,
+     "mean_cnot_cost": 0.40077983904828063,
+     "max_cnot_cost": 0.9711538461538463,
+     "mean_nc_saving_where_differs": 0.25730239468530014,
+     "mean_cnot_cost_where_differs": 0.5062482177451966
+    },
+    "frontier": {
+     "min": 2,
+     "max": 9,
+     "mean": 5.166666666666667
+    },
+    "unconstrained_anc_total": [
+     1,
+     208
+    ]
+   },
+   "v2": {
+    "n": 24,
+    "budget0": {
+     "feasible": 6,
+     "mean_penalty": 0.23108791341292692,
+     "max_penalty": 0.2857142857142858,
+     "mean_cnot_feasible": 125.5
+    },
+    "budget2": {
+     "feasible": 12,
+     "mean_penalty": 0.15442869316099814,
+     "max_penalty": 0.6132037262049412,
+     "mean_cnot_feasible": 678.6666666666666
+    },
+    "budget4": {
+     "feasible": 23,
+     "mean_penalty": 0.44152977230876544,
+     "max_penalty": 1.574423937970951,
+     "mean_cnot_feasible": 5650.04347826087
+    },
+    "budget8": {
+     "feasible": 24,
+     "mean_penalty": 0.4631269374413511,
+     "max_penalty": 2.159302462589843,
+     "mean_cnot_feasible": 6431.083333333333
+    },
+    "budget9": {
+     "feasible": 24,
+     "mean_penalty": 0.30862436465031445,
+     "max_penalty": 0.9528690939083304,
+     "mean_cnot_feasible": 5297.916666666667
+    },
+    "budget40": {
+     "feasible": 24,
+     "mean_penalty": 0.0,
+     "max_penalty": 0.0,
+     "mean_cnot_feasible": 3202.875
+    },
+    "ncopt": {
+     "differs": 19,
+     "mean_nc_saving": 0.18139687788850997,
+     "max_nc_saving": 0.30434782608695654,
+     "mean_cnot_cost": 0.5852055102110959,
+     "max_cnot_cost": 1.1613301662707838,
+     "mean_nc_saving_where_differs": 0.22913289838548626,
+     "mean_cnot_cost_where_differs": 0.7392069602666475
+    },
+    "frontier": {
+     "min": 2,
+     "max": 8,
+     "mean": 4.666666666666667
+    },
+    "unconstrained_anc_total": [
+     1,
+     34
+    ]
+   }
+  },
+  "Random": {
+   "closed": {
+    "n": 16,
+    "budget0": {
+     "feasible": 4,
+     "mean_penalty": 0.22574916759156494,
+     "max_penalty": 0.5735849056603775,
+     "mean_cnot_feasible": 252.0
+    },
+    "budget2": {
+     "feasible": 8,
+     "mean_penalty": 0.06743027450674813,
+     "max_penalty": 0.22095671981776754,
+     "mean_cnot_feasible": 881.875
+    },
+    "budget4": {
+     "feasible": 12,
+     "mean_penalty": 0.1527541788018206,
+     "max_penalty": 0.501447749407739,
+     "mean_cnot_feasible": 3205.5
+    },
+    "budget8": {
+     "feasible": 16,
+     "mean_penalty": 0.20579133199921254,
+     "max_penalty": 1.0799609946367625,
+     "mean_cnot_feasible": 11540.5
+    },
+    "budget9": {
+     "feasible": 16,
+     "mean_penalty": 0.018328221041475815,
+     "max_penalty": 0.11137424252977635,
+     "mean_cnot_feasible": 7561.625
+    },
+    "budget40": {
+     "feasible": 16,
+     "mean_penalty": 0.0,
+     "max_penalty": 0.0,
+     "mean_cnot_feasible": 7441.0625
+    },
+    "ncopt": {
+     "differs": 10,
+     "mean_nc_saving": 0.1046608775982614,
+     "max_nc_saving": 0.33513513513513515,
+     "mean_cnot_cost": 0.2613821741539234,
+     "max_cnot_cost": 1.057142857142857,
+     "mean_nc_saving_where_differs": 0.16745740415721824,
+     "mean_cnot_cost_where_differs": 0.41821147864627745
+    },
+    "frontier": {
+     "min": 2,
+     "max": 7,
+     "mean": 3.125
+    },
+    "unconstrained_anc_total": [
+     0,
+     16
+    ]
+   },
+   "v2": {
+    "n": 16,
+    "budget0": {
+     "feasible": 4,
+     "mean_penalty": 0.22574916759156494,
+     "max_penalty": 0.5735849056603775,
+     "mean_cnot_feasible": 252.0
+    },
+    "budget2": {
+     "feasible": 8,
+     "mean_penalty": 0.06743027450674813,
+     "max_penalty": 0.22095671981776754,
+     "mean_cnot_feasible": 881.875
+    },
+    "budget4": {
+     "feasible": 12,
+     "mean_penalty": 0.1527541788018206,
+     "max_penalty": 0.501447749407739,
+     "mean_cnot_feasible": 3205.5
+    },
+    "budget8": {
+     "feasible": 16,
+     "mean_penalty": 0.2035504758634105,
+     "max_penalty": 1.0822815703228508,
+     "mean_cnot_feasible": 11537.625
+    },
+    "budget9": {
+     "feasible": 16,
+     "mean_penalty": 0.016019825211642164,
+     "max_penalty": 0.11261418311135896,
+     "mean_cnot_feasible": 7558.75
+    },
+    "budget40": {
+     "feasible": 16,
+     "mean_penalty": 0.0,
+     "max_penalty": 0.0,
+     "mean_cnot_feasible": 7440.0625
+    },
+    "ncopt": {
+     "differs": 10,
+     "mean_nc_saving": 0.10457138403828033,
+     "max_nc_saving": 0.33513513513513515,
+     "mean_cnot_cost": 0.2614596704402723,
+     "max_cnot_cost": 1.057142857142857,
+     "mean_nc_saving_where_differs": 0.1673142144612485,
+     "mean_cnot_cost_where_differs": 0.41833547270443566
+    },
+    "frontier": {
+     "min": 2,
+     "max": 8,
+     "mean": 3.5625
+    },
+    "unconstrained_anc_total": [
+     0,
+     16
+    ]
+   }
+  },
+  "All": {
+   "closed": {
+    "n": 40,
+    "budget0": {
+     "feasible": 10,
+     "mean_penalty": 0.19985001306162614,
+     "max_penalty": 0.5735849056603775,
+     "mean_cnot_feasible": 176.1
+    },
+    "budget2": {
+     "feasible": 20,
+     "mean_penalty": 0.061406231896077655,
+     "max_penalty": 0.3132212331025388,
+     "mean_cnot_feasible": 759.95
+    },
+    "budget4": {
+     "feasible": 35,
+     "mean_penalty": 0.2286022381850732,
+     "max_penalty": 1.28873786407767,
+     "mean_cnot_feasible": 4812.657142857143
+    },
+    "budget8": {
+     "feasible": 40,
+     "mean_penalty": 0.2646994571844763,
+     "max_penalty": 1.7759602443317113,
+     "mean_cnot_feasible": 8481.225
+    },
+    "budget9": {
+     "feasible": 40,
+     "mean_penalty": 0.11696127774320879,
+     "max_penalty": 0.715912620354074,
+     "mean_cnot_feasible": 6226.7
+    },
+    "budget40": {
+     "feasible": 40,
+     "mean_penalty": 0.001010913627829463,
+     "max_penalty": 0.030708918654034578,
+     "mean_cnot_feasible": 5235.175
+    },
+    "ncopt": {
+     "differs": 29,
+     "mean_nc_saving": 0.16408298851482211,
+     "max_nc_saving": 0.33513513513513515,
+     "mean_cnot_cost": 0.3450207730905377,
+     "max_cnot_cost": 1.057142857142857,
+     "mean_nc_saving_where_differs": 0.22632136346872017,
+     "mean_cnot_cost_where_differs": 0.47589072150418993
+    },
+    "frontier": {
+     "min": 2,
+     "max": 9,
+     "mean": 4.35
+    },
+    "unconstrained_anc_total": [
+     0,
+     208
+    ]
+   },
+   "v2": {
+    "n": 40,
+    "budget0": {
+     "feasible": 10,
+     "mean_penalty": 0.2289524150843821,
+     "max_penalty": 0.5735849056603775,
+     "mean_cnot_feasible": 176.1
+    },
+    "budget2": {
+     "feasible": 20,
+     "mean_penalty": 0.11962932569929814,
+     "max_penalty": 0.6132037262049412,
+     "mean_cnot_feasible": 759.95
+    },
+    "budget4": {
+     "feasible": 35,
+     "mean_penalty": 0.3425209973920986,
+     "max_penalty": 1.574423937970951,
+     "mean_cnot_feasible": 4811.914285714286
+    },
+    "budget8": {
+     "feasible": 40,
+     "mean_penalty": 0.3592963528101748,
+     "max_penalty": 2.159302462589843,
+     "mean_cnot_feasible": 8473.7
+    },
+    "budget9": {
+     "feasible": 40,
+     "mean_penalty": 0.19158254887484555,
+     "max_penalty": 0.9528690939083304,
+     "mean_cnot_feasible": 6202.25
+    },
+    "budget40": {
+     "feasible": 40,
+     "mean_penalty": 0.0,
+     "max_penalty": 0.0,
+     "mean_cnot_feasible": 4897.75
+    },
+    "ncopt": {
+     "differs": 29,
+     "mean_nc_saving": 0.1506666803484181,
+     "max_nc_saving": 0.33513513513513515,
+     "mean_cnot_cost": 0.45570717430276647,
+     "max_cnot_cost": 1.1613301662707838,
+     "mean_nc_saving_where_differs": 0.20781611082540427,
+     "mean_cnot_cost_where_differs": 0.6285616197279538
+    },
+    "frontier": {
+     "min": 2,
+     "max": 8,
+     "mean": 4.225
+    },
+    "unconstrained_anc_total": [
+     0,
+     34
+    ]
+   }
+  },
+  "v2_frontier_contains_v2_tree": 26,
+  "budget0_v2_cnot_below_closed": 0,
+  "budget0_newly_feasible": 0,
+  "budget2_v2_cnot_below_closed": 0,
+  "budget2_newly_feasible": 0,
+  "budget4_v2_cnot_below_closed": 3,
+  "budget4_newly_feasible": 0,
+  "budget8_v2_cnot_below_closed": 6,
+  "budget8_newly_feasible": 0,
+  "budget9_v2_cnot_below_closed": 9,
+  "budget9_newly_feasible": 0,
+  "budget40_v2_cnot_below_closed": 22,
+  "budget40_newly_feasible": 0
+ },
+ "chen_budget": {
+  "closed": {
+   "n": 30,
+   "feasible": 30,
+   "equal_unconstrained": 19,
+   "mean_factor": 1.1011442924291615,
+   "max_factor": 1.5666666666666667,
+   "max_at": "rand_n08_s42"
+  },
+  "v2": {
+   "n": 30,
+   "feasible": 30,
+   "equal_unconstrained": 19,
+   "mean_factor": 1.1011442924291615,
+   "max_factor": 1.5666666666666667,
+   "max_at": "rand_n08_s42"
+  },
+  "v2_budget_cnot_below_closed_budget": 0,
+  "v2_budget_cnot_min_ratio_to_closed": 1.0
+ },
+ "closed_files_read": {
+  "2026-11-13_benchmark40/results/candidates_long.csv": "7f38149a4e8f495b147a75728f3f6017431908e9f15018243e0e7ce50e407c68",
+  "2026-11-13_benchmark40/results/aggregate.csv": "7bf6f2cd69979e6a2956c09df658c5924992e0259e89d92e7c1543b22ac05a41",
+  "2026-11-13_chen_instances/results/candidates_long.csv": "5bc2c2d1847fb8c0595d18aa0b1ea05d2fb7f25b461e502f4cc3b59cd4e01d05",
+  "2026-11-13_chen_instances/results/aggregate.csv": "395c52c7994dfbe18f1aafd9181eda9953f0451220f205d3bd8a6d2fa6d3000c"
+ }
+}

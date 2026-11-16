@@ -1,0 +1,87 @@
+{
+ "job_id": "rand48_s2002_M1024_plug-mgr",
+ "setting_id": "rand48_s2002",
+ "family": "Random",
+ "n": 48,
+ "M": 1024,
+ "method": "plug:mgr",
+ "truncation": "topM",
+ "simulate": true,
+ "support_sha256": "5188feef5cf3cd03ebe26be25ea7436f2a97f4c7c582fbbba572fea0731584a9",
+ "code_sha256": {
+  "code/atlaslib/gr_family.py": "0d347aae62ee3626fb822766a21ccf82dfc52c5cac6aba2a921c312a486cb112",
+  "code/atlaslib/own.py": "815e352a65f5d8dafde0f520cfcbaf8f207c7c93cf95fe53415c7d8d44ded133",
+  "code/atlaslib/settings.py": "3f5661de3f2a3f86d111e716fd00d8955dccf23b821309cc38644c6db4059ce9",
+  "code/atlaslib/sparse_sp_benchmark.py": "753804149aa956e203aa1eb48c06434e2f2e88566c952dc560567aca8d7cb9cb",
+  "code/atlaslib/tql_loader.py": "dd5f0224e87a021bee4a7f4bee9b2b82e2369449701f7ce0b0790d790599ae1c",
+  "code/atlaslib/transform.py": "56d8345aeed0c2a784a44a22e6fc8b3a10beb2fad3146b8cd287fe248ce9b219",
+  "code/run_job.py": "2b7ed217474f46a24641347354d72df3bcede22ddf5fbddd12aeafc34973da0c"
+ },
+ "timestamp_start": "2026-11-14T07:49:12-03:00",
+ "seed": null,
+ "seed_note": "deterministic algorithms; fixed seeds inside the methods are listed in the port notes",
+ "status": "success",
+ "records": [
+  {
+   "variant": "Merged Grover-Rudolph, exact (Ramacciotti 2026)",
+   "cnot": 443096,
+   "toffoli": 54199,
+   "rot": 2045,
+   "anc": 9,
+   "simulated": true,
+   "fid": 1.0000000000000004,
+   "clean": true,
+   "notes": "choice=weight_asc; gates=8483",
+   "choice": "weight_asc",
+   "candidate": "mgr0",
+   "transform": [],
+   "T": 0,
+   "cnot_loader": 443096,
+   "anc_total": 9,
+   "nc": 56244,
+   "wall_s": 43.63
+  },
+  {
+   "variant": "Merged Grover-Rudolph, exact (Ramacciotti 2026) + affine",
+   "cnot": 437593,
+   "toffoli": 53526,
+   "rot": 2045,
+   "anc": 9,
+   "simulated": true,
+   "fid": 1.0000000000000004,
+   "clean": true,
+   "notes": "choice=weight_asc; gates=8361",
+   "choice": "weight_asc",
+   "candidate": "mgr+w",
+   "transform": [
+    [
+     42,
+     6
+    ],
+    [
+     1,
+     8
+    ],
+    [
+     46,
+     5
+    ]
+   ],
+   "xmask": 115084005794064,
+   "T": 3,
+   "cnot_loader": 437590,
+   "anc_total": 9,
+   "nc": 55571,
+   "search_evals": 39,
+   "search_capped": false,
+   "search_s": 179.232,
+   "search_oracle": "exact cost",
+   "search_best": 437593,
+   "search_max_evals": 400
+  }
+ ],
+ "notes": "",
+ "wallclock_seconds": 235.637,
+ "peak_memory_mb": 81.8,
+ "timestamp_end": "2026-11-14T07:53:07-03:00"
+}

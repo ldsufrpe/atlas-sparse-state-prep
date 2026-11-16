@@ -1,0 +1,318 @@
+{
+ "job_id": "hub24_M1024_and33",
+ "setting_id": "hub24",
+ "family": "Hubbard",
+ "n": 24,
+ "M": 1024,
+ "and_compute": 3,
+ "and_uncompute": 3,
+ "and_pair": 6,
+ "support_sha256": "a6f88a56d34455001c8032a859d905bfabb3f12799474d9b7bd829c1ad999752",
+ "code_sha256": {
+  "code/atlaslib/own.py": "815e352a65f5d8dafde0f520cfcbaf8f207c7c93cf95fe53415c7d8d44ded133",
+  "code/atlaslib/settings.py": "e8bea6bba4f1eff82b97b5d9672db3a3c99863f2f4b92646e781231d51955dfe",
+  "code/atlaslib/sparse_sp_benchmark.py": "740432756034ab4655187de726bb54fc8867ac71847fa1c3673bb4038f345a2e",
+  "code/atlaslib/tql_loader.py": "80f6c5a387f6005440af22f26e2395c7ed0b11c102bee1dc22a969fd1e0b248d",
+  "code/atlaslib/tql_mbu.py": "3c335b53a84b49ca978418d1ea997560a9b6332c64c7ff1719782b4d99e64a97",
+  "code/atlaslib/transform.py": "56d8345aeed0c2a784a44a22e6fc8b3a10beb2fad3146b8cd287fe248ce9b219",
+  "code/run_job.py": "ba04d8b0a5e18f412b5658e228924e4cc47d618dcbacc490084a0eb3e8ce1695"
+ },
+ "timestamp_start": "2026-11-13T16:55:00-03:00",
+ "seed": null,
+ "seed_note": "MBU outcome seeds (0, 1, 2) plus all-zeros and all-ones",
+ "status": "success",
+ "records": [
+  {
+   "candidate": "TQL+w",
+   "backend": "TQL",
+   "objective": "weight",
+   "mode": "cohesive",
+   "cnot": 10496,
+   "cnot_loader": 10492,
+   "T": 4,
+   "toffoli": 1075,
+   "rot": 2045,
+   "nc": 3120,
+   "anc": 20,
+   "anc_total": 20,
+   "simulated": true,
+   "fid": 1.0000000000000013,
+   "wall_s": 32.883,
+   "transform": [
+    [
+     10,
+     13
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     9,
+     14
+    ]
+   ],
+   "xmask": 4095,
+   "mbu_fid": {
+    "zeros": 1.0000000000000013,
+    "ones": 1.0000000000000013,
+    "random0": 1.0000000000000013,
+    "random1": 1.0000000000000013,
+    "random2": 1.0000000000000013
+   },
+   "mbu_min_fid": 1.0000000000000013,
+   "mbu_measurements": 727
+  },
+  {
+   "candidate": "TQL+f",
+   "backend": "TQL",
+   "objective": "fanout",
+   "mode": "balanced",
+   "cnot": 10814,
+   "cnot_loader": 10813,
+   "T": 1,
+   "toffoli": 1078,
+   "rot": 2045,
+   "nc": 3123,
+   "anc": 15,
+   "anc_total": 15,
+   "simulated": true,
+   "fid": 1.0000000000000007,
+   "wall_s": 13.805,
+   "transform": [
+    [
+     0,
+     23
+    ]
+   ],
+   "xmask": 0,
+   "mbu_fid": {
+    "zeros": 1.0000000000000007,
+    "ones": 1.0000000000000007,
+    "random0": 1.0000000000000007,
+    "random1": 1.0000000000000007,
+    "random2": 1.0000000000000007
+   },
+   "mbu_min_fid": 1.0000000000000007,
+   "mbu_measurements": 810
+  },
+  {
+   "candidate": "TQ+w",
+   "backend": "TQ",
+   "objective": "weight",
+   "mode": "cohesive",
+   "cnot": 10590,
+   "cnot_loader": 10586,
+   "T": 4,
+   "toffoli": 1022,
+   "rot": 2045,
+   "nc": 3067,
+   "anc": 21,
+   "anc_total": 21,
+   "simulated": true,
+   "fid": 1.0000000000000013,
+   "wall_s": 28.883,
+   "transform": [
+    [
+     10,
+     13
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     9,
+     14
+    ]
+   ],
+   "xmask": 4095
+  },
+  {
+   "candidate": "TQL0/bal",
+   "backend": "TQL",
+   "objective": "none",
+   "mode": "balanced",
+   "cnot": 10878,
+   "cnot_loader": 10878,
+   "T": 0,
+   "toffoli": 1079,
+   "rot": 2045,
+   "nc": 3124,
+   "anc": 16,
+   "anc_total": 16,
+   "simulated": true,
+   "fid": 0.9999999999999994,
+   "wall_s": 3.726
+  },
+  {
+   "candidate": "TQ0/bal",
+   "backend": "TQ",
+   "objective": "none",
+   "mode": "balanced",
+   "cnot": 10877,
+   "cnot_loader": 10877,
+   "T": 0,
+   "toffoli": 1022,
+   "rot": 2045,
+   "nc": 3067,
+   "anc": 16,
+   "anc_total": 16,
+   "simulated": true,
+   "fid": 0.9999999999999997,
+   "wall_s": 3.138
+  },
+  {
+   "candidate": "TQL0/coh",
+   "backend": "TQL",
+   "objective": "none",
+   "mode": "cohesive",
+   "cnot": 10991,
+   "cnot_loader": 10991,
+   "T": 0,
+   "toffoli": 1078,
+   "rot": 2045,
+   "nc": 3123,
+   "anc": 17,
+   "anc_total": 17,
+   "simulated": true,
+   "fid": 1.0000000000000013,
+   "wall_s": 4.495
+  },
+  {
+   "candidate": "TQ0/coh",
+   "backend": "TQ",
+   "objective": "none",
+   "mode": "cohesive",
+   "cnot": 10977,
+   "cnot_loader": 10977,
+   "T": 0,
+   "toffoli": 1022,
+   "rot": 2045,
+   "nc": 3067,
+   "anc": 18,
+   "anc_total": 18,
+   "simulated": true,
+   "fid": 1.0000000000000013,
+   "wall_s": 4.031
+  },
+  {
+   "candidate": "CVOP+w",
+   "backend": "CVOP",
+   "objective": "weight",
+   "mode": "peso+NN",
+   "cnot": 18861,
+   "cnot_loader": 18859,
+   "T": 2,
+   "toffoli": 2238,
+   "rot": 2047,
+   "nc": 4285,
+   "anc": 5,
+   "anc_total": 6,
+   "simulated": true,
+   "fid": 1.0000000000000016,
+   "wall_s": 28.436,
+   "transform": [
+    [
+     10,
+     13
+    ],
+    [
+     12,
+     11
+    ]
+   ],
+   "xmask": 4095
+  },
+  {
+   "candidate": "CVOP0",
+   "backend": "CVOP",
+   "objective": "none",
+   "mode": "peso+NN",
+   "cnot": 19972,
+   "cnot_loader": 19972,
+   "T": 0,
+   "toffoli": 2462,
+   "rot": 2047,
+   "nc": 4509,
+   "anc": 6,
+   "anc_total": 7,
+   "simulated": true,
+   "fid": 1.0000000000000018,
+   "wall_s": 3.139,
+   "transform": [],
+   "xmask": 0
+  },
+  {
+   "candidate": "CVOXOR+w",
+   "backend": "CVOXOR",
+   "objective": "weight",
+   "mode": "xor",
+   "cnot": 33999,
+   "cnot_loader": 33994,
+   "T": 5,
+   "toffoli": 4791,
+   "rot": 2047,
+   "nc": 6838,
+   "anc": 9,
+   "anc_total": 10,
+   "simulated": true,
+   "fid": 1.0000000000000013,
+   "wall_s": 1.48,
+   "transform": [
+    [
+     10,
+     13
+    ],
+    [
+     11,
+     12
+    ],
+    [
+     8,
+     15
+    ],
+    [
+     9,
+     14
+    ],
+    [
+     13,
+     12
+    ]
+   ],
+   "xmask": 4095
+  },
+  {
+   "candidate": "CVOXOR0",
+   "backend": "CVOXOR",
+   "objective": "none",
+   "mode": "xor",
+   "cnot": 72786,
+   "cnot_loader": 72786,
+   "T": 0,
+   "toffoli": 11264,
+   "rot": 2048,
+   "nc": 13312,
+   "anc": 11,
+   "anc_total": 12,
+   "simulated": true,
+   "fid": 1.0000000000000018,
+   "wall_s": 1.099,
+   "transform": [],
+   "xmask": 0
+  }
+ ],
+ "notes": "",
+ "wallclock_seconds": 173.892,
+ "peak_memory_mb": 64.9,
+ "timestamp_end": "2026-11-13T16:57:54-03:00"
+}

@@ -1,0 +1,286 @@
+{
+ "job_id": "rand_n50_s42_plug-mgr",
+ "inst_id": "rand_n50_s42",
+ "source": "random",
+ "molecule": null,
+ "n": 50,
+ "M": 50,
+ "d": 50,
+ "seed": 42,
+ "method": "plug:mgr",
+ "support_sha256": "f4a9fbd38cc7c7702788c2605727831710efa1e0b2afa37cb21a5e56cc2b63b6",
+ "code_sha256": {
+  "code/atlaslib/gr_family.py": "0d347aae62ee3626fb822766a21ccf82dfc52c5cac6aba2a921c312a486cb112",
+  "code/atlaslib/own.py": "815e352a65f5d8dafde0f520cfcbaf8f207c7c93cf95fe53415c7d8d44ded133",
+  "code/atlaslib/settings.py": "e8bea6bba4f1eff82b97b5d9672db3a3c99863f2f4b92646e781231d51955dfe",
+  "code/atlaslib/sparse_sp_benchmark.py": "753804149aa956e203aa1eb48c06434e2f2e88566c952dc560567aca8d7cb9cb",
+  "code/atlaslib/tql_loader.py": "dd5f0224e87a021bee4a7f4bee9b2b82e2369449701f7ce0b0790d790599ae1c",
+  "code/atlaslib/transform.py": "56d8345aeed0c2a784a44a22e6fc8b3a10beb2fad3146b8cd287fe248ce9b219",
+  "code/run_job.py": "9a256720be06fd2ac33aa7027bf738133b847d5295cf9655a8c11ae39e5bd32f"
+ },
+ "timestamp_start": "2026-11-13T18:00:54-03:00",
+ "status": "success",
+ "records": [
+  {
+   "variant": "Merged Grover-Rudolph, exact (Ramacciotti 2026)",
+   "cnot": 9591,
+   "toffoli": 1131,
+   "rot": 97,
+   "anc": 6,
+   "simulated": true,
+   "fid": 0.9999999999999997,
+   "clean": true,
+   "notes": "choice=weight_asc; gates=496",
+   "choice": "weight_asc",
+   "candidate": "mgr0",
+   "transform": [],
+   "T": 0,
+   "cnot_loader": 9591,
+   "anc_total": 6,
+   "nc": 1228,
+   "wall_s": 1.654
+  },
+  {
+   "variant": "Merged Grover-Rudolph, exact (Ramacciotti 2026) + affine",
+   "cnot": 6858,
+   "toffoli": 794,
+   "rot": 97,
+   "anc": 7,
+   "simulated": true,
+   "fid": 0.9999999999999996,
+   "clean": true,
+   "notes": "choice=weight_asc; gates=406",
+   "choice": "weight_asc",
+   "candidate": "mgr+w",
+   "transform": [
+    [
+     14,
+     8
+    ],
+    [
+     32,
+     43
+    ],
+    [
+     5,
+     13
+    ],
+    [
+     5,
+     19
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     11,
+     6
+    ],
+    [
+     11,
+     23
+    ],
+    [
+     11,
+     5
+    ],
+    [
+     21,
+     1
+    ],
+    [
+     35,
+     40
+    ],
+    [
+     32,
+     36
+    ],
+    [
+     34,
+     42
+    ],
+    [
+     9,
+     3
+    ],
+    [
+     20,
+     11
+    ],
+    [
+     21,
+     2
+    ],
+    [
+     28,
+     30
+    ],
+    [
+     28,
+     38
+    ],
+    [
+     41,
+     37
+    ],
+    [
+     14,
+     4
+    ],
+    [
+     24,
+     17
+    ],
+    [
+     32,
+     33
+    ],
+    [
+     31,
+     41
+    ],
+    [
+     48,
+     34
+    ],
+    [
+     32,
+     48
+    ],
+    [
+     7,
+     16
+    ],
+    [
+     9,
+     15
+    ],
+    [
+     28,
+     39
+    ],
+    [
+     18,
+     10
+    ],
+    [
+     29,
+     44
+    ],
+    [
+     31,
+     47
+    ],
+    [
+     45,
+     28
+    ],
+    [
+     45,
+     31
+    ],
+    [
+     31,
+     29
+    ],
+    [
+     32,
+     46
+    ],
+    [
+     45,
+     49
+    ],
+    [
+     20,
+     22
+    ],
+    [
+     35,
+     32
+    ],
+    [
+     25,
+     27
+    ],
+    [
+     8,
+     45
+    ],
+    [
+     6,
+     12
+    ],
+    [
+     12,
+     20
+    ],
+    [
+     21,
+     18
+    ],
+    [
+     26,
+     25
+    ],
+    [
+     20,
+     25
+    ],
+    [
+     26,
+     35
+    ],
+    [
+     27,
+     26
+    ],
+    [
+     11,
+     22
+    ],
+    [
+     14,
+     24
+    ],
+    [
+     14,
+     21
+    ],
+    [
+     19,
+     14
+    ],
+    [
+     19,
+     9
+    ],
+    [
+     11,
+     46
+    ],
+    [
+     17,
+     46
+    ]
+   ],
+   "xmask": 759621035855222,
+   "T": 53,
+   "cnot_loader": 6805,
+   "anc_total": 7,
+   "nc": 891,
+   "search_evals": 215,
+   "search_capped": false,
+   "search_s": 36.483,
+   "search_oracle": "exact cost",
+   "search_best": 6858,
+   "search_max_evals": 400
+  }
+ ],
+ "notes": "",
+ "wallclock_seconds": 38.57,
+ "peak_memory_mb": 60.7,
+ "timestamp_end": "2026-11-13T18:01:32-03:00"
+}

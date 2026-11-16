@@ -1,0 +1,52 @@
+{
+ "figures": [
+  {
+   "title": "Best published / ATLAS CNOT ratio vs M",
+   "plot_type": "line",
+   "x_axis": "M",
+   "y_axis": "ratio",
+   "z_axis": null,
+   "series": "setting_id",
+   "filters": {},
+   "log_scale_x": true,
+   "log_scale_y": false
+  },
+  {
+   "title": "ATLAS CNOT count vs M (Hubbard)",
+   "plot_type": "line",
+   "x_axis": "M",
+   "y_axis": "atlas_cnot",
+   "z_axis": null,
+   "series": "n",
+   "filters": {
+    "family": "Hubbard"
+   },
+   "log_scale_x": true,
+   "log_scale_y": true
+  },
+  {
+   "title": "ATLAS CNOT count vs M (random)",
+   "plot_type": "line",
+   "x_axis": "M",
+   "y_axis": "atlas_cnot",
+   "z_axis": null,
+   "series": "n",
+   "filters": {
+    "family": "Random"
+   },
+   "log_scale_x": true,
+   "log_scale_y": true
+  },
+  {
+   "title": "CNOT penalty under a_max = 4",
+   "plot_type": "bar",
+   "x_axis": "setting_id",
+   "y_axis": "budget4_penalty",
+   "z_axis": null,
+   "series": "M",
+   "filters": {},
+   "log_scale_x": false,
+   "log_scale_y": false
+  }
+ ]
+}
